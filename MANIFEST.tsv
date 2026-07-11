@@ -70,12 +70,12 @@ RELEASE_METADATA.yaml	1072
 run_figures_windows.bat	581
 scripts/analysis/make_holm_adjustment_v04.py	763
 scripts/corrections/align_fe4_master_evidence_validation_v1_0_1.py	20904
-scripts/corrections/rebuild_fe4_direction_audit_v1_0_1.py	11176
+scripts/corrections/rebuild_fe4_direction_audit_v1_0_1.py	10920
 scripts/corrections/update_release_metadata_v1_0_1.py	15270
 scripts/validation/check_upload_readiness.py	5069
 scripts/validation/rebuild_release_manifests.py	1464
 scripts/validation/release_file_policy.py	1058
-scripts/validation/validate_release.py	13986
+scripts/validation/validate_release.py	13694
 scripts/validation/verify_checksums.py	1647
 source_data/active_registry/compound_structure_registry_v01.csv	3320
 source_data/active_registry/gate_summary_v03.csv	447
@@ -88,7 +88,7 @@ source_data/adsorption_proxy/fe110_sentinel/fe110_sentinel_robust_fix01_run_repo
 source_data/adsorption_proxy/fe4/fe4_adsorption_direction_audit_main_cliffs_v03.csv	2976
 source_data/adsorption_proxy/fe4/fe4_adsorption_direction_summary_v03.csv	87
 source_data/adsorption_proxy/fe4/fe4_adsorption_proxy_best_orientation_v03.csv	5287
-source_data/adsorption_proxy/fe4/FE4_DIRECTION_CORRECTION_v1.0.1.md	1305
+source_data/adsorption_proxy/fe4/FE4_DIRECTION_CORRECTION_v1.0.1.md	1273
 source_data/adsorption_proxy/fe4/fe4_direction_main_cliffs_interpreted_v03.csv	1460
 source_data/adsorption_proxy/fe4/fe4_next_action_decision_v03.csv	1008
 source_data/adsorption_proxy/fe4/fe4_pair_level_stability_summary_v03.csv	516
@@ -104,8 +104,8 @@ source_data/dft_sentinel/dft_sentinel_direction_audit_qc_r2scan3c_v03.txt	206
 source_data/dft_sentinel/dft_sentinel_direction_audit_r2scan3c_v03.csv	1490
 source_data/final_freeze/CALCULATION_FREEZE_NOTE_v03c.txt	1345
 source_data/final_freeze/FIGURE_STRATEGY_SUPERSEDED_v11.md	435
-source_data/master_evidence/master_evidence_summary_v03c.csv	1855
-source_data/master_evidence/master_evidence_table_v03c.csv	23732
+source_data/master_evidence/master_evidence_summary_v03c.csv	1843
+source_data/master_evidence/master_evidence_table_v03c.csv	23717
 source_data/master_evidence/master_evidence_table_v03c_validation_report.txt	560
 source_data/master_evidence/README_MASTER_EVIDENCE_v03c.txt	955
 source_data/permutation_null/permutation_null_interpretation_v03.txt	1098
@@ -124,8 +124,8 @@ validation/FIGURE_STANDARDIZATION_v13.txt	720
 validation/FORBIDDEN_CONTENT_AUDIT.tsv	17
 validation/SCIENTIFIC_VALIDATION_v1.0.0-rc3.txt	302
 validation/SCIENTIFIC_VALIDATION_v1.0.0.txt	390
-validation/SCIENTIFIC_VALIDATION_v1.0.1.txt	449
+validation/SCIENTIFIC_VALIDATION_v1.0.1.txt	441
 validation/UPLOAD_READINESS_v1.0.0-rc3.txt	180
 validation/UPLOAD_READINESS_v1.0.0.txt	180
-validation/UPLOAD_READINESS_v1.0.1.txt	184
+validation/UPLOAD_READINESS_v1.0.1.txt	180
 VERSION.txt	6
