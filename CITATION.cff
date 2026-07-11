@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "Please cite the versioned Zenodo record and the associated manuscript."
 title: "Corrosion Landscape Reliability: data, scripts and figures for local descriptor-reliability mapping"
 type: dataset
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-07-11
-doi: "10.5281/zenodo.21309691"
-url: "https://doi.org/10.5281/zenodo.21309691"
+doi: "10.5281/zenodo.21314253"
+url: "https://doi.org/10.5281/zenodo.21314253"
 repository-code: "https://github.com/ahmetgunes58/corrosion-landscape-reliability"
 authors:
   - family-names: "Güneş"

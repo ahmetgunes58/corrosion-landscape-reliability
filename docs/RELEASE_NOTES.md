@@ -1,3 +1,24 @@
+# Release notes — v1.0.1
+
+Release date: 2026-07-11
+
+## Correction
+
+- Corrected the Fe4 `observed_higher_IE` labels by deriving the experimental winner from `IE_i` and `IE_j` rather than carrying a constant `i` label.
+- Recomputed the Fe4 audit, interpreted table, aggregate summary and pair-stability summary.
+- Corrected Fe4 result: 3/7 OK in both neutral and lowest-energy protonated states; wrong pairs MC02, MC04, MC05 and MC12.
+- Updated the master-evidence table and summary to distinguish Fe4 from finite Fe(110)-like outcomes.
+- Added deterministic correction scripts and regression validation based on raw IE and Fe4 interaction energies.
+- Unchanged: Fe4 interaction energies and orientations, 864-call descriptor audit, cliff-control/Holm results, finite Fe(110)-like sentinel, r2SCAN-3c sentinel and MC02-specific figure content.
+
+## Identifiers
+
+- Version-specific Zenodo DOI: https://doi.org/10.5281/zenodo.21314253
+- Previous immutable v1.0.0 DOI: https://doi.org/10.5281/zenodo.21309691
+- Release tag: `v1.0.1`
+
+---
+
 # Release notes — v1.0.0
 
 - Frozen 7-series, 27-compound, 48-pair registry and 864-call descriptor-direction audit retained unchanged.

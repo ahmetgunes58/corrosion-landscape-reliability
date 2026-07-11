@@ -1,8 +1,8 @@
 # Corrosion Landscape Reliability
 
-Version: **1.0.0**
+Version: **1.0.1**
 Prepared: **2026-07-11**
-Status: **Final release metadata prepared; GitHub public; Zenodo DOI reserved; v1.0.0 tag and Zenodo publication pending**
+Status: **Correction release v1.0.1; Fe4 direction-audit labels corrected with regression validation**
 
 ## Associated manuscript
 
@@ -81,9 +81,21 @@ The underlying literature sources retain their original copyright and must be ci
 ## Repository identifiers
 
 - GitHub: https://github.com/ahmetgunes58/corrosion-landscape-reliability
-- Versioned Zenodo DOI: https://doi.org/10.5281/zenodo.21309691
-- Release tag: `v1.0.0`
+- Versioned Zenodo DOI: https://doi.org/10.5281/zenodo.21314253
+- Release tag: `v1.0.1`
 - Data, documentation and author-generated figure provenance: CC BY 4.0
 - Code: MIT License
 
-The Zenodo DOI is reserved for the v1.0.0 archive and becomes registered when the draft record is published.
+Version 1.0.1 is the correction release associated with https://doi.org/10.5281/zenodo.21314253. The immutable v1.0.0 archive remains available at https://doi.org/10.5281/zenodo.21309691.
+
+## Correction in v1.0.1
+
+Version 1.0.1 corrects the Fe4 direction-audit ground-truth labels. In v1.0.0,
+`observed_higher_IE` was carried as `i` for every Fe4 row instead of being derived
+from `IE_i` and `IE_j`. The Fe4 interaction energies and selected orientations are
+unchanged. The corrected Fe4 result is 3/7 OK in both neutral and lowest-energy
+protonated states; MC02, MC04, MC05 and MC12 are wrong, while MC06, MC07 and MC08
+are correct. The descriptor audit (864 calls), cliff-control statistics, finite
+Fe(110)-like sentinel, r2SCAN-3c sentinel and MC02-specific figure content are
+unchanged. Full scope and provenance are documented in
+`source_data/adsorption_proxy/fe4/FE4_DIRECTION_CORRECTION_v1.0.1.md`.

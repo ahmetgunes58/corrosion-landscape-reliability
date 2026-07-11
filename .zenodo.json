@@ -1,7 +1,7 @@
 {
   "title": "Corrosion Landscape Reliability: data, scripts and figures for local descriptor-reliability mapping",
   "upload_type": "dataset",
-  "description": "Frozen curated tables, validation code, standardized v13 scripted figures and provenance supporting a condition-matched, pair-resolved, activity-cliff-aware local descriptor/proxy reliability diagnostic for corrosion-inhibitor micro-series. The release does not claim global cliff-enriched descriptor failure, a universal p-NO2 rule, periodic adsorption thermodynamics or a full-corpus DFT benchmark.",
+  "description": "Frozen curated tables, validation code, standardized v13 scripted figures and provenance supporting a condition-matched, pair-resolved, activity-cliff-aware local descriptor/proxy reliability diagnostic for corrosion-inhibitor micro-series. Version 1.0.1 corrects the Fe4 observed-direction labels and derived summaries while leaving the interaction energies, selected orientations, descriptor audit, cliff-control statistics, Fe(110)-like sentinel, r2SCAN-3c sentinel and MC02-specific figure content unchanged. The release does not claim global cliff-enriched descriptor failure, a universal p-NO2 rule, periodic adsorption thermodynamics or a full-corpus DFT benchmark.",
   "creators": [
     {
       "name": "Güneş, Ahmet",
@@ -19,9 +19,9 @@
     "r2SCAN-3c"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-07-11",
-  "notes": "Version-specific DOI: 10.5281/zenodo.21309691. Data, documentation and provenance are CC BY 4.0. Code is additionally distributed under the MIT License. Third-party executables and copyrighted literature PDFs are not included.",
+  "notes": "Correction release. Version-specific DOI: 10.5281/zenodo.21314253. Previous immutable version: 10.5281/zenodo.21309691. The Fe4 observed-direction labels, derived summaries, master-evidence interpretation and regression validation were corrected. Data, documentation and provenance are CC BY 4.0. Code is additionally distributed under the MIT License. Third-party executables and copyrighted literature PDFs are not included.",
   "related_identifiers": [
     {
       "identifier": "https://github.com/ahmetgunes58/corrosion-landscape-reliability",

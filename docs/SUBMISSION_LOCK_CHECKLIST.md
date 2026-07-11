@@ -5,13 +5,13 @@
 - [x] Create public GitHub repository: `corrosion-landscape-reliability`.
 - [x] Upload the extracted release-candidate contents.
 - [x] Confirm default branch `main` and public visibility.
-- [ ] Create tag/release `v1.0.0`.
+- [ ] Create tag/release `v1.0.1`.
 - [x] Record the final GitHub URL: https://github.com/ahmetgunes58/corrosion-landscape-reliability.
 
 ## Zenodo
 
-- [x] Create a manual Zenodo draft for the v1.0.0 release archive.
-- [x] Reserve the version-specific DOI: https://doi.org/10.5281/zenodo.21309691.
+- [x] Create a Zenodo new-version draft for the v1.0.1 correction archive.
+- [x] Reserve the version-specific DOI: https://doi.org/10.5281/zenodo.21314253.
 - [x] Insert the reserved DOI in the manuscript, SI and repository metadata.
 - [ ] Upload the DOI-patched final archive and publish the record.
 - [ ] Confirm DOI resolution and public metadata after publication.
