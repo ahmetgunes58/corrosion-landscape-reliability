@@ -1,0 +1,10 @@
+descriptor,better_direction,rule_note,descriptor_family,rule_confidence
+E_HOMO_eV,higher,higher HOMO (less negative) is a stronger electron-donation heuristic,frontier_orbital,medium
+E_LUMO_eV,lower,lower LUMO is an electron-acceptance/back-donation heuristic,frontier_orbital,medium
+homo_lumo_gap_eV,lower,lower HOMO-LUMO gap is a higher-reactivity heuristic,frontier_orbital,high
+dipole_D,higher,higher dipole may favor adsorption/orientation but is system-dependent,global_descriptor,low
+hardness_eta_eV,lower,lower hardness implies softer/more polarizable molecule,global_descriptor,medium
+softness_S_eV_inv,higher,higher softness implies higher polarizability/reactivity,global_descriptor,medium
+electronegativity_chi_eV,lower,lower electronegativity is used as an electron-donation heuristic; exploratory,global_descriptor,low
+electrophilicity_omega_eV,higher,higher electrophilicity is an electron-acceptance heuristic; exploratory,global_descriptor,low
+deltaN_PhiFe4p82,higher,higher ΔN-like value is used as stronger electron-transfer heuristic; sign should be interpreted cautiously,charge_transfer_proxy,medium

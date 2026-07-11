@@ -1,0 +1,7 @@
+contrast,state,cliff_or_high_contrast_ok_rate,control_ok_rate,fisher_p_raw,holm_p_adjusted,direction_relative_to_failure_hypothesis
+primary FP cliff vs non-cliff,neutral,0.597,0.548,0.348,0.542,opposite
+primary FP cliff vs non-cliff,protonated,0.660,0.540,0.021,0.105,opposite
+ΔZ >= 1 vs ΔZ < 1 (all 48),neutral,0.599,0.517,0.095,0.316,opposite
+ΔZ >= 1 vs ΔZ < 1 (all 48),protonated,0.635,0.511,0.013,0.078,opposite
+strong FP cliff vs others,neutral,0.644,0.556,0.271,0.542,opposite
+strong FP cliff vs others,protonated,0.711,0.568,0.079,0.316,opposite

@@ -1,0 +1,23 @@
+CLR v03c calculation freeze note
+
+Status: CALCULATIONS CAN STOP for the Journal of Molecular Liquids case-study diagnostic framework.
+
+Closed must-fixes:
+- v03c master evidence validation: PASS.
+- cliff-vs-non-cliff contrast: present, PASS, supplemented with pair-level CI/bootstrapped differences.
+- r2SCAN-3c DFT sentinel: PASS, 8/8 parsed, 5/5 pair audit; MC02 L3/L6 gap WRONG, HOMO OK, LUMO WRONG.
+- MC05 relabeled as success/method-sensitivity contrast, not failure anchor.
+- General cliff descriptor failure claim abandoned.
+
+Claim lock:
+Descriptor reliability is local, pair-specific, descriptor-class-dependent, and model-sensitive. Activity cliffs do not uniformly imply descriptor failure; cliff-aware diagnostics identify where molecular descriptors and adsorption-aware proxies succeed, fail, or disagree.
+
+Load-bearing result:
+L3/L6-pNO2 is a robust local counterexample across neutral/protonated xTB, protomer robustness, Fe4 proxy, Fe110-like sentinel, and r2SCAN-3c directional DFT sentinel.
+
+Guardrails:
+- Do not claim global cliff-enriched descriptor failure.
+- Do not claim Fe4/Fe110 as periodic adsorption thermodynamics.
+- Do not present r2SCAN-3c sentinel as a full DFT benchmark layer.
+- Do not overstate Dutta NO2 as universally successful; report model/descriptor sensitivity.
+- Do not present MC05 as a failure anchor.

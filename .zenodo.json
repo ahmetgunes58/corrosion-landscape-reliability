@@ -1,0 +1,25 @@
+{
+  "title": "Corrosion Landscape Reliability: data, scripts and figures for local descriptor-reliability mapping",
+  "upload_type": "dataset",
+  "description": "Frozen curated tables, validation code, standardized v13 scripted figures and provenance supporting a condition-matched, pair-resolved, activity-cliff-aware local descriptor/proxy reliability diagnostic for corrosion-inhibitor micro-series. The release does not claim global cliff-enriched descriptor failure, a universal p-NO2 rule, periodic adsorption thermodynamics or a full-corpus DFT benchmark.",
+  "creators": [
+    {
+      "name": "Güneş, Ahmet",
+      "affiliation": "National Defence University, Turkish Naval Academy, Department of Basic Sciences, 34942 Tuzla, Istanbul, Türkiye",
+      "orcid": "0000-0003-0966-4025"
+    }
+  ],
+  "keywords": [
+    "corrosion inhibitors",
+    "activity cliffs",
+    "descriptor reliability",
+    "local applicability domain",
+    "GFN2-xTB",
+    "adsorption-aware proxy",
+    "r2SCAN-3c"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0-rc3",
+  "publication_date": "2026-07-11",
+  "notes": "Data, documentation and provenance are CC BY 4.0. Code is additionally distributed under the MIT License. Third-party executables and copyrighted literature PDFs are not included."
+}

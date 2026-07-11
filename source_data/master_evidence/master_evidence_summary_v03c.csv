@@ -1,0 +1,10 @@
+item,value,interpretation
+v03c purpose,claim calibration + DFT sentinel integration,Adds r2SCAN-3c directional sanity check and prevents overclaim.
+dft sentinel targets,8,8/8 ORCA outputs parsed PASS.
+dft sentinel pair rows,5,5/5 DFT sentinel pairs scored PASS after pair-plan fix.
+MC02 DFT sentinel,gap=WRONG; HOMO=OK; LUMO=WRONG,"DFT sentinel strengthens the L6/p-NO2 counterexample: gap and LUMO predict L6 instead of experimental L3, while HOMO is correct. Use as descriptor-class-dependent failure, not all-descriptor failure."
+MC04 DFT sentinel,gap=WRONG; HOMO=OK; LUMO=WRONG,DFT frontier pattern is mixed: gap/LUMO wrong and HOMO correct; supports local descriptor-class dependence. Adsorption proxies recover direction.
+MC05 DFT sentinel,gap=WRONG; HOMO=OK; LUMO=WRONG,"xTB/proxy success contrast, but DFT frontier pattern is mixed; keep as contrast, not failure anchor."
+MC07 DFT sentinel,gap=OK; HOMO=WRONG; LUMO=OK,DFT gap/LUMO support Dutta NO2 success while HOMO disagrees; useful cross-scaffold stress-test with model caveat because Fe110-like was wrong.
+MC12 DFT sentinel,gap=OK; HOMO=OK; LUMO=WRONG,DFT gap/HOMO support Prajila success control while LUMO disagrees; useful support control but avoid overgeneralization.
+cliff vs non-cliff guardrail,neutral 0.597 vs 0.548; protonated 0.660 vs 0.540,No global cliff-failure claim.

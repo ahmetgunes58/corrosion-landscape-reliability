@@ -1,0 +1,5 @@
+OVERALL=PASS
+series=7 compounds=27 pairs=48 descriptor_calls=864
+figure_layer=v13 standardized outputs; 7 canonical scripts; 28 generated formats locally
+MC02=xTB 3/9 OK in both states; Fe4 wrong in both; Fe110 wrong; r2SCAN gap/LUMO wrong and HOMO OK
+Holm_adjusted=0.542,0.105,0.316,0.078,0.542,0.316

@@ -1,0 +1,13 @@
+scope,group,descriptor_state,row_count_descriptor_calls,unique_pair_count,OK_count,WRONG_count,OK_rate,fisher_oddsratio_vs_control,fisher_p_two_sided_vs_control
+primary_fp_cliff_vs_eligible_noncliff,eligible_noncliff_control,neutral,261,29,143,118,0.5478927203065134,,
+primary_fp_cliff_vs_eligible_noncliff,eligible_noncliff_control,protonated_lowest,261,29,141,120,0.5402298850574713,,
+primary_fp_cliff_vs_eligible_noncliff,primary_fp_cliff,neutral,144,16,86,58,0.5972222222222222,1.2235350856040512,0.3480232195992605
+primary_fp_cliff_vs_eligible_noncliff,primary_fp_cliff,protonated_lowest,144,16,95,49,0.6597222222222222,1.6500217108119843,0.020839719797585247
+deltaZ_ge1_vs_deltaZ_lt1_all48,deltaZ_ge_1,neutral,252,28,151,101,0.5992063492063492,1.3985946981794954,0.09486966094692215
+deltaZ_ge1_vs_deltaZ_lt1_all48,deltaZ_ge_1,protonated_lowest,252,28,160,92,0.6349206349206349,1.66351606805293,0.013235169911062435
+deltaZ_ge1_vs_deltaZ_lt1_all48,deltaZ_lt_1,neutral,180,20,93,87,0.5166666666666667,,
+deltaZ_ge1_vs_deltaZ_lt1_all48,deltaZ_lt_1,protonated_lowest,180,20,92,88,0.5111111111111111,,
+strong_fp_cliff_vs_all_others,not_strong_control,neutral,387,43,215,172,0.5555555555555556,,
+strong_fp_cliff_vs_all_others,not_strong_control,protonated_lowest,387,43,220,167,0.5684754521963824,,
+strong_fp_cliff_vs_all_others,strong_fp_cliff,neutral,45,5,29,16,0.6444444444444445,1.45,0.2708052755202968
+strong_fp_cliff_vs_all_others,strong_fp_cliff,protonated_lowest,45,5,32,13,0.7111111111111111,1.8685314685314685,0.07884260420346448

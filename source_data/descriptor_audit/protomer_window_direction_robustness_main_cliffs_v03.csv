@@ -1,0 +1,253 @@
+selection_id,series_id,compound_i,compound_j,revised_placement,descriptor,better_direction_rule,energy_window_kcal_mol,n_candidates_i_in_window,n_candidates_j_in_window,n_candidate_combinations,lowest_energy_predicted_higher,unique_predicted_higher_in_window,direction_stable_within_window,same_as_lowest_energy_protomer,observed_higher_IE,n_OK_combinations,OK_fraction_in_window
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),E_HOMO_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),E_HOMO_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),E_LUMO_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),E_LUMO_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),homo_lumo_gap_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),homo_lumo_gap_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),dipole_D,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),dipole_D,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),hardness_eta_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),hardness_eta_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),softness_S_eV_inv,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),softness_S_eV_inv,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),electronegativity_chi_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),electronegativity_chi_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),electrophilicity_omega_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),electrophilicity_omega_eV,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),deltaN_PhiFe4p82,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC01,S_UPAD,L2,L6,SI(NO2-node robustness; redundant with MC02),deltaN_PhiFe4p82,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),E_HOMO_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),E_HOMO_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),E_LUMO_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),E_LUMO_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),homo_lumo_gap_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),homo_lumo_gap_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),dipole_D,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),dipole_D,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),hardness_eta_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),hardness_eta_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),softness_S_eV_inv,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),softness_S_eV_inv,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),electronegativity_chi_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),electronegativity_chi_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),electrophilicity_omega_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),electrophilicity_omega_eV,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),deltaN_PhiFe4p82,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC02,S_UPAD,L3,L6,MAIN_fig(NO2-node representative; tier1 MMP-only),deltaN_PhiFe4p82,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),E_HOMO_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),E_HOMO_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),E_LUMO_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),E_LUMO_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),homo_lumo_gap_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),homo_lumo_gap_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),dipole_D,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),dipole_D,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),hardness_eta_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),hardness_eta_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),softness_S_eV_inv,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),softness_S_eV_inv,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),electronegativity_chi_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),electronegativity_chi_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),electrophilicity_omega_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),electrophilicity_omega_eV,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),deltaN_PhiFe4p82,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC03,S_UPAD,L5,L6,SI(NO2-node robustness; redundant with MC02),deltaN_PhiFe4p82,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),E_HOMO_eV,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),E_HOMO_eV,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),E_LUMO_eV,lower,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),E_LUMO_eV,lower,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),homo_lumo_gap_eV,lower,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),homo_lumo_gap_eV,lower,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),dipole_D,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),dipole_D,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),hardness_eta_eV,lower,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),hardness_eta_eV,lower,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),softness_S_eV_inv,higher,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),softness_S_eV_inv,higher,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),electronegativity_chi_eV,lower,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),electronegativity_chi_eV,lower,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),electrophilicity_omega_eV,higher,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),electrophilicity_omega_eV,higher,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),deltaN_PhiFe4p82,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC04,S_UPAD,L1,L3,MAIN_fig(anchor failure; tier1 primary/strong),deltaN_PhiFe4p82,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),E_HOMO_eV,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),E_HOMO_eV,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),E_LUMO_eV,lower,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),E_LUMO_eV,lower,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),homo_lumo_gap_eV,lower,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),homo_lumo_gap_eV,lower,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),dipole_D,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),dipole_D,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),hardness_eta_eV,lower,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),hardness_eta_eV,lower,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),softness_S_eV_inv,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),softness_S_eV_inv,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),electronegativity_chi_eV,lower,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),electronegativity_chi_eV,lower,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),electrophilicity_omega_eV,higher,3.0,1,1,1,i,i,True,True,j,0,0.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),electrophilicity_omega_eV,higher,5.0,1,1,1,i,i,True,True,j,0,0.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),deltaN_PhiFe4p82,higher,3.0,1,1,1,j,j,True,True,j,1,1.0
+MC05,S_UPAD,L1,L2,MAIN_fig(anchor failure; tier1 primary/strong),deltaN_PhiFe4p82,higher,5.0,1,1,1,j,j,True,True,j,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),E_HOMO_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),E_HOMO_eV,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),E_LUMO_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),E_LUMO_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),homo_lumo_gap_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),homo_lumo_gap_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),dipole_D,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),dipole_D,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),hardness_eta_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),hardness_eta_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),softness_S_eV_inv,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),softness_S_eV_inv,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),electronegativity_chi_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),electronegativity_chi_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),electrophilicity_omega_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),electrophilicity_omega_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),deltaN_PhiFe4p82,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC06,S_UPAD,L3,L7,MAIN_fig(anchor failure; tier1 primary/strong),deltaN_PhiFe4p82,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_HOMO_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_HOMO_eV,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_LUMO_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_LUMO_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),homo_lumo_gap_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),homo_lumo_gap_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),dipole_D,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),dipole_D,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),hardness_eta_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),hardness_eta_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),softness_S_eV_inv,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),softness_S_eV_inv,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),electronegativity_chi_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),electronegativity_chi_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),electrophilicity_omega_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),electrophilicity_omega_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),deltaN_PhiFe4p82,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,MAIN_fig(cross-scaffold NO2 success; tier1),deltaN_PhiFe4p82,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_HOMO_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_HOMO_eV,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_LUMO_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),E_LUMO_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),homo_lumo_gap_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),homo_lumo_gap_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),dipole_D,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),dipole_D,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),hardness_eta_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),hardness_eta_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),softness_S_eV_inv,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),softness_S_eV_inv,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),electronegativity_chi_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),electronegativity_chi_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),electrophilicity_omega_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),electrophilicity_omega_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),deltaN_PhiFe4p82,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,MAIN_fig(cross-scaffold NO2 success; tier1),deltaN_PhiFe4p82,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),E_HOMO_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),E_HOMO_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),E_LUMO_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),E_LUMO_eV,lower,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),homo_lumo_gap_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),homo_lumo_gap_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),dipole_D,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),dipole_D,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),hardness_eta_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),hardness_eta_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),softness_S_eV_inv,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),softness_S_eV_inv,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),electronegativity_chi_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),electronegativity_chi_eV,lower,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),electrophilicity_omega_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),electrophilicity_omega_eV,higher,5.0,1,1,1,i,i,True,True,i,1,1.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),deltaN_PhiFe4p82,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC09,S_DUTTA,DUT_4APBI,DUT_PBI,SI(Dutta success/positional support),deltaN_PhiFe4p82,higher,5.0,1,1,1,j,j,True,True,i,0,0.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),E_HOMO_eV,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),E_HOMO_eV,higher,5.0,1,2,2,i,i,True,True,i,2,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),E_LUMO_eV,lower,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),E_LUMO_eV,lower,5.0,1,2,2,j,i|j,False,False,i,1,0.5
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),homo_lumo_gap_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),homo_lumo_gap_eV,lower,5.0,1,2,2,i,i,True,True,i,2,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),dipole_D,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),dipole_D,higher,5.0,1,2,2,i,i|j,False,False,i,1,0.5
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),hardness_eta_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),hardness_eta_eV,lower,5.0,1,2,2,i,i,True,True,i,2,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),softness_S_eV_inv,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),softness_S_eV_inv,higher,5.0,1,2,2,i,i,True,True,i,2,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),electronegativity_chi_eV,lower,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),electronegativity_chi_eV,lower,5.0,1,2,2,i,i,True,True,i,2,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),electrophilicity_omega_eV,higher,3.0,1,1,1,j,j,True,True,i,0,0.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),electrophilicity_omega_eV,higher,5.0,1,2,2,j,i|j,False,False,i,1,0.5
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),deltaN_PhiFe4p82,higher,3.0,1,1,1,i,i,True,True,i,1,1.0
+MC10,S_DUTTA,DUT_4APBI,DUT_2APBI,SI(Dutta success/positional support),deltaN_PhiFe4p82,higher,5.0,1,2,2,i,i|j,False,False,i,1,0.5
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),E_HOMO_eV,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),E_HOMO_eV,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),E_LUMO_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),E_LUMO_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),homo_lumo_gap_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),homo_lumo_gap_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),dipole_D,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),dipole_D,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),hardness_eta_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),hardness_eta_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),softness_S_eV_inv,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),softness_S_eV_inv,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),electronegativity_chi_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),electronegativity_chi_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),electrophilicity_omega_eV,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),electrophilicity_omega_eV,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),deltaN_PhiFe4p82,higher,3.0,2,2,4,i,i,True,True,j,0,0.0
+MC11,S_PRAJILA,PRA_HATD,PRA_DMATD,SI(triazole success; tier2 2-point),deltaN_PhiFe4p82,higher,5.0,2,2,4,i,i,True,True,j,0,0.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),E_HOMO_eV,higher,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),E_HOMO_eV,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),E_LUMO_eV,lower,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),E_LUMO_eV,lower,5.0,2,2,4,j,i|j,False,False,j,2,0.5
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),homo_lumo_gap_eV,lower,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),homo_lumo_gap_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),dipole_D,higher,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),dipole_D,higher,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),hardness_eta_eV,lower,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),hardness_eta_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),softness_S_eV_inv,higher,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),softness_S_eV_inv,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),electronegativity_chi_eV,lower,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),electronegativity_chi_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),electrophilicity_omega_eV,higher,3.0,1,2,2,j,j,True,True,j,2,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),electrophilicity_omega_eV,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),deltaN_PhiFe4p82,higher,3.0,1,2,2,i,i,True,True,j,0,0.0
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,MAIN_or_SI(triazole success; tier1 methoxy step),deltaN_PhiFe4p82,higher,5.0,2,2,4,i,i,True,True,j,0,0.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),E_HOMO_eV,higher,3.0,2,2,4,i,i|j,False,False,j,2,0.5
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),E_HOMO_eV,higher,5.0,2,2,4,i,i|j,False,False,j,2,0.5
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),E_LUMO_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),E_LUMO_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),homo_lumo_gap_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),homo_lumo_gap_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),dipole_D,higher,3.0,2,2,4,i,i|j,False,False,j,2,0.5
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),dipole_D,higher,5.0,2,2,4,i,i|j,False,False,j,2,0.5
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),hardness_eta_eV,lower,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),hardness_eta_eV,lower,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),softness_S_eV_inv,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),softness_S_eV_inv,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),electronegativity_chi_eV,lower,3.0,2,2,4,i,i,True,True,j,0,0.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),electronegativity_chi_eV,lower,5.0,2,2,4,i,i,True,True,j,0,0.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),electrophilicity_omega_eV,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),electrophilicity_omega_eV,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),deltaN_PhiFe4p82,higher,3.0,2,2,4,i,i,True,True,j,0,0.0
+MC13,S_GOPI,GOP_TA,GOP_VTA,RECLASSIFIED_support(parent->Schiff activation; NOT a cliff),deltaN_PhiFe4p82,higher,5.0,2,2,4,i,i,True,True,j,0,0.0
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),E_HOMO_eV,higher,3.0,2,2,4,j,j,True,True,j,4,1.0
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),E_HOMO_eV,higher,5.0,2,2,4,j,j,True,True,j,4,1.0
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),E_LUMO_eV,lower,3.0,2,2,4,i,i|j,False,False,j,2,0.5
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),E_LUMO_eV,lower,5.0,2,2,4,i,i|j,False,False,j,2,0.5
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),homo_lumo_gap_eV,lower,3.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),homo_lumo_gap_eV,lower,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),dipole_D,higher,3.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),dipole_D,higher,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),hardness_eta_eV,lower,3.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),hardness_eta_eV,lower,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),softness_S_eV_inv,higher,3.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),softness_S_eV_inv,higher,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),electronegativity_chi_eV,lower,3.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),electronegativity_chi_eV,lower,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),electrophilicity_omega_eV,higher,3.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),electrophilicity_omega_eV,higher,5.0,2,2,4,j,i|j,False,False,j,3,0.75
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),deltaN_PhiFe4p82,higher,3.0,2,2,4,i,i|j,False,False,j,1,0.25
+MC14,S_GOPI,GOP_ATA,GOP_VTA,SI(tier2 congeneric support),deltaN_PhiFe4p82,higher,5.0,2,2,4,i,i|j,False,False,j,1,0.25

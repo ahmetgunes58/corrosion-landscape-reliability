@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+rdkit
+pillow
+cairosvg

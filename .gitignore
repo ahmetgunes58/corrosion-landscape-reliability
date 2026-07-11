@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+figures/output_working/
+figures/output_final/tiff/*.tif
+figures/output_final/tiff/*.tiff

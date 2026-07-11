@@ -1,0 +1,20 @@
+{
+  "ok": "#1B9E77",
+  "inverted": "#D95F02",
+  "mixed": "#E6AB02",
+  "neutral_grey": "#BDBDBD",
+  "dark_text": "#222222",
+  "light_grid": "#EAEAEA",
+  "oh": "#1B9E77",
+  "no2": "#C51B7D",
+  "ome": "#377EB8",
+  "nh2": "#E69F00",
+  "cl": "#5E5E5E",
+  "white": "#FFFFFF",
+  "panel_fill": "#FAFAFA",
+  "panel_border": "#333333",
+  "soft_teal": "#E1F3EE",
+  "soft_red": "#F9E5DF",
+  "soft_amber": "#FFF4CC",
+  "soft_blue": "#E7F2FF"
+}

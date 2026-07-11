@@ -1,0 +1,15 @@
+selection_id,series_id,compound_i,compound_j,dIE,dZ,mmp_tier,state,Eint_i_eV,Eint_j_eV,delta_Eint_j_minus_i_eV,observed_higher_IE,predicted_higher_by_Fe4_proxy,direction_OK_vs_IE,orientation_i,orientation_j,status,direction_rule
+MC02,S_UPAD,L3,L6,13.951,2.095,tier1_strict_MMP,neutral,-4.53450646,-7.02445498,-2.4899485199999996,i,j,False,centroid,hetero_anchor,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC02,S_UPAD,L3,L6,13.951,2.095,tier1_strict_MMP,protonated_lowest,-5.79480255,-8.09153998,-2.2967374300000003,i,j,False,hetero_anchor,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC04,S_UPAD,L1,L3,15.157,2.276,tier1_strict_MMP,neutral,-4.62957434,-4.53450646,0.09506787999999933,i,i,True,hetero_anchor,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC04,S_UPAD,L1,L3,15.157,2.276,tier1_strict_MMP,protonated_lowest,-5.81334955,-5.79480255,0.01854699999999987,i,i,True,centroid,hetero_anchor,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC05,S_UPAD,L1,L2,14.976,2.249,tier1_strict_MMP,neutral,-4.62957434,-4.44313774,0.1864365999999995,i,i,True,hetero_anchor,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC05,S_UPAD,L1,L2,14.976,2.249,tier1_strict_MMP,protonated_lowest,-5.81334955,-5.64343436,0.16991519000000022,i,i,True,centroid,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC06,S_UPAD,L3,L7,10.139,1.523,tier1_strict_MMP,neutral,-4.53450646,-4.29287201,0.24163445000000028,i,i,True,centroid,hetero_anchor,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC06,S_UPAD,L3,L7,10.139,1.523,tier1_strict_MMP,protonated_lowest,-5.79480255,-5.32641993,0.46838261999999986,i,i,True,hetero_anchor,hetero_anchor,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,8.0,2.433,tier1_strict_MMP,neutral,-8.56521845,-6.20744449,2.3577739599999994,i,i,True,centroid,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,8.0,2.433,tier1_strict_MMP,protonated_lowest,-7.35278938,-5.87066126,1.4821281199999996,i,i,True,centroid,hetero_anchor,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,5.0,1.521,tier1_strict_MMP,neutral,-8.56521845,-6.14257051,2.42264794,i,i,True,centroid,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,5.0,1.521,tier1_strict_MMP,protonated_lowest,-7.35278938,-7.25232282,0.1004665600000001,i,i,True,centroid,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,1.83,1.221,tier1_strict_MMP,neutral,-5.7088992,-5.31664012,0.39225908000000054,i,i,True,centroid,hetero_anchor,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,1.83,1.221,tier1_strict_MMP,protonated_lowest,-6.39834933,-5.74549022,0.6528591100000005,i,i,True,centroid,centroid,PASS,more_negative_Eint_Fe4_proxy_eV predicts higher IE
