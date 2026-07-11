@@ -1,8 +1,8 @@
 selection_id,series_id,compound_i,compound_j,n_states,n_OK,n_WRONG,interpretation
 MC02,S_UPAD,L3,L6,2,0,2,Fe4_proxy_direction_stable_WRONG
-MC04,S_UPAD,L1,L3,2,2,0,Fe4_proxy_direction_stable_OK
-MC05,S_UPAD,L1,L2,2,2,0,Fe4_proxy_direction_stable_OK
+MC04,S_UPAD,L1,L3,2,0,2,Fe4_proxy_direction_stable_WRONG
+MC05,S_UPAD,L1,L2,2,0,2,Fe4_proxy_direction_stable_WRONG
 MC06,S_UPAD,L3,L7,2,2,0,Fe4_proxy_direction_stable_OK
 MC07,S_DUTTA,DUT_4NPBI,DUT_PBI,2,2,0,Fe4_proxy_direction_stable_OK
 MC08,S_DUTTA,DUT_4NPBI,DUT_2NPBI,2,2,0,Fe4_proxy_direction_stable_OK
-MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,2,2,0,Fe4_proxy_direction_stable_OK
+MC12,S_PRAJILA,PRA_MATD,PRA_DMATD,2,0,2,Fe4_proxy_direction_stable_WRONG

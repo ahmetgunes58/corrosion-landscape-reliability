@@ -1,5 +1,5 @@
 priority,action,reason
-A,"Lock Fe4 proxy as adsorption-aware diagnostic, not a quantitative Fe(110) adsorption benchmark.",40/40 Fe4 complex runs parsed; 6/7 main pairs OK in both neutral and protonated states; only MC02 remains wrong.
+A,"Lock Fe4 proxy as adsorption-aware diagnostic, not a quantitative Fe(110) adsorption benchmark.","40/40 Fe4 complex runs parsed; corrected IE-derived direction audit gives 3/7 main pairs OK in both neutral and protonated states; MC02, MC04, MC05 and MC12 are wrong. The proxy is retained as a directional model-sensitivity stress test, not as an accuracy benchmark."
 A,Keep MC02 L3/L6 as central failure node.,Gap and Fe4 adsorption proxy both incorrectly favor L6 while observed IE favors L3; this is strong local reliability failure evidence.
 A,Use Dutta MC07/MC08 as cross-scaffold success/stress-test.,Fe4 proxy correctly favors DUT_4NPBI over PBI and 2NPBI in both states.
 B,Run permutation/null analysis before manuscript claims.,Quantifies whether cliff enrichment/failure regions exceed label-shuffle/random-pair baselines.

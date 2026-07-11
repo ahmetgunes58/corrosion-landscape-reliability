@@ -87,12 +87,67 @@ for state in ("neutral", "protonated_lowest"):
         f"MC02 wrong set {state}",
     )
 
+# BEGIN FE4 v1.0.1 regression invariants
 fe4 = rows("source_data/adsorption_proxy/fe4/fe4_adsorption_direction_audit_main_cliffs_v03.csv")
+fe4_summary = rows("source_data/adsorption_proxy/fe4/fe4_adsorption_direction_summary_v03.csv")
+fe4_stability = rows("source_data/adsorption_proxy/fe4/fe4_pair_level_stability_summary_v03.csv")
+pair_by_key = {(r["series_id"], r["compound_i"], r["compound_j"]): r for r in pair}
+expected_fe4_wrong = {"MC02", "MC04", "MC05", "MC12"}
+
 for state in ("neutral", "protonated_lowest"):
     state_rows = [r for r in fe4 if r["state"] == state]
-    require(len(state_rows) == 7 and sum(r["direction_OK_vs_IE"].lower() == "true" for r in state_rows) == 6, f"Fe4 {state}")
-    mc = [r for r in state_rows if r["selection_id"] == "MC02"][0]
-    require(mc["direction_OK_vs_IE"].lower() == "false" and mc["predicted_higher_by_Fe4_proxy"] == "j", f"Fe4 MC02 {state}")
+    require(len(state_rows) == 7, f"Fe4 row count {state}")
+
+    for row in state_rows:
+        key = (row["series_id"], row["compound_i"], row["compound_j"])
+        require(key in pair_by_key, f"Fe4 pair missing from registry: {key}")
+        pair_row = pair_by_key[key]
+
+        ie_i = float(pair_row["IE_i"])
+        ie_j = float(pair_row["IE_j"])
+        require(ie_i != ie_j, f"Fe4 IE tie: {row['selection_id']} {state}")
+        observed = "i" if ie_i > ie_j else "j"
+
+        eint_i = float(row["Eint_i_eV"])
+        eint_j = float(row["Eint_j_eV"])
+        require(eint_i != eint_j, f"Fe4 Eint tie: {row['selection_id']} {state}")
+        predicted = "i" if eint_i < eint_j else "j"
+        expected_ok = observed == predicted
+
+        require(row["observed_higher_IE"] == observed, f"Fe4 observed winner {row['selection_id']} {state}")
+        require(row["predicted_higher_by_Fe4_proxy"] == predicted, f"Fe4 predicted winner {row['selection_id']} {state}")
+        require((row["direction_OK_vs_IE"].lower() == "true") == expected_ok, f"Fe4 direction call {row['selection_id']} {state}")
+
+    wrong_ids = {
+        r["selection_id"]
+        for r in state_rows
+        if r["direction_OK_vs_IE"].lower() == "false"
+    }
+    n_ok = sum(r["direction_OK_vs_IE"].lower() == "true" for r in state_rows)
+    require(n_ok == 3 and wrong_ids == expected_fe4_wrong, f"Fe4 corrected summary {state}")
+
+    summary_row = [r for r in fe4_summary if r["state"] == state]
+    require(len(summary_row) == 1, f"Fe4 summary row {state}")
+    summary_row = summary_row[0]
+    require(
+        int(summary_row["n_pairs"]) == 7
+        and int(summary_row["n_OK"]) == 3
+        and int(summary_row["n_WRONG"]) == 4
+        and near(summary_row["OK_rate"], 3 / 7),
+        f"Fe4 summary file {state}",
+    )
+
+stability_by_id = {r["selection_id"]: r for r in fe4_stability}
+require(set(stability_by_id) == set(EXPECTED_FE4_IDS := {"MC02", "MC04", "MC05", "MC06", "MC07", "MC08", "MC12"}), "Fe4 stability IDs")
+for selection_id in EXPECTED_FE4_IDS:
+    row = stability_by_id[selection_id]
+    expected_wrong = selection_id in expected_fe4_wrong
+    require(int(row["n_states"]) == 2, f"Fe4 stability state count {selection_id}")
+    require(int(row["n_OK"]) == (0 if expected_wrong else 2), f"Fe4 stability OK count {selection_id}")
+    require(int(row["n_WRONG"]) == (2 if expected_wrong else 0), f"Fe4 stability wrong count {selection_id}")
+    expected_label = "Fe4_proxy_direction_stable_WRONG" if expected_wrong else "Fe4_proxy_direction_stable_OK"
+    require(row["interpretation"] == expected_label, f"Fe4 stability label {selection_id}")
+# END FE4 v1.0.1 regression invariants
 
 fe110 = rows("source_data/adsorption_proxy/fe110_sentinel/fe110_sentinel_direction_audit_v03_fix01.csv")
 require(len(fe110) == 6 and sum(r["direction_OK"].lower() == "true" for r in fe110) == 4, "Fe110 summary")
@@ -113,6 +168,40 @@ require(len(holm) == 6, "Holm row count")
 require([round(float(r["holm_p_adjusted"]), 3) for r in holm] == [0.542, 0.105, 0.316, 0.078, 0.542, 0.316], "Holm values")
 
 master = rows("source_data/master_evidence/master_evidence_table_v03c.csv")
+# BEGIN FE4 v1.0.1 master-evidence alignment
+expected_master_fe4 = {
+    "MC02": "WRONG",
+    "MC04": "WRONG",
+    "MC05": "WRONG",
+    "MC06": "OK",
+    "MC07": "OK",
+    "MC08": "OK",
+    "MC12": "WRONG",
+}
+master_by_id = {r["selection_id"]: r for r in master}
+for selection_id, expected_label in expected_master_fe4.items():
+    require(selection_id in master_by_id, f"master evidence missing {selection_id}")
+    row = master_by_id[selection_id]
+    expected_call = "OK_both_states" if expected_label == "OK" else "WRONG_both_states"
+    require(row["Fe4_direction_call"] == expected_call, f"master Fe4 call {selection_id}")
+    require(row["Fe4_neutral_OK_label"] == expected_label, f"master Fe4 neutral {selection_id}")
+    require(row["Fe4_protonated_lowest_OK_label"] == expected_label, f"master Fe4 protonated {selection_id}")
+
+for selection_id in ("MC04", "MC05", "MC12"):
+    row = master_by_id[selection_id]
+    narrative = " ".join(
+        row.get(key, "")
+        for key in (
+            "claim_scope_v03c",
+            "pair_level_verdict_note_v03c",
+            "dft_pair_interpretation_v03c",
+            "pair_level_verdict_note",
+        )
+    ).lower()
+    require("adsorption proxies recover" not in narrative, f"stale proxy-recovery narrative {selection_id}")
+    require("fe4" in narrative, f"missing Fe4 narrative {selection_id}")
+# END FE4 v1.0.1 master-evidence alignment
+
 mc_master = [r for r in master if r["selection_id"] == "MC02"][0]
 require(
     near(mc_master["perm_global_eligible_dZ_ge_1_obs"], 24)
