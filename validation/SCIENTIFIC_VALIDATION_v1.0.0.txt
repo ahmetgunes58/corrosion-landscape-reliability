@@ -1,0 +1,8 @@
+SCIENTIFIC_VALIDATION=PASS
+series=7 compounds=27 pairs=48 descriptor_calls=864
+figure_layer=v13 standardized outputs
+MC02=xTB 3/9 OK in both states; Fe4 wrong in both; Fe110 wrong; r2SCAN gap/LUMO wrong and HOMO OK
+Holm_adjusted=0.542,0.105,0.316,0.078,0.542,0.316
+github=https://github.com/ahmetgunes58/corrosion-landscape-reliability
+zenodo_doi=10.5281/zenodo.21309691
+release_tag=v1.0.0

@@ -19,7 +19,15 @@
     "r2SCAN-3c"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.0-rc3",
+  "version": "1.0.0",
   "publication_date": "2026-07-11",
-  "notes": "Data, documentation and provenance are CC BY 4.0. Code is additionally distributed under the MIT License. Third-party executables and copyrighted literature PDFs are not included."
+  "notes": "Version-specific DOI: 10.5281/zenodo.21309691. Data, documentation and provenance are CC BY 4.0. Code is additionally distributed under the MIT License. Third-party executables and copyrighted literature PDFs are not included.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ahmetgunes58/corrosion-landscape-reliability",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
 }

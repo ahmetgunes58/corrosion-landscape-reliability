@@ -1,15 +1,15 @@
 # Corrosion Landscape Reliability
 
-Version: **1.0.0-rc3**  
-Prepared: **2026-07-11**  
-Status: **GitHub-ready release candidate; GitHub URL and Zenodo DOI pending**
+Version: **1.0.0**
+Prepared: **2026-07-11**
+Status: **Final release metadata prepared; GitHub public; Zenodo DOI reserved; v1.0.0 tag and Zenodo publication pending**
 
 ## Associated manuscript
 
 > Local descriptor reliability in condition-matched corrosion-inhibitor micro-series: a cliff-aware diagnostic and a robust p-NO₂ counterexample
 
-Author: **Ahmet Güneş**  
-Affiliation: National Defence University, Turkish Naval Academy, Department of Basic Sciences, 34942 Tuzla, Istanbul, Türkiye  
+Author: **Ahmet Güneş**
+Affiliation: National Defence University, Turkish Naval Academy, Department of Basic Sciences, 34942 Tuzla, Istanbul, Türkiye
 ORCID: 0000-0003-0966-4025
 
 ## Scientific purpose
@@ -80,4 +80,10 @@ The underlying literature sources retain their original copyright and must be ci
 
 ## Repository identifiers
 
-GitHub URL and the version-specific Zenodo DOI will be inserted after repository creation and DOI reservation. See `docs/DATA_AVAILABILITY_TEMPLATE.md` and `docs/SUBMISSION_LOCK_CHECKLIST.md`.
+- GitHub: https://github.com/ahmetgunes58/corrosion-landscape-reliability
+- Versioned Zenodo DOI: https://doi.org/10.5281/zenodo.21309691
+- Release tag: `v1.0.0`
+- Data, documentation and author-generated figure provenance: CC BY 4.0
+- Code: MIT License
+
+The Zenodo DOI is reserved for the v1.0.0 archive and becomes registered when the draft record is published.
