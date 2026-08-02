@@ -1,0 +1,8 @@
+﻿claim_type,approved_wording,reason
+RETAIN,Equal-series primitive and family-balanced directional concordance estimates were qualitatively stable across pre-specified margin sensitivity settings.,Overall-score deviations remain small across A1-A10.
+RETAIN,Low-margin calls were treated as indeterminate and assigned neutral 0.5 credit; determinate-call-only results are reported as sensitivity analyses.,Avoids score inflation caused by selective exclusion.
+RETAIN_WITH_LIMIT,"For MC02, the HOMO versus LUMO/gap descriptor-class split remained well outside the most conservative A10 margin thresholds.",All MC02 calls remain determinate at A10.
+REDUCE,The neutral upper-minus-lower contrast was sensitive to the numerical tie policy and is not interpreted as a stable effect.,Sign and magnitude change across margin settings.
+REDUCE,The protonated contrast is retained only as an exploratory pattern.,It is sensitive to both minimum experimental separation and descriptor-margin handling.
+AVOID,Calls below A1/A5/A10 are numerically wrong or chemically equivalent.,"The thresholds are sensitivity margins, not calibrated uncertainty or chemical equivalence limits."
+AVOID,Dropping tied calls provides the corrected descriptor accuracy.,Determinate-call-only scoring can inflate concordance.

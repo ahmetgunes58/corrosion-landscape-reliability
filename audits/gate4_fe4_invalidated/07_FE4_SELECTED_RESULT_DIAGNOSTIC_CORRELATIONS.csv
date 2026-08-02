@@ -1,0 +1,6 @@
+variable,n_selected_compound_state_rows,spearman_rho_vs_Eint,spearman_p,pearson_r_vs_Eint,pearson_p,interpretation
+Fe4_charge_sum_e,20,-0.8661654135338346,7.968256140440851e-07,-0.9078310498820311,3.24985152522257e-08,Exploratory diagnostic only; observations are chemically heterogeneous and not independent.
+gradient_norm_Eh_a0,20,-0.8240601503759398,7.946551309934535e-06,-0.8335410883133858,5.007466756261476e-06,Exploratory diagnostic only; observations are chemically heterogeneous and not independent.
+gap_eV,20,0.26165413533834586,0.2651241095103528,0.145973624483484,0.5391602631098621,Exploratory diagnostic only; observations are chemically heterogeneous and not independent.
+min_Fe_molecule_A,20,-0.02857142857142857,0.9048224147367736,-0.03878743488493725,0.8710271613294154,Exploratory diagnostic only; observations are chemically heterogeneous and not independent.
+molecule_z_span_A,20,0.30225563909774433,0.19523758072220296,0.3051681830870991,0.1907544028590957,Exploratory diagnostic only; observations are chemically heterogeneous and not independent.

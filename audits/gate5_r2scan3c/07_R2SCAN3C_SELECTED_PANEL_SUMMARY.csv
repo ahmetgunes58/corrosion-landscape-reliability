@@ -1,0 +1,5 @@
+﻿metric,r2scan_matches_source_reported_direction,n_selected_pairs,descriptive_match_rate,xtb_r2scan_direction_concordant,n_model_comparisons,model_direction_concordance_rate,inferential_status
+HOMO,4,5,0.8,5,5,1.0,DESCRIPTIVE_ONLY_SELECTED_PANEL
+LUMO,1,5,0.2,4,5,0.8,DESCRIPTIVE_ONLY_SELECTED_PANEL
+gap,2,5,0.4,4,5,0.8,DESCRIPTIVE_ONLY_SELECTED_PANEL
+ALL_15_CALLS,7,15,0.4666666666666667,13,15,0.8666666666666667,DO_NOT_USE_AS_SAMPLE_SIZE_OR_ACCURACY_ESTIMATE

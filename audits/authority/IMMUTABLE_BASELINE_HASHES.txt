@@ -1,0 +1,12 @@
+IMMUTABLE BASELINES
+
+Manuscript v4.2
+SHA-256: 75c5d9505d3d280766d0a3465d1d77463d5bb19e173340d54bd42b65ead4f66d
+Status at C2 audit: MATCH / NOT OVERWRITTEN
+
+Repository v2.0.0-rc2
+SHA-256: 72fddd645f96a2dc183dd68d148d73edea4c2d5dd8cef91edc38f87818d04b89
+Status at C2 audit: MATCH / NOT OVERWRITTEN
+
+Repository v2.0.0-rc3
+Status: NOT YET BUILT

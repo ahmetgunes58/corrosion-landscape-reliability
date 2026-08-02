@@ -1,4 +1,0 @@
-UPLOAD_READINESS=PASS
-files=121
-largest=figures/submission_tiff/CLR_JML_submission_figures_v13_tiff.zip size_MiB=6.28
-secrets=none absolute_paths=none unexpected_placeholders=none

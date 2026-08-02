@@ -1,26 +1,11 @@
-# Scripted figure layer v13
+# Active v4.3-CS figure set
 
-Generate the Graphical Abstract, Figures 1–5 and Figure S1 with:
+The active figure set contains Figures 1-5 and Supporting Figures S1a, S1b, S2, S3 and S4.
+Figures 2-4 and S2-S3 are the Q1-polished v4.3-CS versions. Figure S4 displays the frozen exact within-series label-shuffle reference. The prior v4.2 active figure directory is preserved under `archive/rc2_active_assets/figures/` for provenance only.
 
-```bash
-python figures/scripts/make_all_figures.py
-```
+For the active numerical source data, use `figures/source_data/` and `data/v4_3/`. Old v4.2 figure source tables must not be used to reproduce v4.3-CS Figure 3.
 
-All scripts use release-relative source paths and write to the same standardized directories:
 
-```text
-figures/output_final/svg/
-figures/output_final/pdf/
-figures/output_final/png/
-figures/output_final/tiff/
-```
+## 2026-08-02 final integration
 
-Canonical filenames end in `final_v13`. The generator removes stale generated files before rebuilding and verifies that all 28 expected outputs exist.
-
-Figure provenance, captions, source mapping, visual QC and hashes are stored in `figures/provenance/`. Raw TIFF files are regenerated locally and distributed in the compressed submission bundle under `figures/submission_tiff/` because individual TIFFs may exceed GitHub's file-size limit.
-
-Rebuild the compressed submission TIFF archive after figure generation with:
-
-```bash
-python figures/scripts/package_submission_tiffs.py
-```
+Figure 2 and Figure 3 were replaced under their stable filenames by the author-approved final assets. The corresponding generation scripts and checksum freeze note are included. Numerical source data and captions were unchanged.

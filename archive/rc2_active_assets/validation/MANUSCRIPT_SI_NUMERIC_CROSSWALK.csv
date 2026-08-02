@@ -1,0 +1,22 @@
+﻿claim_id,canonical_expected,searched_token,document,found,status
+corpus_series,seven condition-matched primary-study,seven condition-matched primary-study,manuscript,True,PASS
+corpus_compounds,27 compounds,27 compounds,manuscript,True,PASS
+eligible_pairs,45 Tier-1/Tier-2,45 Tier-1/Tier-2,manuscript,True,PASS
+raw_calls,274 of 810,274 of 810,manuscript,True,PASS
+neutral_primitive_A0,0.569,0.569,manuscript,True,PASS
+neutral_primitive_A10,0.564,0.564,manuscript,True,PASS
+neutral_family_A0,0.587,0.587,manuscript,True,PASS
+neutral_family_A10,0.559,0.559,manuscript,True,PASS
+pooled_raw9,0.565,0.565,manuscript,True,PASS
+equal_series_raw9,0.625,0.625,manuscript,True,PASS
+MC02_dIE,13.951,13.951,manuscript,True,PASS
+Dutta_dIE,8.000,8.000,manuscript,True,PASS
+MC02_primitive,0.333,0.333,manuscript,True,PASS
+MC02_family,0.250,0.250,manuscript,True,PASS
+Dutta_primitive,0.667,0.667,manuscript,True,PASS
+Dutta_family,0.750,0.750,manuscript,True,PASS
+SI_A1_primitive_exact,0.5586,0.5586,SI,True,PASS
+SI_A5_primitive_exact,0.5685,0.5685,SI,True,PASS
+SI_margin_protocol,A1/A5/A10 unit-aware margin grid,A1/A5/A10 unit-aware margin grid,SI,True,PASS
+SI_A10_primitive_exact,0.5641,0.5641,SI,True,PASS
+SI_A10_family_exact,0.5592,0.5592,SI,True,PASS

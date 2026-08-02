@@ -1,101 +1,71 @@
-# Corrosion Landscape Reliability
+# Corrosion Landscape Reliability — canonical v2.0.0
 
-Version: **1.0.1**
-Prepared: **2026-07-11**
-Status: **Correction release v1.0.1; Fe4 direction-audit labels corrected with regression validation**
+**Version:** 2.0.0  
+**Status:** final public archive aligned to manuscript/SI v4.3-CS
+**Version DOI:** [10.5281/zenodo.21755325](https://doi.org/10.5281/zenodo.21755325)  
+**Author:** Ahmet Güneş  
+**ORCID:** 0000-0003-0966-4025
 
-## Associated manuscript
+## Purpose
 
-> Local descriptor reliability in condition-matched corrosion-inhibitor micro-series: a cliff-aware diagnostic and a robust p-NO₂ counterexample
+This repository supports a condition-matched reliability audit of electronic-descriptor interpretations in corrosion-inhibitor series. It quantifies how algebraically repeated frontier-orbital information changes apparent multi-descriptor agreement and tests the remaining primitive summary against a frozen within-series label-shuffle reference.
 
-Author: **Ahmet Güneş**
-Affiliation: National Defence University, Turkish Naval Academy, Department of Basic Sciences, 34942 Tuzla, Istanbul, Türkiye
-ORCID: 0000-0003-0966-4025
+## Audited corpus and principal results
 
-## Scientific purpose
+- 7 literature series, 27 compounds and 45 eligible within-series pairs;
+- 90 neutral/protonated pair-state units and 810 descriptor-direction calls retained as provenance, not independent inferential units;
+- exact same-compound nomination by gap, hardness and softness in 90/90 pair-state units;
+- equal-series raw-nine A0 score 0.6253, family-balanced A0 score 0.5868 and primitive A0 score 0.5694;
+- aggregation difference raw-nine minus primitive: +0.0559;
+- frozen within-series label-shuffle upper-tail p(+1): 0.0813 for primitive A0 and 0.0638 for primitive A10;
+- seven-series heterogeneity retained explicitly rather than collapsed into call-level inference;
+- auditable experimental reporting checklist coverage and bounded local MC02/Dutta/Prajila interpretations.
 
-This repository supports a condition-matched, pair-resolved, activity-cliff-aware audit of local descriptor and adsorption-proxy direction reliability in corrosion-inhibitor micro-series.
+## Core guardrails
 
-The calibrated central claim is that descriptor/proxy direction reliability is local, pair-specific, descriptor-class-dependent, protonation-dependent and model-sensitive. The repository does **not** claim global descriptor failure at activity cliffs, a universal p-NO₂ rule, periodic adsorption thermodynamics, a full-corpus DFT benchmark or a universal predictive QSAR model.
+This is a purposively curated methodological case-study corpus. It is not a global predictive QSAR, systematic review, representative field survey, universal chance-accuracy estimate, periodic adsorption study or surface-mechanism validation. Pair-state calls are not independent evidence units. The invalidated finite Fe(110)-like and Fe4 interaction-energy layers remain only as forensic audit trails. r2SCAN-3c is retained only as a selected neutral fixed-geometry molecular method-sensitivity check.
 
-## Contents
+## Repository map
 
-```text
-source_data/                 Frozen curated tables and audit outputs
-scripts/analysis/            Holm multiplicity-control regeneration
-scripts/validation/          Scientific, structure and checksum validation
-figures/scripts/             Canonical GA, Figure 1–5 and Figure S1 generators
-figures/style/               Shared visual style and palette
-figures/output_final/        Standardized v13 PDF/SVG/PNG outputs
-figures/submission_tiff/     Compressed 600-dpi TIFF submission bundle
-figures/provenance/          v13 manifests, captions, visual QC and hashes
-environment/                 Python dependency list and environment note
-docs/                        Scope, provenance, release and submission documentation
-```
+- `data/canonical/` — frozen canonical registries
+- `data/v4_3/` — v4.3 dependency, score-decomposition, label-shuffle and checklist outputs
+- `data/experimental/`, `data/descriptor/`, `data/tie_margin/` — active audit tables
+- `figures/` — active Figures 1-5 and S1a/S1b/S2-S4, source data and scripts
+- `manuscript/` — audited v4.3-CS manuscript, SI and Highlights candidate files
+- `manuscript_crosswalk/` — numeric, claim and render audits
+- `archive/rc2_active_assets/` — prior rc2 active assets retained for provenance only
+- `audits/` — Gates 1-6 and v4.3-CS audit records
+- `reproduce.py` — standard-library one-command verification of headline values
 
-## Reproduce and validate
-
-Install the Python dependencies listed in `environment/requirements.txt`. On Windows, the complete reporting-layer rebuild and validation sequence is:
-
-```bat
-run_figures_windows.bat
-```
-
-The equivalent cross-platform sequence is:
+## One-command numerical verification
 
 ```bash
-python figures/scripts/make_all_figures.py
-python figures/scripts/package_submission_tiffs.py
-python scripts/validation/validate_release.py
-python scripts/validation/rebuild_release_manifests.py
-python scripts/validation/verify_checksums.py
-python scripts/validation/check_upload_readiness.py
+python reproduce.py
 ```
 
-All figure scripts write to the same standardized directories:
+This verifies corpus counts, four headline scores, the +0.0559 aggregation difference, exact gap/hardness/softness identity, label-shuffle p-values, checklist counts and manuscript headline-number tokens.
 
-```text
-figures/output_final/{svg,pdf,png,tiff}
+## Full release validation
+
+```bash
+python scripts/validation/validate_release_v43_v200.py
 ```
 
-The canonical outputs use `final_v13` filenames. Raw TIFFs are generated locally but are not tracked individually because some exceed GitHub's file-size limit; the complete set is provided in `figures/submission_tiff/CLR_JML_submission_figures_v13_tiff.zip`.
+## Figure regeneration
 
-The validation layer checks the manuscript-facing frozen numerical summaries, the v13 figure layer and the release structure. The reporting, validation and figure layers are script-reproducible; the release does not rerun the underlying quantum-chemical calculations or redistribute third-party executables. `SHA256SUMS.tsv` is an integrity manifest for the current frozen release state. After any intentional figure or metadata rebuild, regenerate `MANIFEST.tsv` and `SHA256SUMS.tsv` before verification.
+`reproduce.py` verifies the numbers, not pixel identity. Active figure-generation scripts and their source tables are stored under `figures/scripts/` and `figures/source_data/`. Rendering can vary slightly with Matplotlib/font versions; numerical source-data equality is the binding criterion.
 
-## Claim guardrails
 
-- No raw cross-source inhibition-efficiency pooling.
-- No universal descriptor-validity or cliff-failure claim.
-- MC02 is a bounded local counterexample, not a universal p-NO₂ rule.
-- Fe₄ and finite Fe(110)-like results are diagnostic finite-cluster proxies, not periodic adsorption thermodynamics.
-- r2SCAN-3c is a selected directional sentinel, not a full benchmark.
-- Explicit chloride bridging, hydrogen-bond networks, competitive adsorption and film packing were not computed.
+## Final figure freeze
 
-## Licensing
+Figure correction work is closed. `Figure2_audit_workflow_v43_Q1_FINAL` contains exactly three dashed checkpoint mappings: Descriptor audit to descriptor information lineage; Reliability outputs to the within-series label-shuffle reference; and Reliability outputs to the proposed minimum reporting checklist. `Figure3_algebraic_redundancy_Q1_FINAL` is the author-approved Q1 REV3 asset. The manuscript, figure directory and checksum manifests use identical files.
 
-- Code: MIT License (`LICENSE`; compatibility copy: `LICENSE-CODE`)
-- Author-generated curation, derived tables, documentation and figure provenance: CC BY 4.0 (`LICENSE-DATA.md`)
+## Archived release identifier
 
-The underlying literature sources retain their original copyright and must be cited as listed in the associated manuscript.
+The final public archive is version `2.0.0` with version-specific DOI [10.5281/zenodo.21755325](https://doi.org/10.5281/zenodo.21755325). The previous published version remains linked through Zenodo versioning and the historical rc2 active assets remain under `archive/rc2_active_assets/` for provenance only.
 
-## Repository identifiers
+## Licences
 
-- GitHub: https://github.com/ahmetgunes58/corrosion-landscape-reliability
-- Versioned Zenodo DOI: https://doi.org/10.5281/zenodo.21314253
-- Release tag: `v1.0.1`
-- Data, documentation and author-generated figure provenance: CC BY 4.0
-- Code: MIT License
-
-Version 1.0.1 is the correction release associated with https://doi.org/10.5281/zenodo.21314253. The immutable v1.0.0 archive remains available at https://doi.org/10.5281/zenodo.21309691.
-
-## Correction in v1.0.1
-
-Version 1.0.1 corrects the Fe4 direction-audit ground-truth labels. In v1.0.0,
-`observed_higher_IE` was carried as `i` for every Fe4 row instead of being derived
-from `IE_i` and `IE_j`. The Fe4 interaction energies and selected orientations are
-unchanged. The corrected Fe4 result is 3/7 OK in both neutral and lowest-energy
-protonated states; MC02, MC04, MC05 and MC12 are wrong, while MC06, MC07 and MC08
-are correct. The descriptor audit (864 calls), cliff-control statistics, finite
-Fe(110)-like sentinel, r2SCAN-3c sentinel and MC02-specific figure content are
-unchanged. Full scope and provenance are documented in
-`source_data/adsorption_proxy/fe4/FE4_DIRECTION_CORRECTION_v1.0.1.md`.
+- Code: MIT (`LICENSE-CODE`)
+- Author-generated data, documentation and figure provenance: CC BY 4.0 (`LICENSE-DATA.md`)
+- Third-party executables and copyrighted literature PDFs are not included.

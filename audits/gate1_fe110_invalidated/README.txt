@@ -1,0 +1,1 @@
+This package was generated from the uploaded archive. The CSV files contain all numerical diagnostics used in the report. Source input/output files are not redistributed in this audit package; they remain in the user's original archive.

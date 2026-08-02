@@ -1,0 +1,82 @@
+# V4.3-CS Claim and Guardrail Audit
+
+**Result: PASS**
+
+- Invalidated Fe(110) interaction-energy layer remains excluded.
+- r2SCAN-3c is described only as a selected fixed-geometry molecular sensitivity check.
+- Pair and call counts are not treated as independent experimental units.
+- Label-shuffle probabilities retain corpus-specific bounded language.
+- Checklist coverage is limited to the auditable experimental subset.
+- Internal drafting notes do not appear in manuscript or SI.
+
+## Automated checks
+
+- [PASS] **immutable_v4_2_hash**
+- [PASS] **immutable_rc2_hash**
+- [PASS] **title_exact**
+- [PASS] **full_manuscript_word_count**: words=6415
+- [PASS] **manuscript_structure**
+- [PASS] **results_order**: [17714, 18583, 21101, 22321, 23302, 25086, 27198]
+- [PASS] **main_assets**: tables=5 images=5
+- [PASS] **si_assets**: tables=28 images=5
+- [PASS] **si_sections_S1_to_S18**
+- [PASS] **si_new_material**
+- [PASS] **no_internal_skeleton_notes**
+- [PASS] **required_Fe_transparency**
+- [PASS] **r2scan_scope_guardrail**
+- [PASS] **no_unacceptable_p_language**
+- [PASS] **p_language_present**
+- [PASS] **calls_not_independent**
+- [PASS] **checklist_subset_guardrail**
+- [PASS] **canonical90_provenance**
+- [PASS] **old_figure_names_removed**
+- [PASS] **numeric_series_count**: source=7.0 reported=7
+- [PASS] **numeric_compound_count**: source=27.0 reported=27
+- [PASS] **numeric_eligible_pairs**: source=45.0 reported=45
+- [PASS] **numeric_pair_state_units**: source=90.0 reported=90
+- [PASS] **numeric_descriptor_calls**: source=810.0 reported=810
+- [PASS] **numeric_raw9_A0**: source=0.625321239606954 reported=0.6253
+- [PASS] **numeric_family_A0**: source=0.5867913832199546 reported=0.5868
+- [PASS] **numeric_primitive_A0**: source=0.5693877551020408 reported=0.5694
+- [PASS] **numeric_raw9_minus_primitive**: source=0.0559334845049132 reported=0.0559
+- [PASS] **numeric_pooled_raw9**: source=0.565432098765432 reported=0.5654
+- [PASS] **numeric_A0_shuffle_observed**: source=0.5693877551020409 reported=0.5694
+- [PASS] **numeric_A0_shuffle_p**: source=0.0813446709836278 reported=0.0813
+- [PASS] **numeric_A0_shuffle_low**: source=0.4056689342403628 reported=0.4057
+- [PASS] **numeric_A0_shuffle_high**: source=0.5943310657596372 reported=0.5943
+- [PASS] **numeric_A10_shuffle_observed**: source=0.5640589569160998 reported=0.5641
+- [PASS] **numeric_A10_shuffle_p**: source=0.0637649212521178 reported=0.0638
+- [PASS] **numeric_A10_shuffle_low**: source=0.4216553287981859 reported=0.4217
+- [PASS] **numeric_A10_shuffle_high**: source=0.5783446712018141 reported=0.5783
+- [PASS] **numeric_identity_homo_lumo_gap_eV_hardness_eta_eV**: source=1.0 reported=1.0
+- [PASS] **numeric_identity_homo_lumo_gap_eV_softness_S_eV_inv**: source=1.0 reported=1.0
+- [PASS] **numeric_identity_E_HOMO_eV_electronegativity_chi_eV**: source=0.9222222222222224 reported=0.9222222222
+- [PASS] **numeric_identity_E_LUMO_eV_electrophilicity_omega_eV**: source=0.8222222222222222 reported=0.8222222222
+- [PASS] **numeric_series_min_indazole**: source=0.3333333333333333 reported=0.3333
+- [PASS] **numeric_series_max_prajila**: source=0.7777777777777777 reported=0.7778
+- [PASS] **numeric_series_upad**: source=0.5079365079365079 reported=0.5079
+- [PASS] **numeric_A1_ties**: source=59.0 reported=59
+- [PASS] **numeric_A5_ties**: source=154.0 reported=154
+- [PASS] **numeric_A10_ties**: source=274.0 reported=274
+- [PASS] **numeric_checklist_EXP01**: source=7 reported=7
+- [PASS] **numeric_checklist_EXP06**: source=7 reported=7
+- [PASS] **numeric_checklist_EXP07**: source=2 reported=2
+- [PASS] **numeric_checklist_EXP08**: source=1 reported=1
+- [PASS] **numeric_checklist_EXP10**: source=1 reported=1
+- [PASS] **claim_token_0.6253**
+- [PASS] **claim_token_0.5868**
+- [PASS] **claim_token_0.5694**
+- [PASS] **claim_token_+0.0559**
+- [PASS] **claim_token_0.0813**
+- [PASS] **claim_token_0.0638**
+- [PASS] **claim_token_0.3333**
+- [PASS] **claim_token_0.7778**
+- [PASS] **claim_token_0.5079**
+- [PASS] **claim_token_13.951**
+- [PASS] **highlights_five**: n=5
+- [PASS] **highlights_char_limit**: max=79
+- [PASS] **render_page_counts**: main=14 si=31 highlights=1
+- [PASS] **a11y_Gunes_CLR_Manuscript_v4_3_CS**: {'high': 0, 'medium': 0, 'low': 0}
+- [PASS] **a11y_Gunes_CLR_Supplementary_Information_v4_3_CS**: {'high': 0, 'medium': 0, 'low': 0}
+- [PASS] **a11y_Gunes_CLR_Highlights_v4_3_CS**: {'high': 0, 'medium': 0, 'low': 0}
+- [PASS] **reference_count**: n=27

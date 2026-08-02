@@ -1,0 +1,13 @@
+category,wording
+USE,condition-matched within each source series
+USE,source-reported inhibition-efficiency ordering
+USE,formal uncertainty was assessable for only one of seven selected endpoints
+USE,nine of ten Dutta pair directions were resolved in the propagated approximate 95% audit
+USE,primary and secondary electrochemical methods gave concordant rank directions in five series
+USE,"MC02 shows a large source-reported separation, but its experimental uncertainty was not reported"
+AVOID,experimentally significant winner for every pair
+AVOID,all 45 pair directions are resolved
+AVOID,no contrast effect exists
+AVOID,protonation improves descriptor reliability
+AVOID,five of five series prove a positive protonated effect
+AVOID,cross-method concordance substitutes for replicate uncertainty

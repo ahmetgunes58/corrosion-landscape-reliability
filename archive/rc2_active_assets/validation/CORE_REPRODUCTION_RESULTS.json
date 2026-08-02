@@ -1,0 +1,21 @@
+{
+  "series_count": 7,
+  "pair_count": 45,
+  "pair_state_count": 90,
+  "raw_call_count": 810,
+  "tier_counts": {
+    "A": 9,
+    "B": 1,
+    "C": 13,
+    "D": 22
+  },
+  "neutral_primitive_equal_series": 0.5693877551020408,
+  "neutral_family_equal_series": 0.5867913832199546,
+  "neutral_raw9_pooled": 0.565432098765432,
+  "neutral_raw9_equal_series": 0.625321239606954,
+  "A1_ties": 59,
+  "A5_ties": 154,
+  "A10_ties": 274,
+  "A10_neutral_primitive_score": 0.5640589569160998,
+  "A10_neutral_family_balanced_score": 0.559155328798186
+}

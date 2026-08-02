@@ -1,7 +1,7 @@
 {
-  "title": "Corrosion Landscape Reliability: data, scripts and figures for local descriptor-reliability mapping",
+  "title": "Corrosion Landscape Reliability: canonical v2 data and audits for electronic-descriptor reliability in inhibitor micro-series",
   "upload_type": "dataset",
-  "description": "Frozen curated tables, validation code, standardized v13 scripted figures and provenance supporting a condition-matched, pair-resolved, activity-cliff-aware local descriptor/proxy reliability diagnostic for corrosion-inhibitor micro-series. Version 1.0.1 corrects the Fe4 observed-direction labels and derived summaries while leaving the interaction energies, selected orientations, descriptor audit, cliff-control statistics, Fe(110)-like sentinel, r2SCAN-3c sentinel and MC02-specific figure content unchanged. The release does not claim global cliff-enriched descriptor failure, a universal p-NO2 rule, periodic adsorption thermodynamics or a full-corpus DFT benchmark.",
+  "description": "Canonical data, audit trails, selected raw calculations, active Q1-polished figures and validation code supporting a condition-matched audit of electronic-descriptor information reuse in corrosion-inhibitor micro-series. The release quantifies aggregation effects from algebraically repeated descriptors, includes a frozen within-series label-shuffle reference and an auditable reporting-checklist coverage analysis, while excluding invalidated Fe4 and finite Fe(110)-like layers from active evidence.",
   "creators": [
     {
       "name": "Güneş, Ahmet",
@@ -11,23 +11,32 @@
   ],
   "keywords": [
     "corrosion inhibitors",
-    "activity cliffs",
-    "descriptor reliability",
-    "local applicability domain",
+    "electronic descriptors",
+    "information reuse",
+    "directional concordance",
+    "experimental provenance",
+    "label-shuffle reference",
+    "series clustering",
     "GFN2-xTB",
-    "adsorption-aware proxy",
     "r2SCAN-3c"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.1",
-  "publication_date": "2026-07-11",
-  "notes": "Correction release. Version-specific DOI: 10.5281/zenodo.21314253. Previous immutable version: 10.5281/zenodo.21309691. The Fe4 observed-direction labels, derived summaries, master-evidence interpretation and regression validation were corrected. Data, documentation and provenance are CC BY 4.0. Code is additionally distributed under the MIT License. Third-party executables and copyrighted literature PDFs are not included.",
+  "version": "2.0.0",
+  "publication_date": "2026-08-02",
+  "notes": "Final public v2.0.0 archive aligned to manuscript/SI v4.3-CS and the author-approved figure freeze. Invalidated Fe layers are retained as forensic audit trails only.",
   "related_identifiers": [
     {
       "identifier": "https://github.com/ahmetgunes58/corrosion-landscape-reliability",
       "relation": "isSupplementTo",
       "scheme": "url",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.21314253",
+      "relation": "isNewVersionOf",
+      "scheme": "doi",
+      "resource_type": "dataset"
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.21755325"
 }

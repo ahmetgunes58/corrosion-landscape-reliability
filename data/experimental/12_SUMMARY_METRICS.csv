@@ -1,0 +1,9 @@
+metric,value,status
+Series condition-matched at selected endpoint,7/7,PASS
+Compound endpoint values matching source-reported IE,27/27,PASS
+Eligible pairs with formal replicate uncertainty assessable,10/45,LIMITED
+Formally assessable Dutta pairs resolved at approximate 95%,9/10,PARTIAL_PASS
+Eligible pair directions numerically concordant across two methods,23/23,DESCRIPTIVE_PASS
+Eligible pairs with no formal uncertainty assessment,35/45,FAIL_FOR_CONFIRMATORY_INFERENCE
+Fe(110)-like layer included,No,PASS
+Overall Gate 3,CONDITIONAL PASS,SOURCE_DIRECTION_AUDIT_ONLY

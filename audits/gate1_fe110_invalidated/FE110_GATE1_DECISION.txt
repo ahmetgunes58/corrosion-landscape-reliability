@@ -1,0 +1,13 @@
+FE110 SENTINEL GATE DECISION
+
+STATUS: FAIL / INVALIDATED / QUARANTINED
+
+Required manuscript action:
+1. Remove all finite Fe(110)-like energies, direction calls, rates and convergence claims.
+2. Remove this layer from the abstract, Figure 5, Methods, Results, Conclusions and SI evidence maps.
+3. Do not describe MC02 as supported by two surface-aware proxies.
+4. Preserve the archived v1.0.1 release unchanged; issue a later transparent replacement release only after the full v2 reanalysis is frozen.
+5. Continue the v2 reanalysis with descriptor-family dependence, ΔZ redesign, series-clustered inference and experimental-uncertainty audit.
+
+Reason:
+The input generator produced severe Fe-molecule overlaps; the calculations are high-gradient single points on a closed-shell Fe40 cluster; xTB charges show multi-electron transfer artefacts; and pair directions are orientation-dependent.

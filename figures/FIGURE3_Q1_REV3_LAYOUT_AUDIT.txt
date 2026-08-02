@@ -1,0 +1,8 @@
+Figure 3 Q1 REV3 layout audit
+STATUS=PASS
+canonical_units=90
+gap_eta_S_identity=1.000000000000
+raw9_minus_primitive=0.055933484505
+primitive_A0_interval_includes_0.5=True
+primitive_A10_interval_includes_0.5=True
+panel_A_text_outside_axes=[]

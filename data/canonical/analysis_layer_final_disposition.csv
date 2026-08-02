@@ -1,0 +1,12 @@
+﻿analysis_layer,status,allowed_role,prohibited_role
+Condition_matched_source_reported_pair_directions,RETAIN_CORE,Experimental ordering target with evidence-tier qualification,Universal ground truth or significance claim for all pairs
+Neutral_and_protonated_GFN2_xTB_descriptors,RETAIN_CORE,Local pair-direction audit at frozen molecular states,"Global QSAR, universal ranking, or adsorption mechanism"
+Primitive_score_HOMO_LUMO_dipole,RETAIN_PRIMARY,Low-redundancy primary reliability score,Independent three-test inferential sample
+Four_family_balanced_score,RETAIN_PRIMARY,Family-balanced reliability summary,Nine independent descriptor votes
+Legacy_raw9_score,RETAIN_COMPARATOR_ONLY,Historical comparator in SI,Primary result or effective sample size
+Shared_DZ_ge_1_cliff_axis,RETIRE,Historical diagnostic explaining why v1 inference changed,Common cross-series activity-cliff definition
+Within_series_raw_dIE_contrast_rank,RETAIN_EXPLORATORY,Within-series magnitude ordering for sensitivity contrasts,Activity-cliff label or experimental significance
+Fisher_Holm_call_level_inference,REMOVE,None in revised results,Inferential evidence
+Fe110_like_proxy,INVALIDATED_REMOVE,Audit trail only,Any scientific support
+Fe4_proxy,INVALIDATED_REMOVE,Audit trail only,"Adsorption, coordination, validation, or MC02 support"
+r2SCAN3c_selected_neutral_sentinel,RETAIN_WITH_STRICT_LIMITATION,Selected fixed-geometry molecular method-sensitivity result,"Independent validation, benchmark, protonation robustness, adsorption, or mechanism"

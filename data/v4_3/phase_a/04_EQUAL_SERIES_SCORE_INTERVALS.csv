@@ -1,0 +1,5 @@
+summary_code,interval_label,lower,upper,note
+RAW9_A0,not_applicable,,,No frozen series-resampling interval tracked for the raw-nine legacy comparator.
+FAMILY_BALANCED_A0,series_resampling_sensitivity_interval,0.4578231292517007,0.6886904761904761,series-resampling sensitivity interval; not a population confidence interval or equivalence test
+PRIMITIVE_A0,series_resampling_sensitivity_interval,0.4705215419501133,0.6609977324263038,series-resampling sensitivity interval; not a population confidence interval or equivalence test
+PRIMITIVE_A10,series_resampling_sensitivity_interval,0.4801587301587301,0.6315192743764172,series-resampling sensitivity interval; not a population confidence interval or equivalence test

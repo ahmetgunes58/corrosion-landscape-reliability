@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-07-29T09:20:20+00:00",
+  "gate": "GATE_6_DESCRIPTOR_TIE_MARGIN",
+  "eligible_pairs": 45,
+  "pair_state_units": 90,
+  "raw_descriptor_calls": 810,
+  "absolute_tie_counts": {
+    "A1": 59,
+    "A5": 154,
+    "A10": 274
+  },
+  "primary_tie_rule": "neutral_credit_0p5",
+  "gate_decision": "PASS_WITH_CLAIM_REFINEMENT",
+  "overall_score_architecture": "ROBUST",
+  "neutral_contrast": "MARGIN_POLICY_SENSITIVE_NOT_HEADLINE",
+  "protonated_contrast": "EXPLORATORY_ONLY",
+  "mc02_margin_status": "18_OF_18_DETERMINATE_AT_A10",
+  "next_step": "MANUSCRIPT_V4_1_AND_SI_REVISION"
+}

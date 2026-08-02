@@ -1,0 +1,2 @@
+layer,v2_status,included_in_reanalysis,reason,required_manuscript_action
+finite_Fe110_like_sentinel,EXCLUDED_INVALIDATED,False,"Forensic audit found severe Fe–molecule overlaps, high-gradient single-point geometries, multi-electron charge-transfer artefacts and orientation-dependent direction calls.","Remove Fe(110)-like values, rates, directional claims and convergence language from all manuscript/SI layers."

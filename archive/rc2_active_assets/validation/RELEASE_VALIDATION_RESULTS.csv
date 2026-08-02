@@ -1,0 +1,55 @@
+﻿check,status,observed,expected
+release_version,PASS,2.0.0-rc2,2.0.0-rc2
+series_count,PASS,7,7
+compound_count,PASS,27,27
+pair_count,PASS,45,45
+pair_state_count,PASS,90,90
+call_count,PASS,810,810
+states,PASS,"['neutral', 'protonated_lowest']","['neutral', 'protonated_lowest']"
+tier3_absent,PASS,0,0
+fe110_excluded,PASS,{'EXCLUDED_INVALIDATED': 90},EXCLUDED_INVALIDATED
+fe4_excluded,PASS,{'EXCLUDED_INVALIDATED': 90},EXCLUDED_INVALIDATED
+evidence_tiers,PASS,"{'D': 22, 'C': 13, 'A': 9, 'B': 1}","{'A': 9, 'B': 1, 'C': 13, 'D': 22}"
+A1_tie_count,PASS,59,59
+A5_tie_count,PASS,154,154
+A10_tie_count,PASS,274,274
+no_active_adsorption_data,PASS,False,False
+manuscript_numeric_crosswalk,PASS,"{'rows': 21, 'status': {'PASS': 21}}",21 PASS
+figure_integration_crosswalk,PASS,"{'rows': 31, 'status': {'PASS': 31}}",31 PASS
+manuscript_hash_record,PASS,"['75c5d9505d3d280766d0a3465d1d77463d5bb19e173340d54bd42b65ead4f66d  Gunes_CLR_Manuscript_v4_2.docx', '7e7ede7bc6736c94c2dacbaea1aafa3b5a6a59dc012818602030e217ea11aab3  Gunes_CLR_Supplementary_Information_v4_2.docx']",two SHA-256 DOCX records
+figure_package_hash_record,PASS,dc7634f87a3afeeff4a8a3271fd14514e758b77b7cc849fc43e2da514bb3f621  CLR_Q1_FINAL_FIGURES_v1_1_fix1.zip,valid figure package record
+figure_manifest_integrity,PASS,"{'rows': 39, 'bad': [], 'coverage_delta': []}",all figure files hash-covered
+figure_structure_registry,PASS,"{'rows': 27, 'valid': 27, 'unique': 27}",27/27 valid unique
+prajila_order,PASS,"[94.05, 95.19, 97.02]",HATD < MATD < DMATD
+figure1_chevron_direction,PASS,corrected,left-pointing chevrons
+figure1_caption_order,PASS,present,present
+figure5_nonzero_margin,PASS,present,present
+Figure1_chemical_context_FINAL_pdf,PASS,42390,>1000 bytes
+Figure1_chemical_context_FINAL_svg,PASS,129506,>1000 bytes
+Figure1_chemical_context_FINAL_png,PASS,321637,>1000 bytes
+Figure2_audit_workflow_FINAL_pdf,PASS,26003,>1000 bytes
+Figure2_audit_workflow_FINAL_svg,PASS,6680,>1000 bytes
+Figure2_audit_workflow_FINAL_png,PASS,156042,>1000 bytes
+Figure3_naive_vs_audited_FINAL_pdf,PASS,30965,>1000 bytes
+Figure3_naive_vs_audited_FINAL_svg,PASS,85252,>1000 bytes
+Figure3_naive_vs_audited_FINAL_png,PASS,337338,>1000 bytes
+Figure4_tie_margin_sensitivity_FINAL_pdf,PASS,24647,>1000 bytes
+Figure4_tie_margin_sensitivity_FINAL_svg,PASS,71537,>1000 bytes
+Figure4_tie_margin_sensitivity_FINAL_png,PASS,396472,>1000 bytes
+Figure5_bounded_MC02_FINAL_pdf,PASS,43071,>1000 bytes
+Figure5_bounded_MC02_FINAL_svg,PASS,115707,>1000 bytes
+Figure5_bounded_MC02_FINAL_png,PASS,477696,>1000 bytes
+FigureS1a_structure_atlas_FINAL_pdf,PASS,36877,>1000 bytes
+FigureS1a_structure_atlas_FINAL_svg,PASS,148042,>1000 bytes
+FigureS1a_structure_atlas_FINAL_png,PASS,627529,>1000 bytes
+FigureS1b_structure_atlas_FINAL_pdf,PASS,51545,>1000 bytes
+FigureS1b_structure_atlas_FINAL_svg,PASS,187918,>1000 bytes
+FigureS1b_structure_atlas_FINAL_png,PASS,673706,>1000 bytes
+legacy_single_S1_absent,PASS,absent,absent
+r2scan_inputs,PASS,8,8
+r2scan_outputs,PASS,8,8
+fe4_success_claim,PASS,[],[]
+fe110_success_claim,PASS,[],[]
+independent_validation_claim,PASS,[],[]
+protonation_improves_claim,PASS,[],[]
+cliff_enrichment_claim,PASS,[],[]

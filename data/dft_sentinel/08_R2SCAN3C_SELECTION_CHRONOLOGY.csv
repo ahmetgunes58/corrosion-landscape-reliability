@@ -1,0 +1,7 @@
+﻿stage,timestamp,evidence,chronology_interpretation
+Sentinel targets and scripts frozen,2026-07-09T09:51:32,Target file already names L3/L6 MC02 use and the full eight-compound panel.,Panel and MC02 role were specified before ORCA calculations.
+ORCA inputs generated,2026-07-09T09:57:34,8/8 neutral xTB geometries copied into fixed r2SCAN-3c inputs.,Input protocol fixed before outputs.
+ORCA outputs produced,2026-07-09T10:05:34 to 2026-07-09T10:09:02,Eight output timestamps.,Execution followed the frozen target panel.
+Descriptor registry parsed,2026-07-09T10:10:30,Final energy and frontier orbitals parsed for 8/8 compounds.,Parsing occurred after all calculations.
+Pair plan finalized and direction audit built,2026-07-09T10:17:10,Optional MC04/MC05 experimental directions were filled from the master registry.,"The exact compound panel was pre-DFT, but the final pair-plan file is not a preregistration."
+Upstream MC02 selection,before r2SCAN-3c; exact pre-analysis registration absent,MC02 was selected from the earlier experimental/xTB reliability audit.,"r2SCAN-3c is a selected method-sensitivity check, not independent external validation."

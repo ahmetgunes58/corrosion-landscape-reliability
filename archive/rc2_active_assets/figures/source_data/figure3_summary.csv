@@ -1,0 +1,9 @@
+label,score,role
+"Pooled raw-9
+(call-weighted)",0.565432098765432,legacy
+"Equal-series
+raw-9",0.625321239606954,legacy
+"Equal-series
+primitive",0.5693877551020408,primary
+"A10 tie-adjusted
+primitive",0.5640589569160998,primary_margin

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite the versioned Zenodo record and the associated manuscript."
-title: "Corrosion Landscape Reliability: data, scripts and figures for local descriptor-reliability mapping"
+message: "Please cite the version-specific Zenodo record 10.5281/zenodo.21755325 and associated manuscript."
+title: "Corrosion Landscape Reliability: canonical v2 data and audits for electronic-descriptor reliability in inhibitor micro-series"
 type: dataset
-version: 1.0.1
-date-released: 2026-07-11
-doi: "10.5281/zenodo.21314253"
-url: "https://doi.org/10.5281/zenodo.21314253"
+version: 2.0.0
+date-released: 2026-08-02
+url: "https://github.com/ahmetgunes58/corrosion-landscape-reliability"
 repository-code: "https://github.com/ahmetgunes58/corrosion-landscape-reliability"
+doi: "10.5281/zenodo.21755325"
 authors:
   - family-names: "Güneş"
     given-names: "Ahmet"
@@ -14,10 +14,12 @@ authors:
     affiliation: "National Defence University, Turkish Naval Academy, Department of Basic Sciences, 34942 Tuzla, Istanbul, Türkiye"
 keywords:
   - corrosion inhibitors
-  - activity cliffs
-  - descriptor reliability
-  - local applicability domain
+  - electronic descriptors
+  - information reuse
+  - directional concordance
+  - experimental provenance
+  - label-shuffle reference
+  - series clustering
   - GFN2-xTB
-  - adsorption-aware proxy
   - r2SCAN-3c
 license: CC-BY-4.0

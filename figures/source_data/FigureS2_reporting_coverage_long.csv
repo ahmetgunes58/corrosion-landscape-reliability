@@ -1,0 +1,71 @@
+series_id,source_short,item_id,status,evidence,item_name,series_short,status_code,item_short
+S_UPAD,Upadhyay et al. 2021,EXP01,PASS,Mild steel,metal_or_substrate,UPAD,3,EXP01: metal or substrate
+S_UPAD,Upadhyay et al. 2021,EXP02,PASS,1 N HCl,electrolyte_acid_concentration,UPAD,3,EXP02: electrolyte acid concentration
+S_UPAD,Upadhyay et al. 2021,EXP03,PASS,303 K,temperature,UPAD,3,EXP03: temperature
+S_UPAD,Upadhyay et al. 2021,EXP04,PASS,0.01 M,inhibitor_concentration,UPAD,3,EXP04: inhibitor concentration
+S_UPAD,Upadhyay et al. 2021,EXP05,PASS,4 h immersion to attain OCP,exposure_or_ocp_stabilization,UPAD,3,EXP05: exposure or ocp stabilization
+S_UPAD,Upadhyay et al. 2021,EXP06,PASS,EIS inhibition efficiency from Rct; Table 1,selected_endpoint_and_source_location,UPAD,3,EXP06: selected endpoint and source location
+S_UPAD,Upadhyay et al. 2021,EXP07,ABSENT,Not reported,replicate_count_selected_endpoint,UPAD,1,EXP07: replicate count selected endpoint
+S_UPAD,Upadhyay et al. 2021,EXP08,ABSENT,Not reported,dispersion_uncertainty_selected_endpoint,UPAD,1,EXP08: dispersion uncertainty selected endpoint
+S_UPAD,Upadhyay et al. 2021,EXP09,PASS,IE values are derived to four decimals from Rct point estimates without reported uncertainty.,source_anomaly_disclosure,UPAD,3,EXP09: source anomaly disclosure
+S_UPAD,Upadhyay et al. 2021,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable,formal_pair_direction_assessment,UPAD,0,EXP10: formal pair direction assessment
+S_DUTTA,Dutta et al. 2017,EXP01,PASS,Mild steel,metal_or_substrate,DUTTA,3,EXP01: metal or substrate
+S_DUTTA,Dutta et al. 2017,EXP02,PASS,1 M HCl,electrolyte_acid_concentration,DUTTA,3,EXP02: electrolyte acid concentration
+S_DUTTA,Dutta et al. 2017,EXP03,PASS,303 K / approximately 30 °C,temperature,DUTTA,3,EXP03: temperature
+S_DUTTA,Dutta et al. 2017,EXP04,PASS,1.00 mM,inhibitor_concentration,DUTTA,3,EXP04: inhibitor concentration
+S_DUTTA,Dutta et al. 2017,EXP05,PASS,Rest potential recorded after approximately 45 min,exposure_or_ocp_stabilization,DUTTA,3,EXP05: exposure or ocp stabilization
+S_DUTTA,Dutta et al. 2017,EXP06,PASS,EIS inhibition efficiency from Rp; Table 3,selected_endpoint_and_source_location,DUTTA,3,EXP06: selected endpoint and source location
+S_DUTTA,Dutta et al. 2017,EXP07,PASS,Electrochemical experiments carried out in triplicate,replicate_count_selected_endpoint,DUTTA,3,EXP07: replicate count selected endpoint
+S_DUTTA,Dutta et al. 2017,EXP08,PASS,Mean ± SD reported for Rp; n = 3,dispersion_uncertainty_selected_endpoint,DUTTA,3,EXP08: dispersion uncertainty selected endpoint
+S_DUTTA,Dutta et al. 2017,EXP09,PASS,None affecting selected endpoint.,source_anomaly_disclosure,DUTTA,3,EXP09: source anomaly disclosure
+S_DUTTA,Dutta et al. 2017,EXP10,PASS,RESOLVED_95=9; UNRESOLVED_95=1,formal_pair_direction_assessment,DUTTA,3,EXP10: formal pair direction assessment
+S_PRAJILA,Prajila and Joseph 2017,EXP01,PASS,Mild steel,metal_or_substrate,PRAJILA,3,EXP01: metal or substrate
+S_PRAJILA,Prajila and Joseph 2017,EXP02,PASS,0.5 N HCl,electrolyte_acid_concentration,PRAJILA,3,EXP02: electrolyte acid concentration
+S_PRAJILA,Prajila and Joseph 2017,EXP03,PASS,303 K,temperature,PRAJILA,3,EXP03: temperature
+S_PRAJILA,Prajila and Joseph 2017,EXP04,PASS,400 ppm,inhibitor_concentration,PRAJILA,3,EXP04: inhibitor concentration
+S_PRAJILA,Prajila and Joseph 2017,EXP05,PASS,1 h immersion to establish OCP,exposure_or_ocp_stabilization,PRAJILA,3,EXP05: exposure or ocp stabilization
+S_PRAJILA,Prajila and Joseph 2017,EXP06,PASS,EIS inhibition efficiency from Rct; Table 3,selected_endpoint_and_source_location,PRAJILA,3,EXP06: selected endpoint and source location
+S_PRAJILA,Prajila and Joseph 2017,EXP07,ABSENT,Not reported,replicate_count_selected_endpoint,PRAJILA,1,EXP07: replicate count selected endpoint
+S_PRAJILA,Prajila and Joseph 2017,EXP08,ABSENT,Not reported,dispersion_uncertainty_selected_endpoint,PRAJILA,1,EXP08: dispersion uncertainty selected endpoint
+S_PRAJILA,Prajila and Joseph 2017,EXP09,PASS,MATD 303 K/400 ppm corrosion-rate entry appears as 6.95; Rct and IE remain internally consistent.,source_anomaly_disclosure,PRAJILA,3,EXP09: source anomaly disclosure
+S_PRAJILA,Prajila and Joseph 2017,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable,formal_pair_direction_assessment,PRAJILA,0,EXP10: formal pair direction assessment
+S_OKEY,Okey et al. 2020,EXP01,PASS,Mild steel,metal_or_substrate,OKEY,3,EXP01: metal or substrate
+S_OKEY,Okey et al. 2020,EXP02,PASS,1 M HCl,electrolyte_acid_concentration,OKEY,3,EXP02: electrolyte acid concentration
+S_OKEY,Okey et al. 2020,EXP03,PASS,303 K,temperature,OKEY,3,EXP03: temperature
+S_OKEY,Okey et al. 2020,EXP04,PASS,1.00 mM,inhibitor_concentration,OKEY,3,EXP04: inhibitor concentration
+S_OKEY,Okey et al. 2020,EXP05,PASS,30 min OCP stabilization,exposure_or_ocp_stabilization,OKEY,3,EXP05: exposure or ocp stabilization
+S_OKEY,Okey et al. 2020,EXP06,PASS,Potentiodynamic-polarization inhibition efficiency from icorr; Table 1,selected_endpoint_and_source_location,OKEY,3,EXP06: selected endpoint and source location
+S_OKEY,Okey et al. 2020,EXP07,ABSENT,Not reported,replicate_count_selected_endpoint,OKEY,1,EXP07: replicate count selected endpoint
+S_OKEY,Okey et al. 2020,EXP08,ABSENT,Not reported,dispersion_uncertainty_selected_endpoint,OKEY,1,EXP08: dispersion uncertainty selected endpoint
+S_OKEY,Okey et al. 2020,EXP09,PASS,None affecting selected endpoint.,source_anomaly_disclosure,OKEY,3,EXP09: source anomaly disclosure
+S_OKEY,Okey et al. 2020,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable,formal_pair_direction_assessment,OKEY,0,EXP10: formal pair direction assessment
+S_ODEW,Odewole et al. 2021,EXP01,PASS,Mild steel,metal_or_substrate,ODEW,3,EXP01: metal or substrate
+S_ODEW,Odewole et al. 2021,EXP02,PASS,0.1 M HCl,electrolyte_acid_concentration,ODEW,3,EXP02: electrolyte acid concentration
+S_ODEW,Odewole et al. 2021,EXP03,PASS,303 K,temperature,ODEW,3,EXP03: temperature
+S_ODEW,Odewole et al. 2021,EXP04,PASS,0.0010 M,inhibitor_concentration,ODEW,3,EXP04: inhibitor concentration
+S_ODEW,Odewole et al. 2021,EXP05,PASS,4 h immersion,exposure_or_ocp_stabilization,ODEW,3,EXP05: exposure or ocp stabilization
+S_ODEW,Odewole et al. 2021,EXP06,PASS,Gravimetric inhibition efficiency; Table 1,selected_endpoint_and_source_location,ODEW,3,EXP06: selected endpoint and source location
+S_ODEW,Odewole et al. 2021,EXP07,PASS,Triplicate analyses; mean recorded,replicate_count_selected_endpoint,ODEW,3,EXP07: replicate count selected endpoint
+S_ODEW,Odewole et al. 2021,EXP08,ABSENT,SD/SE/CI not reported,dispersion_uncertainty_selected_endpoint,ODEW,1,EXP08: dispersion uncertainty selected endpoint
+S_ODEW,Odewole et al. 2021,EXP09,PASS,NPPABT IE 64.93% is not exactly reproducible from the rounded CR values (63.46%); likely based on unrounded weights.,source_anomaly_disclosure,ODEW,3,EXP09: source anomaly disclosure
+S_ODEW,Odewole et al. 2021,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable,formal_pair_direction_assessment,ODEW,0,EXP10: formal pair direction assessment
+S_GOPI,Gopi et al. 2010,EXP01,PASS,Mild steel,metal_or_substrate,GOPI,3,EXP01: metal or substrate
+S_GOPI,Gopi et al. 2010,EXP02,PASS,1 M HCl,electrolyte_acid_concentration,GOPI,3,EXP02: electrolyte acid concentration
+S_GOPI,Gopi et al. 2010,EXP03,PASS,28 ± 2 °C (approximately 301 ± 2 K),temperature,GOPI,3,EXP03: temperature
+S_GOPI,Gopi et al. 2010,EXP04,PASS,0.30 mM,inhibitor_concentration,GOPI,3,EXP04: inhibitor concentration
+S_GOPI,Gopi et al. 2010,EXP05,PARTIAL,OCP condition; duration not stated,exposure_or_ocp_stabilization,GOPI,2,EXP05: exposure or ocp stabilization
+S_GOPI,Gopi et al. 2010,EXP06,PASS,Potentiodynamic-polarization inhibition efficiency from icorr; Table 1,selected_endpoint_and_source_location,GOPI,3,EXP06: selected endpoint and source location
+S_GOPI,Gopi et al. 2010,EXP07,ABSENT,Not reported for PDP; weight-loss experiments were triplicate,replicate_count_selected_endpoint,GOPI,1,EXP07: replicate count selected endpoint
+S_GOPI,Gopi et al. 2010,EXP08,ABSENT,Not reported for PDP,dispersion_uncertainty_selected_endpoint,GOPI,1,EXP08: dispersion uncertainty selected endpoint
+S_GOPI,Gopi et al. 2010,EXP09,PASS,"Table 1 labels concentration as M, whereas text and Fig. 2 identify the range as mM; 0.30 mM is adopted.",source_anomaly_disclosure,GOPI,3,EXP09: source anomaly disclosure
+S_GOPI,Gopi et al. 2010,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable,formal_pair_direction_assessment,GOPI,0,EXP10: formal pair direction assessment
+S_INDAZOLE,Xu et al. 2019,EXP01,PASS,Q235 carbon steel,metal_or_substrate,INDAZOLE,3,EXP01: metal or substrate
+S_INDAZOLE,Xu et al. 2019,EXP02,PASS,1 M HCl,electrolyte_acid_concentration,INDAZOLE,3,EXP02: electrolyte acid concentration
+S_INDAZOLE,Xu et al. 2019,EXP03,PASS,298 K,temperature,INDAZOLE,3,EXP03: temperature
+S_INDAZOLE,Xu et al. 2019,EXP04,PASS,2.00 mM,inhibitor_concentration,INDAZOLE,3,EXP04: inhibitor concentration
+S_INDAZOLE,Xu et al. 2019,EXP05,PASS,1 h OCP stabilization,exposure_or_ocp_stabilization,INDAZOLE,3,EXP05: exposure or ocp stabilization
+S_INDAZOLE,Xu et al. 2019,EXP06,PASS,Potentiodynamic-polarization inhibition efficiency from icorr; Table 2,selected_endpoint_and_source_location,INDAZOLE,3,EXP06: selected endpoint and source location
+S_INDAZOLE,Xu et al. 2019,EXP07,ABSENT,Not reported,replicate_count_selected_endpoint,INDAZOLE,1,EXP07: replicate count selected endpoint
+S_INDAZOLE,Xu et al. 2019,EXP08,ABSENT,Not reported,dispersion_uncertainty_selected_endpoint,INDAZOLE,1,EXP08: dispersion uncertainty selected endpoint
+S_INDAZOLE,Xu et al. 2019,EXP09,PASS,None affecting selected endpoint.,source_anomaly_disclosure,INDAZOLE,3,EXP09: source anomaly disclosure
+S_INDAZOLE,Xu et al. 2019,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable,formal_pair_direction_assessment,INDAZOLE,0,EXP10: formal pair direction assessment

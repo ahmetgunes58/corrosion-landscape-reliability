@@ -1,0 +1,9 @@
+﻿case,family,score,status
+MC02 L3/L6,family_donor_transfer,1.0,Concordant
+MC02 L3/L6,family_acceptor_electrophilicity,0.0,Discordant
+MC02 L3/L6,family_gap_softness,0,Discordant
+MC02 L3/L6,family_dipole_orientation,0,Discordant
+Dutta 4NPBI/PBI,family_donor_transfer,0.0,Discordant
+Dutta 4NPBI/PBI,family_acceptor_electrophilicity,1.0,Concordant
+Dutta 4NPBI/PBI,family_gap_softness,1,Concordant
+Dutta 4NPBI/PBI,family_dipole_orientation,1,Concordant

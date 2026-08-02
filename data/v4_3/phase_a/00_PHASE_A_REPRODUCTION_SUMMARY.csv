@@ -1,0 +1,15 @@
+metric,value,value_type
+series_count,7.0,count
+compound_count,27.0,count
+eligible_pair_count,45.0,count
+pair_state_count,90.0,count
+eligible_call_count,810.0,count
+pooled_neutral_raw9,0.565432098765432,score
+equal_series_neutral_raw9,0.625321239606954,score
+equal_series_neutral_primitive_A0,0.5693877551020408,score
+equal_series_neutral_family_A0,0.5867913832199546,score
+equal_series_neutral_primitive_A10,0.5640589569160998,score
+equal_series_neutral_family_A10,0.559155328798186,score
+A1_indeterminate_calls,59.0,count
+A5_indeterminate_calls,154.0,count
+A10_indeterminate_calls,274.0,count

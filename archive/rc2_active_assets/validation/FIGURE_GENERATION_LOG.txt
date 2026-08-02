@@ -1,0 +1,1 @@
+FIGURE_REGENERATION=PASS figures=7 formats=3 png_pixel_match=7

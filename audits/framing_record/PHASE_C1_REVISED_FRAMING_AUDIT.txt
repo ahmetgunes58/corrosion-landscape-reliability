@@ -1,0 +1,15 @@
+CLR v4.3-CS Phase C1 revised framing audit
+
+[PASS] title_independent_removed
+[FAIL] abstract_key_numbers_reduced
+[PASS] abstract_contains_raw_to_primitive
+[PASS] abstract_contains_null_p
+[PASS] novelty_sharpened
+[PASS] results_open_with_identity
+[PASS] aggregation_second
+[PASS] evidence_ceiling_third
+[PASS] plain_language_call_identity
+[PASS] fe_transparency_sentence_present
+[PASS] p_language_guardrail_present
+
+AUDIT_RESULT=FAIL checks=11 failed=1

@@ -1,0 +1,532 @@
+SUPPORTING INFORMATION
+for
+Multiple electronic descriptors can agree without adding evidence: a condition-matched audit of corrosion-inhibitor rankings
+Ahmet GÜNEŞ
+National Defence University, Turkish Naval Academy, Department of Basic Sciences, 34942 Tuzla, Istanbul, Türkiye
+Corresponding author: Ahmet GÜNEŞ; E-mail: ahmet.gunes3@msu.edu.tr
+ORCID: https://orcid.org/0000-0003-0966-4025
+
+This Supporting Information documents the condition and endpoint provenance, compound values, pair classes, descriptor formulas, neutral primary and exploratory protonated score registries, series-level summaries, numerical-margin sensitivity, exact within-series label-shuffle reference, reporting-checklist coverage and selected r2SCAN-3c execution checks used in the present manuscript. Full machine-readable CSV files accompany the submission package. The corpus is purposively curated and does not support field-prevalence estimates.
+S1. Reviewer roadmap and claim boundaries
+Table S1. Claim-to-evidence and file roadmap.
+S2. Corpus design and series conditions
+The corpus is a purposively curated methodological case-study set. It is not a systematic review and is not used to estimate field prevalence. Every comparison is restricted to compounds measured within the same source condition. A/B/C/D are experimental provenance and uncertainty classes, not a validated ordinal quality scale.
+Table S2. Condition and endpoint provenance for the seven included micro-series.
+Table S3. Retrospectively codified corpus-selection protocol and disclosure status.
+S3. Compound endpoint provenance
+Table S4. Compound-level selected-endpoint provenance (27 compounds).
+Note. Blank and compound raw quantities retain their source-specific units. Blank-derived IE values are recomputed only as a transcription check; source-reported IE is the frozen target.
+
+Figure S1a. Structure atlas of the Upadhyay and Dutta series. Compounds are grouped by literature series and depicted with common within-series orientation where possible. Compound identifiers and substituent labels support code-to-structure mapping; numerical response values are reported separately in Table S4 and the machine-readable registries.
+
+Figure S1b. Structure atlas of the remaining five condition-matched series. The Okey, Gopi, Prajila, Odewole and indazole compounds are grouped by source series. Balanced row layouts and vector-derived artwork preserve heteroatom and substituent readability at A4 landscape scale. Numerical response values are reported separately in Table S4 and the machine-readable registries.
+S4. Pair provenance classes and source-response separations
+Table S5. Experimental provenance registry for the 45 eligible pair directions.
+S5. Heuristic direction rules, formulas and family architecture
+Table S6. Commonly asserted descriptor directions and dependence-aware analysis roles.
+Note. The listed signs are heuristic claims audited for concordance with a source ordering. They are not treated as universal mechanistic laws. Morgan/MACCS similarities are descriptive because the historical release did not preserve all fingerprint-generation settings.
+Table S7. Numerical reconstruction of algebraically derived descriptors.
+S6. Neutral primary and exploratory protonated pair-state scores
+Table S8. Neutral pair-state primitive and secondary family scores (45 eligible pairs).
+Note. Neutral structures form the primary molecular audit. Pair rows are not independent inferential observations.
+Table S9. Exploratory protonated pair-state primitive and secondary family scores (45 eligible pairs).
+Note. The protonated layer is exploratory only: one lowest-energy form per compound is not a population-weighted model of strong-HCl speciation.
+S7. Series-level scores and series-resampling sensitivity
+Table S10. Series-level primitive, secondary family and legacy raw-nine summaries.
+Table S11. Equal-series means and series-resampling sensitivity intervals.
+S8. Exploratory within-series response-separation analyses
+Table S12. Exploratory series-clustered upper-versus-lower response-separation contrasts.
+Table S13. Leave-one-series-out sensitivity for exploratory contrasts.
+Table S14. Minimum source-response-separation sensitivity with groups recalculated after each filter.
+S9. Experimental uncertainty propagation and descriptive method concordance
+Table S15. Dutta selected-endpoint delta-method uncertainty propagation (n=3).
+Note. The approximate interval includes shared blank-resistance uncertainty and uses t(0.975, df=2)=4.303. It is a conservative audit, not a substitute for source-level covariance data.
+Table S16. Cross-method numeric pair-direction concordance.
+Note. Concordance is descriptive sensitivity evidence and does not replace replicate uncertainty.
+S10. Contrasting worked examples and selected r2SCAN-3c check
+Table S17. Contrasting neutral worked examples and provenance boundaries.
+Table S18. MC02 selected neutral r2SCAN-3c frontier-orbital values.
+S11. r2SCAN-3c execution and geometry provenance
+Table S19. Eight-job selected r2SCAN-3c execution audit.
+S12. Descriptor numerical-margin specification
+Table S20. Pre-specified unit-aware numerical-margin grid.
+Calls at or below a profile margin are treated as indeterminate. The primary sensitivity rule assigns neutral 0.5 credit; determinate-call-only scoring is reported only as a bias diagnostic because exclusion can inflate concordance. The thresholds are sensitivity settings, not calibrated numerical-error bars or chemical-equivalence bounds. The invalidated Fe(110)-like and Fe4 layers remain available only as repository audit records and contribute no scientific result.
+S13. Gate 6 results and worked-case margin audit
+Table S21. Equal-series score and contrast sensitivity across A0-A10.
+Table S22. MC02 descriptor margins under the conservative A10 profile.
+S14. Data, code and figure provenance
+Table S23. Figure provenance for the submission-candidate reconstruction.
+Data and code availability. The canonical v2.0.0 archive containing the frozen registries, Gate 6 margin files, revised scripts, exact label-shuffle outputs and regenerated submission figure set is available on Zenodo at https://doi.org/10.5281/zenodo.21755325. Full machine-readable registries are supplied separately because the complete 810-call margin table is unsuitable for a readable Word table.
+
+S15. Descriptor information lineage and call identity
+The v4.3-CS analysis separates primitive inputs, an exact directional-identity chain and shared-information derivatives before summary scoring. Same-compound nomination identity is calculated from the frozen 90-unit canonical registry and is reported separately for the neutral and protonated-lowest layers.
+Table S24. Frozen descriptor information-lineage classification.
+Table S25. Combined 90-unit same-compound nomination identity matrix.
+
+Figure S3. State-specific call-identity matrices underlying the combined 90-unit matrix in Figure 3. Separate matrices are shown for the neutral and protonated-lowest descriptor states, each containing 45 eligible pair units. The exact gap/hardness/softness identity block is preserved in both states; the broader shared-information pattern varies by state.
+S16. Exact within-series label-shuffle reference
+The label-shuffle protocol was frozen before execution. Compound-level experimental labels were permuted only within each series, while descriptor nominations, compound membership, pair graphs and equal-series weighting remained fixed. Exact per-series enumeration and exact convolution generated 8,360,755,200 joint assignments for each profile.
+Table S26. Exact within-series label-shuffle results.
+Note. These are corpus-specific within-series reference distributions. They are not universal chance-accuracy distributions or equivalence tests.
+
+Figure S4. Exact within-series label-shuffle reference distributions. Separate exact distributions are shown for the neutral no-tie baseline (A0) and the conservative tie-margin audit (A10). Shaded bands denote the central 95% reference ranges, red lines the observed scores and dashed lines the null means.
+S17. Proposed minimum reporting checklist and corpus coverage
+The complete proposed minimum reporting checklist contains ten experimental-evidence items and nine computational-interpretation items. Only the experimental subset was applied to the seven source series because the computational items were not retrospectively audited against every original paper.
+Table S27. Proposed minimum reporting-checklist definitions.
+Table S28. Experimental checklist coverage counts across the seven literature series.
+
+Figure S2. Proposed minimum reporting-checklist coverage across the seven literature series. Rows represent source series and columns represent the ten endpoint-level experimental reporting items EXP01-EXP10. PASS, PARTIAL, ABSENT and NOT ASSESSABLE states derive from the frozen checklist audit. Coverage is endpoint-specific and does not constitute a global ranking of study quality.
+S18. Additional provenance for the v4.3-CS reconstruction
+The canonical 90-unit concordance table, exact label-shuffle distributions, checklist matrices, Q1-polished figure source data and audit logs accompany the submission package as machine-readable files. Figure 3B is rendered from the concordance table rebuilt directly from the frozen canonical registry rather than from the historical 96-unit exploratory table.
+Main-text component	SI evidence	Authoritative source
+Condition matching and experimental provenance	Tables S2-S5	Canonical series, compound and pair registries
+Heuristic signs and descriptor dependence	Tables S6-S9	Direction-rule registry; formula validation; 90 pair-state scores
+Neutral primary and secondary summaries	Tables S10-S11	Series-level scores and resampling sensitivity
+Exploratory response-separation analysis	Tables S12-S14	Contrast, LOSO and minimum-|ΔIE| sensitivity
+Experimental uncertainty	Tables S15-S16	Dutta propagation and descriptive cross-method concordance
+Worked examples and r2SCAN-3c	Tables S17-S19	MC02/Dutta comparison and eight-job execution audit
+Numerical-margin sensitivity	Tables S20-S22; CSV files	Threshold grid, headline results and MC02 margins
+Excluded Fe calculations	Repository audit records only	No Fe-derived result is used in the present manuscript
+Descriptor lineage and call identity	Tables S24-S25; Figure S3	Frozen dependence classification and canonical 90-unit registry
+Exact label-shuffle reference	Table S26; Figure S4	Frozen protocol, exact enumeration and joint distributions
+Proposed reporting checklist	Tables S27-S28; Figure S2	Checklist definition and endpoint-level coverage matrix
+Series	Source	Metal	Medium	Temperature	Concentration	Selected endpoint	Source table	Stabilization/exposure	Selected-endpoint uncertainty	Source anomaly
+S_UPAD	Upadhyay et al. 2021	Mild steel	1 N HCl	303 K	0.01 M	EIS inhibition efficiency from Rct	Table 1	4 h immersion to attain OCP	Not reported	IE values are derived to four decimals from Rct point estimates without reported uncertainty.
+S_DUTTA	Dutta et al. 2017	Mild steel	1 M HCl	303 K / approximately 30 °C	1.00 mM	EIS inhibition efficiency from Rp	Table 3	Rest potential recorded after approximately 45 min	Mean ± SD reported for Rp; n = 3	None affecting selected endpoint.
+S_OKEY	Okey et al. 2020	Mild steel	1 M HCl	303 K	1.00 mM	Potentiodynamic-polarization inhibition efficiency from icorr	Table 1	30 min OCP stabilization	Not reported	None affecting selected endpoint.
+S_GOPI	Gopi et al. 2010	Mild steel	1 M HCl	28 ± 2 °C (approximately 301 ± 2 K)	0.30 mM	Potentiodynamic-polarization inhibition efficiency from icorr	Table 1	OCP condition; duration not stated	Not reported for PDP	Table 1 labels concentration as M, whereas text and Fig. 2 identify the range as mM; 0.30 mM is adopted.
+S_PRAJILA	Prajila and Joseph 2017	Mild steel	0.5 N HCl	303 K	400 ppm	EIS inhibition efficiency from Rct	Table 3	1 h immersion to establish OCP	Not reported	MATD 303 K/400 ppm corrosion-rate entry appears as 6.95; Rct and IE remain internally consistent.
+S_ODEW	Odewole et al. 2021	Mild steel	0.1 M HCl	303 K	0.0010 M	Gravimetric inhibition efficiency	Table 1	4 h immersion	SD/SE/CI not reported	NPPABT IE 64.93% is not exactly reproducible from the rounded CR values (63.46%); likely based on unrounded weights.
+S_INDAZOLE	Xu et al. 2019	Q235 carbon steel	1 M HCl	298 K	2.00 mM	Potentiodynamic-polarization inhibition efficiency from icorr	Table 2	1 h OCP stabilization	Not reported	None affecting selected endpoint.
+Section	Rule	Design decision	Operational definition	Status
+Corpus design	D1	Purposively curated methodological case-study corpus	Seven primary studies selected to test local descriptor-direction behaviour across condition-matched micro-series; not a systematic review or prevalence sample.	LOCK
+Objective	D2	Estimate local reliability, not field-wide frequency	The corpus supports method demonstration and bounded stress testing. It cannot estimate how often descriptors fail in the corrosion-inhibitor literature.	LOCK
+Inclusion	I1	Primary experimental publication	Original paper containing numeric corrosion-inhibition measurements.	APPLIED
+Inclusion	I2	Condition-matched micro-series	At least two discrete, structurally identified inhibitors measured in the same source under one metal/medium/temperature/concentration/method condition.	APPLIED
+Inclusion	I3	Steel in acidic aqueous medium	Mild steel or Q235 carbon steel in HCl-based acidic media.	APPLIED
+Inclusion	I4	Numeric endpoint and structural identity available	The selected IE endpoint and inhibitor identity must permit unambiguous pair-direction construction and descriptor calculation.	APPLIED
+Endpoint selection	E1	One frozen endpoint per series	Use the v1.0.1 selected endpoint, generally the highest common tested concentration at the fixed reporting temperature. This is a retrospectively codified rule, not preregistration.	DISCLOSE
+Endpoint selection	E2	No cross-source pooling of raw IE	Raw response magnitudes remain source-specific because EIS, PDP and gravimetric endpoints are heterogeneous.	LOCK
+Exclusion	X1	Different metal or non-acid medium	Exclude Mg/neutral-NaCl and other systems outside the steel/acid scope.	APPLIED
+Exclusion	X2	Cross-publication pseudo-series	Do not create pairs from compounds measured in different publications or conditions.	LOCK
+Exclusion	X3	Ambiguous or non-discrete inhibitors	Exclude extracts, mixtures, polymers, nanoparticles and structures that cannot be uniquely encoded.	PROTOCOL
+Exclusion	X4	No numeric comparable endpoint	Exclude studies lacking a common numeric IE endpoint for at least two inhibitors.	PROTOCOL
+Pair generation	P1	Pairs generated only within series	Complete within-series graph; Tier-1/Tier-2 eligible for v2 contrasts.	LOCK
+Pair generation	P2	Tier-3 pairs descriptive only	Parent-to-derivative or less comparable structural transitions excluded from contrast inference.	LOCK
+Uncertainty	U1	Provenance classs A–D	A: formally resolved; B: formally assessed/unresolved; C: cross-method concordant with uncertainty unreported; D: single-endpoint ordering with uncertainty unreported.	LOCK
+Reporting	R1	No representativeness claim	Use 'purposively curated case-study corpus'; avoid 'representative literature dataset' and avoid PRISMA-style claims.	LOCK
+Reporting	R2	Search denominator not reconstructable	The historical exploratory search did not preserve a complete screening denominator. Do not invent databases, dates, query strings or excluded-study counts.	DISCLOSE
+Structure processing	P1	Canonical SMILES retained and RDKit-readable structures verified	No stereochemical or tautomer ensemble regeneration was performed.	DISCLOSED
+Pair tiering	P2	Curated transformation-class assignment	Tier 1 = single local transformation/positional comparison; Tier 2 = broader congeneric analogue; Tier 3 excluded.	APPLIED
+Fingerprint context	P3	Morgan and MACCS Tanimoto values retained descriptively	Historical radius/chirality/feature settings were not completely preserved; fingerprints do not define primary inclusion.	LIMITATION
+Numerical ties	P4	A1/A5/A10 unit-aware margin grid	Indeterminate calls receive 0.5 primary credit; exclusion is diagnostic only.	APPLIED
+Series	Compound	Endpoint	Table	Blank raw	Compound raw	Raw SD	Source IE	Recomputed IE	Residual (pp)	Registry match
+S_DUTTA	DUT_2APBI	EIS / Rp	Table 3	6.4700	60.7000	2.8500	89.3000	89.3410	0.0410	True
+S_DUTTA	DUT_2NPBI	EIS / Rp	Table 3	6.4700	71.7700	2.5700	90.9000	90.9851	0.0851	True
+S_DUTTA	DUT_4APBI	EIS / Rp	Table 3	6.4700	106.6600	4.1600	93.9000	93.9340	0.0340	True
+S_DUTTA	DUT_4NPBI	EIS / Rp	Table 3	6.4700	158.7700	1.1000	95.9000	95.9249	0.0249	True
+S_DUTTA	DUT_PBI	EIS / Rp	Table 3	6.4700	53.3000	2.4200	87.9000	87.8612	-0.0388	True
+S_GOPI	GOP_ATA	PDP / icorr	Table 1	125.8600	17.2500		86.2900	86.2943	0.0043	True
+S_GOPI	GOP_FTA	PDP / icorr	Table 1	125.8600	12.0900		90.3900	90.3941	0.0041	True
+S_GOPI	GOP_TA	PDP / icorr	Table 1	125.8600	27.6400		78.0400	78.0391	-0.0009	True
+S_GOPI	GOP_VTA	PDP / icorr	Table 1	125.8600	9.0510		92.8100	92.8087	-0.0013	True
+S_INDAZOLE	AIA	PDP / icorr	Table 2	754.4000	34.5000		95.4000	95.4268	0.0268	True
+S_INDAZOLE	NIA	PDP / icorr	Table 2	754.4000	117.4000		84.4000	84.4380	0.0380	True
+S_ODEW	NPPABT	Gravimetric / corrosion rate	Table 1	0.0005	0.0002		64.9300	63.4615	-1.4685	True
+S_ODEW	NPPACH	Gravimetric / corrosion rate	Table 1	0.0005	0.0002		55.7700	55.7692	-0.0008	True
+S_OKEY	HMAMB	PDP / icorr	Table 1	574.3700	72.8000		87.3300	87.3252	-0.0048	True
+S_OKEY	HNCAMB	PDP / icorr	Table 1	574.3700	62.6300		89.1000	89.0959	-0.0041	True
+S_OKEY	TMCAMB	PDP / icorr	Table 1	574.3700	20.2200		96.4800	96.4796	-0.0004	True
+S_OKEY	TMCATP	PDP / icorr	Table 1	574.3700	17.1300		97.0200	97.0176	-0.0024	True
+S_PRAJILA	PRA_DMATD	EIS / Rct	Table 3	8.2200	276.0000		97.0200	97.0217	0.0017	True
+S_PRAJILA	PRA_HATD	EIS / Rct	Table 3	8.2200	138.2000		94.0500	94.0521	0.0021	True
+S_PRAJILA	PRA_MATD	EIS / Rct	Table 3	8.2200	171.1000		95.1900	95.1958	0.0058	True
+S_UPAD	L1	EIS / Rct	Table 1	13.8300	59.3500		76.6976	76.6976	-0.0000	True
+S_UPAD	L2	EIS / Rct	Table 1	13.8300	166.1000		91.6737	91.6737	-0.0000	True
+S_UPAD	L3	EIS / Rct	Table 1	13.8300	169.8000		91.8551	91.8551	0.0000	True
+S_UPAD	L4	EIS / Rct	Table 1	13.8300	81.8200		83.0970	83.0970	0.0000	True
+S_UPAD	L5	EIS / Rct	Table 1	13.8300	160.7000		91.3939	91.3939	0.0000	True
+S_UPAD	L6	EIS / Rct	Table 1	13.8300	62.5900		77.9038	77.9038	0.0000	True
+S_UPAD	L7	EIS / Rct	Table 1	13.8300	75.6400		81.7160	81.7160	0.0000	True
+Pair ID	Series	Compound i	Compound j	IE(i)	IE(j)	|ΔIE|	Pair tier	max Tanimoto	Provenance class	Formal uncertainty	Approx. 95% direction	Cross-method concordance
+S_DUTTA::DUT_2APBI::DUT_PBI	S_DUTTA	DUT_2APBI	DUT_PBI	89.3000	87.9000	1.400	tier1_strict_MMP	0.700	B	Yes	UNRESOLVED 95	Yes
+S_DUTTA::DUT_2NPBI::DUT_2APBI	S_DUTTA	DUT_2NPBI	DUT_2APBI	90.9000	89.3000	1.600	tier1_strict_MMP	0.600	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_2NPBI::DUT_PBI	S_DUTTA	DUT_2NPBI	DUT_PBI	90.9000	87.9000	3.000	tier1_strict_MMP	0.500	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4APBI::DUT_2APBI	S_DUTTA	DUT_4APBI	DUT_2APBI	93.9000	89.3000	4.600	tier1_strict_MMP	0.867	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4APBI::DUT_2NPBI	S_DUTTA	DUT_4APBI	DUT_2NPBI	93.9000	90.9000	3.000	tier2_congeneric_analog	0.545	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4APBI::DUT_PBI	S_DUTTA	DUT_4APBI	DUT_PBI	93.9000	87.9000	6.000	tier1_strict_MMP	0.808	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4NPBI::DUT_2APBI	S_DUTTA	DUT_4NPBI	DUT_2APBI	95.9000	89.3000	6.600	tier2_congeneric_analog	0.533	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4NPBI::DUT_2NPBI	S_DUTTA	DUT_4NPBI	DUT_2NPBI	95.9000	90.9000	5.000	tier1_strict_MMP	0.929	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4NPBI::DUT_4APBI	S_DUTTA	DUT_4NPBI	DUT_4APBI	95.9000	93.9000	2.000	tier1_strict_MMP	0.595	A	Yes	RESOLVED 95	Yes
+S_DUTTA::DUT_4NPBI::DUT_PBI	S_DUTTA	DUT_4NPBI	DUT_PBI	95.9000	87.9000	8.000	tier1_strict_MMP	0.618	A	Yes	RESOLVED 95	Yes
+S_GOPI::GOP_ATA::GOP_FTA	S_GOPI	GOP_ATA	GOP_FTA	86.2900	90.3900	4.100	tier2_congeneric_analog	0.714	C	No	NOT ASSESSABLE	Yes
+S_GOPI::GOP_ATA::GOP_VTA	S_GOPI	GOP_ATA	GOP_VTA	86.2900	92.8100	6.520	tier2_congeneric_analog	0.851	C	No	NOT ASSESSABLE	Yes
+S_GOPI::GOP_FTA::GOP_VTA	S_GOPI	GOP_FTA	GOP_VTA	90.3900	92.8100	2.420	tier2_congeneric_analog	0.612	C	No	NOT ASSESSABLE	Yes
+S_INDAZOLE::AIA::NIA	S_INDAZOLE	AIA	NIA	95.4000	84.4000	11.000	tier1_strict_MMP	0.615	C	No	NOT ASSESSABLE	Yes
+S_ODEW::NPPABT::NPPACH	S_ODEW	NPPABT	NPPACH	64.9300	55.7700	9.160	tier2_congeneric_analog	0.587	D	No	NOT ASSESSABLE	No
+S_OKEY::HMAMB::HNCAMB	S_OKEY	HMAMB	HNCAMB	87.3300	89.1000	1.770	tier2_congeneric_analog	0.765	C	No	NOT ASSESSABLE	Yes
+S_OKEY::HMAMB::TMCAMB	S_OKEY	HMAMB	TMCAMB	87.3300	96.4800	9.150	tier2_congeneric_analog	0.812	C	No	NOT ASSESSABLE	Yes
+S_OKEY::HMAMB::TMCATP	S_OKEY	HMAMB	TMCATP	87.3300	97.0200	9.690	tier2_congeneric_analog	0.455	C	No	NOT ASSESSABLE	Yes
+S_OKEY::HNCAMB::TMCAMB	S_OKEY	HNCAMB	TMCAMB	89.1000	96.4800	7.380	tier2_congeneric_analog	0.697	C	No	NOT ASSESSABLE	Yes
+S_OKEY::HNCAMB::TMCATP	S_OKEY	HNCAMB	TMCATP	89.1000	97.0200	7.920	tier2_congeneric_analog	0.418	C	No	NOT ASSESSABLE	Yes
+S_OKEY::TMCAMB::TMCATP	S_OKEY	TMCAMB	TMCATP	96.4800	97.0200	0.540	tier2_congeneric_analog	0.462	C	No	NOT ASSESSABLE	Yes
+S_PRAJILA::PRA_HATD::PRA_DMATD	S_PRAJILA	PRA_HATD	PRA_DMATD	94.0500	97.0200	2.970	tier2_congeneric_analog	0.891	C	No	NOT ASSESSABLE	Yes
+S_PRAJILA::PRA_HATD::PRA_MATD	S_PRAJILA	PRA_HATD	PRA_MATD	94.0500	95.1900	1.140	tier1_strict_MMP	0.942	C	No	NOT ASSESSABLE	Yes
+S_PRAJILA::PRA_MATD::PRA_DMATD	S_PRAJILA	PRA_MATD	PRA_DMATD	95.1900	97.0200	1.830	tier1_strict_MMP	0.945	C	No	NOT ASSESSABLE	Yes
+S_UPAD::L1::L2	S_UPAD	L1	L2	76.6976	91.6737	14.976	tier1_strict_MMP	0.896	D	No	NOT ASSESSABLE	No
+S_UPAD::L1::L3	S_UPAD	L1	L3	76.6976	91.8551	15.157	tier1_strict_MMP	0.915	D	No	NOT ASSESSABLE	No
+S_UPAD::L1::L4	S_UPAD	L1	L4	76.6976	83.0970	6.399	tier1_strict_MMP	0.977	D	No	NOT ASSESSABLE	No
+S_UPAD::L1::L5	S_UPAD	L1	L5	76.6976	91.3939	14.696	tier1_strict_MMP	0.915	D	No	NOT ASSESSABLE	No
+S_UPAD::L1::L6	S_UPAD	L1	L6	76.6976	77.9038	1.206	tier1_strict_MMP	0.796	D	No	NOT ASSESSABLE	No
+S_UPAD::L1::L7	S_UPAD	L1	L7	76.6976	81.7160	5.018	tier1_strict_MMP	0.915	D	No	NOT ASSESSABLE	No
+S_UPAD::L2::L3	S_UPAD	L2	L3	91.6737	91.8551	0.181	tier1_strict_MMP	0.939	D	No	NOT ASSESSABLE	No
+S_UPAD::L2::L4	S_UPAD	L2	L4	91.6737	83.0970	8.577	tier1_strict_MMP	0.917	D	No	NOT ASSESSABLE	No
+S_UPAD::L2::L5	S_UPAD	L2	L5	91.6737	91.3939	0.280	tier1_strict_MMP	0.827	D	No	NOT ASSESSABLE	No
+S_UPAD::L2::L6	S_UPAD	L2	L6	91.6737	77.9038	13.770	tier1_strict_MMP	0.759	D	No	NOT ASSESSABLE	No
+S_UPAD::L2::L7	S_UPAD	L2	L7	91.6737	81.7160	9.958	tier1_strict_MMP	0.863	D	No	NOT ASSESSABLE	No
+S_UPAD::L3::L4	S_UPAD	L3	L4	91.8551	83.0970	8.758	tier1_strict_MMP	0.896	D	No	NOT ASSESSABLE	No
+S_UPAD::L3::L5	S_UPAD	L3	L5	91.8551	91.3939	0.461	tier1_strict_MMP	0.843	D	No	NOT ASSESSABLE	No
+S_UPAD::L3::L6	S_UPAD	L3	L6	91.8551	77.9038	13.951	tier1_strict_MMP	0.772	D	No	NOT ASSESSABLE	No
+S_UPAD::L3::L7	S_UPAD	L3	L7	91.8551	81.7160	10.139	tier1_strict_MMP	0.843	D	No	NOT ASSESSABLE	No
+S_UPAD::L4::L5	S_UPAD	L4	L5	83.0970	91.3939	8.297	tier1_strict_MMP	0.896	D	No	NOT ASSESSABLE	No
+S_UPAD::L4::L6	S_UPAD	L4	L6	83.0970	77.9038	5.193	tier1_strict_MMP	0.782	D	No	NOT ASSESSABLE	No
+S_UPAD::L4::L7	S_UPAD	L4	L7	83.0970	81.7160	1.381	tier1_strict_MMP	0.936	D	No	NOT ASSESSABLE	No
+S_UPAD::L5::L6	S_UPAD	L5	L6	91.3939	77.9038	13.490	tier1_strict_MMP	0.741	D	No	NOT ASSESSABLE	No
+S_UPAD::L5::L7	S_UPAD	L5	L7	91.3939	81.7160	9.678	tier1_strict_MMP	0.843	D	No	NOT ASSESSABLE	No
+S_UPAD::L6::L7	S_UPAD	L6	L7	77.9038	81.7160	3.812	tier1_strict_MMP	0.741	D	No	NOT ASSESSABLE	No
+Descriptor	Definition	Heuristic direction	Primary/family role	Interpretive guardrail
+HOMO energy	E_HOMO	higher (asserted heuristic)	Primitive; donor/transfer	Occupied-orbital donation heuristic
+LUMO energy	E_LUMO	lower (asserted heuristic)	Primitive; acceptor/electrophilicity	Unoccupied-orbital acceptance heuristic
+HOMO-LUMO gap	E_LUMO - E_HOMO	lower (asserted heuristic)	Gap/softness representative	One direction call represents gap, hardness and softness
+Dipole moment	μ	higher (asserted heuristic)	Primitive; dipole/orientation	System-dependent global polarity/orientation heuristic
+Hardness	η = gap/2	lower (asserted heuristic)	Gap/softness (not separately counted)	Deterministically equivalent direction to gap
+Softness	S = 1/η	higher (asserted heuristic)	Gap/softness (not separately counted)	Deterministically equivalent direction to gap
+Electronegativity	χ = -(E_HOMO + E_LUMO)/2	lower (asserted heuristic)	Donor/transfer	Derived frontier-energy heuristic
+Electrophilicity	ω = χ²/(2η)	higher (asserted heuristic)	Acceptor/electrophilicity	Derived frontier-energy heuristic
+DeltaN-like heuristic	ΔN = (4.82 - χ)/(2η)	higher (asserted heuristic)	Donor/transfer	HSAB-derived heuristic; not interpreted as measured surface charge transfer
+Quantity	Maximum absolute residual	Mean absolute residual	Status
+gap	1.554e-15	5.284e-16	PASS
+hardness_eta	0.000e+00	0.000e+00	PASS
+softness	4.739e-07	2.624e-07	PASS
+electronegativity_chi	1.776e-15	5.757e-16	PASS
+electrophilicity_omega	4.984e-07	2.472e-07	PASS
+deltaN_Phi4p82	4.979e-07	2.621e-07	PASS
+Pair ID	Series	i	j	|ΔIE|	Contrast rank	Group	Donor/transfer	Acceptor/electroph.	Gap/softness	Dipole/orient.	Family score	Primitive	Class
+S_DUTTA::DUT_2APBI::DUT_PBI	S_DUTTA	DUT_2APBI	DUT_PBI	1.400	0.000	lower_half	0.667	0.500	1.000	0.000	0.542	0.333	B
+S_DUTTA::DUT_2NPBI::DUT_2APBI	S_DUTTA	DUT_2NPBI	DUT_2APBI	1.600	0.111	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_2NPBI::DUT_PBI	S_DUTTA	DUT_2NPBI	DUT_PBI	3.000	0.389	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4APBI::DUT_2APBI	S_DUTTA	DUT_4APBI	DUT_2APBI	4.600	0.556	upper_half	0.333	0.000	0.000	1.000	0.333	0.333	A
+S_DUTTA::DUT_4APBI::DUT_2NPBI	S_DUTTA	DUT_4APBI	DUT_2NPBI	3.000	0.389	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	A
+S_DUTTA::DUT_4APBI::DUT_PBI	S_DUTTA	DUT_4APBI	DUT_PBI	6.000	0.778	upper_half	1.000	0.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_2APBI	S_DUTTA	DUT_4NPBI	DUT_2APBI	6.600	0.889	upper_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_2NPBI	S_DUTTA	DUT_4NPBI	DUT_2NPBI	5.000	0.667	upper_half	0.000	1.000	1.000	0.000	0.500	0.333	A
+S_DUTTA::DUT_4NPBI::DUT_4APBI	S_DUTTA	DUT_4NPBI	DUT_4APBI	2.000	0.222	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_PBI	S_DUTTA	DUT_4NPBI	DUT_PBI	8.000	1.000	upper_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_GOPI::GOP_ATA::GOP_FTA	S_GOPI	GOP_ATA	GOP_FTA	4.100	0.500	median_or_single_pair	0.000	1.000	1.000	0.000	0.500	0.333	C
+S_GOPI::GOP_ATA::GOP_VTA	S_GOPI	GOP_ATA	GOP_VTA	6.520	1.000	upper_half	0.667	0.500	1.000	1.000	0.792	0.667	C
+S_GOPI::GOP_FTA::GOP_VTA	S_GOPI	GOP_FTA	GOP_VTA	2.420	0.000	lower_half	1.000	0.000	1.000	1.000	0.750	0.667	C
+S_INDAZOLE::AIA::NIA	S_INDAZOLE	AIA	NIA	11.000		median_or_single_pair	1.000	0.000	0.000	0.000	0.250	0.333	C
+S_ODEW::NPPABT::NPPACH	S_ODEW	NPPABT	NPPACH	9.160		median_or_single_pair	0.667	1.000	1.000	0.000	0.667	0.667	D
+S_OKEY::HMAMB::HNCAMB	S_OKEY	HMAMB	HNCAMB	1.770	0.200	lower_half	0.000	1.000	1.000	0.000	0.500	0.333	C
+S_OKEY::HMAMB::TMCAMB	S_OKEY	HMAMB	TMCAMB	9.150	0.800	upper_half	0.333	1.000	1.000	0.000	0.583	0.667	C
+S_OKEY::HMAMB::TMCATP	S_OKEY	HMAMB	TMCATP	9.690	1.000	upper_half	0.667	0.500	1.000	1.000	0.792	0.667	C
+S_OKEY::HNCAMB::TMCAMB	S_OKEY	HNCAMB	TMCAMB	7.380	0.400	lower_half	0.667	0.500	1.000	1.000	0.792	0.667	C
+S_OKEY::HNCAMB::TMCATP	S_OKEY	HNCAMB	TMCATP	7.920	0.600	upper_half	1.000	0.500	1.000	1.000	0.875	0.667	C
+S_OKEY::TMCAMB::TMCATP	S_OKEY	TMCAMB	TMCATP	0.540	0.000	lower_half	1.000	0.000	1.000	1.000	0.750	0.667	C
+S_PRAJILA::PRA_HATD::PRA_DMATD	S_PRAJILA	PRA_HATD	PRA_DMATD	2.970	1.000	upper_half	0.667	1.000	1.000	0.000	0.667	0.667	C
+S_PRAJILA::PRA_HATD::PRA_MATD	S_PRAJILA	PRA_HATD	PRA_MATD	1.140	0.000	lower_half	0.333	1.000	1.000	1.000	0.833	1.000	C
+S_PRAJILA::PRA_MATD::PRA_DMATD	S_PRAJILA	PRA_MATD	PRA_DMATD	1.830	0.500	median_or_single_pair	0.667	1.000	1.000	0.000	0.667	0.667	C
+S_UPAD::L1::L2	S_UPAD	L1	L2	14.976	0.950	upper_half	1.000	0.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L1::L3	S_UPAD	L1	L3	15.157	1.000	upper_half	1.000	0.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L1::L4	S_UPAD	L1	L4	6.399	0.400	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L1::L5	S_UPAD	L1	L5	14.696	0.900	upper_half	0.000	1.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L1::L6	S_UPAD	L1	L6	1.206	0.150	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L1::L7	S_UPAD	L1	L7	5.018	0.300	lower_half	1.000	0.000	1.000	0.000	0.500	0.333	D
+S_UPAD::L2::L3	S_UPAD	L2	L3	0.181	0.000	lower_half	0.667	0.000	0.000	1.000	0.417	0.333	D
+S_UPAD::L2::L4	S_UPAD	L2	L4	8.577	0.500	median_or_single_pair	1.000	0.500	1.000	1.000	0.875	0.667	D
+S_UPAD::L2::L5	S_UPAD	L2	L5	0.280	0.050	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L2::L6	S_UPAD	L2	L6	13.770	0.800	upper_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L2::L7	S_UPAD	L2	L7	9.958	0.650	upper_half	0.000	0.500	0.000	1.000	0.375	0.667	D
+S_UPAD::L3::L4	S_UPAD	L3	L4	8.758	0.550	upper_half	1.000	0.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L3::L5	S_UPAD	L3	L5	0.461	0.100	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L3::L6	S_UPAD	L3	L6	13.951	0.850	upper_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L3::L7	S_UPAD	L3	L7	10.139	0.700	upper_half	0.000	0.500	0.000	1.000	0.375	0.667	D
+S_UPAD::L4::L5	S_UPAD	L4	L5	8.297	0.450	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L4::L6	S_UPAD	L4	L6	5.193	0.350	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L4::L7	S_UPAD	L4	L7	1.381	0.200	lower_half	0.000	0.500	0.000	1.000	0.375	0.667	D
+S_UPAD::L5::L6	S_UPAD	L5	L6	13.490	0.750	upper_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L5::L7	S_UPAD	L5	L7	9.678	0.600	upper_half	0.000	1.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L6::L7	S_UPAD	L6	L7	3.812	0.250	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+Pair ID	Series	i	j	|ΔIE|	Contrast rank	Group	Donor/transfer	Acceptor/electroph.	Gap/softness	Dipole/orient.	Family score	Primitive	Class
+S_DUTTA::DUT_2APBI::DUT_PBI	S_DUTTA	DUT_2APBI	DUT_PBI	1.400	0.000	lower_half	0.667	0.500	1.000	1.000	0.792	0.667	B
+S_DUTTA::DUT_2NPBI::DUT_2APBI	S_DUTTA	DUT_2NPBI	DUT_2APBI	1.600	0.111	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_2NPBI::DUT_PBI	S_DUTTA	DUT_2NPBI	DUT_PBI	3.000	0.389	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4APBI::DUT_2APBI	S_DUTTA	DUT_4APBI	DUT_2APBI	4.600	0.556	upper_half	1.000	0.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4APBI::DUT_2NPBI	S_DUTTA	DUT_4APBI	DUT_2NPBI	3.000	0.389	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	A
+S_DUTTA::DUT_4APBI::DUT_PBI	S_DUTTA	DUT_4APBI	DUT_PBI	6.000	0.778	upper_half	0.667	0.500	1.000	1.000	0.792	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_2APBI	S_DUTTA	DUT_4NPBI	DUT_2APBI	6.600	0.889	upper_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_2NPBI	S_DUTTA	DUT_4NPBI	DUT_2NPBI	5.000	0.667	upper_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_4APBI	S_DUTTA	DUT_4NPBI	DUT_4APBI	2.000	0.222	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_DUTTA::DUT_4NPBI::DUT_PBI	S_DUTTA	DUT_4NPBI	DUT_PBI	8.000	1.000	upper_half	0.000	1.000	1.000	1.000	0.750	0.667	A
+S_GOPI::GOP_ATA::GOP_FTA	S_GOPI	GOP_ATA	GOP_FTA	4.100	0.500	median_or_single_pair	0.000	1.000	1.000	1.000	0.750	0.667	C
+S_GOPI::GOP_ATA::GOP_VTA	S_GOPI	GOP_ATA	GOP_VTA	6.520	1.000	upper_half	0.667	0.500	1.000	1.000	0.792	0.667	C
+S_GOPI::GOP_FTA::GOP_VTA	S_GOPI	GOP_FTA	GOP_VTA	2.420	0.000	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	C
+S_INDAZOLE::AIA::NIA	S_INDAZOLE	AIA	NIA	11.000		median_or_single_pair	1.000	0.000	1.000	0.000	0.500	0.333	C
+S_ODEW::NPPABT::NPPACH	S_ODEW	NPPABT	NPPACH	9.160		median_or_single_pair	0.667	0.500	1.000	1.000	0.792	0.667	D
+S_OKEY::HMAMB::HNCAMB	S_OKEY	HMAMB	HNCAMB	1.770	0.200	lower_half	0.333	0.000	0.000	0.000	0.083	0.000	C
+S_OKEY::HMAMB::TMCAMB	S_OKEY	HMAMB	TMCAMB	9.150	0.800	upper_half	0.333	1.000	1.000	0.000	0.583	0.667	C
+S_OKEY::HMAMB::TMCATP	S_OKEY	HMAMB	TMCATP	9.690	1.000	upper_half	0.667	0.500	1.000	1.000	0.792	0.667	C
+S_OKEY::HNCAMB::TMCAMB	S_OKEY	HNCAMB	TMCAMB	7.380	0.400	lower_half	0.333	1.000	1.000	1.000	0.833	1.000	C
+S_OKEY::HNCAMB::TMCATP	S_OKEY	HNCAMB	TMCATP	7.920	0.600	upper_half	0.667	0.500	1.000	1.000	0.792	0.667	C
+S_OKEY::TMCAMB::TMCATP	S_OKEY	TMCAMB	TMCATP	0.540	0.000	lower_half	1.000	0.000	1.000	1.000	0.750	0.667	C
+S_PRAJILA::PRA_HATD::PRA_DMATD	S_PRAJILA	PRA_HATD	PRA_DMATD	2.970	1.000	upper_half	0.667	1.000	1.000	1.000	0.917	1.000	C
+S_PRAJILA::PRA_HATD::PRA_MATD	S_PRAJILA	PRA_HATD	PRA_MATD	1.140	0.000	lower_half	0.333	1.000	1.000	1.000	0.833	1.000	C
+S_PRAJILA::PRA_MATD::PRA_DMATD	S_PRAJILA	PRA_MATD	PRA_DMATD	1.830	0.500	median_or_single_pair	0.667	1.000	1.000	1.000	0.917	1.000	C
+S_UPAD::L1::L2	S_UPAD	L1	L2	14.976	0.950	upper_half	1.000	0.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L1::L3	S_UPAD	L1	L3	15.157	1.000	upper_half	1.000	0.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L1::L4	S_UPAD	L1	L4	6.399	0.400	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L1::L5	S_UPAD	L1	L5	14.696	0.900	upper_half	0.333	1.000	1.000	1.000	0.833	1.000	D
+S_UPAD::L1::L6	S_UPAD	L1	L6	1.206	0.150	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L1::L7	S_UPAD	L1	L7	5.018	0.300	lower_half	1.000	0.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L2::L3	S_UPAD	L2	L3	0.181	0.000	lower_half	0.333	0.500	0.000	0.000	0.208	0.333	D
+S_UPAD::L2::L4	S_UPAD	L2	L4	8.577	0.500	median_or_single_pair	1.000	0.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L2::L5	S_UPAD	L2	L5	0.280	0.050	lower_half	1.000	0.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L2::L6	S_UPAD	L2	L6	13.770	0.800	upper_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L2::L7	S_UPAD	L2	L7	9.958	0.650	upper_half	0.000	1.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L3::L4	S_UPAD	L3	L4	8.758	0.550	upper_half	1.000	0.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L3::L5	S_UPAD	L3	L5	0.461	0.100	lower_half	1.000	0.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L3::L6	S_UPAD	L3	L6	13.951	0.850	upper_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L3::L7	S_UPAD	L3	L7	10.139	0.700	upper_half	0.000	1.000	0.000	1.000	0.500	0.667	D
+S_UPAD::L4::L5	S_UPAD	L4	L5	8.297	0.450	lower_half	0.000	1.000	1.000	1.000	0.750	0.667	D
+S_UPAD::L4::L6	S_UPAD	L4	L6	5.193	0.350	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L4::L7	S_UPAD	L4	L7	1.381	0.200	lower_half	0.000	1.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L5::L6	S_UPAD	L5	L6	13.490	0.750	upper_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L5::L7	S_UPAD	L5	L7	9.678	0.600	upper_half	0.000	1.000	0.000	0.000	0.250	0.333	D
+S_UPAD::L6::L7	S_UPAD	L6	L7	3.812	0.250	lower_half	1.000	0.000	0.000	0.000	0.250	0.333	D
+Series	State	Pairs	Donor/transfer	Acceptor/electroph.	Gap/softness	Dipole/orient.	Family-balanced	Primitive	Legacy raw-9
+S_DUTTA	Neutral	10	0.300	0.650	0.800	0.700	0.613	0.533	0.589
+S_GOPI	Neutral	3	0.556	0.500	1.000	0.667	0.681	0.556	0.704
+S_INDAZOLE	Neutral	1	1.000	0.000	0.000	0.000	0.250	0.333	0.333
+S_ODEW	Neutral	1	0.667	1.000	1.000	0.000	0.667	0.667	0.778
+S_OKEY	Neutral	6	0.611	0.583	1.000	0.667	0.715	0.611	0.741
+S_PRAJILA	Neutral	3	0.556	1.000	1.000	0.333	0.722	0.778	0.778
+S_UPAD	Neutral	21	0.651	0.286	0.333	0.571	0.460	0.508	0.455
+S_DUTTA	Protonated	10	0.333	0.700	0.900	0.900	0.708	0.633	0.667
+S_GOPI	Protonated	3	0.556	0.500	0.667	0.667	0.597	0.556	0.593
+S_INDAZOLE	Protonated	1	1.000	0.000	1.000	0.000	0.500	0.333	0.667
+S_ODEW	Protonated	1	0.667	0.500	1.000	1.000	0.792	0.667	0.778
+S_OKEY	Protonated	6	0.556	0.500	0.833	0.667	0.639	0.611	0.648
+S_PRAJILA	Protonated	3	0.556	1.000	1.000	1.000	0.889	1.000	0.852
+S_UPAD	Protonated	21	0.651	0.357	0.333	0.571	0.478	0.540	0.471
+State	Endpoint	Series clusters	Equal-series mean	Resampling low	Resampling high	Mean without S_UPAD
+Neutral	family balanced score	7	0.587	0.458	0.689	0.608
+Neutral	primitive score	7	0.569	0.473	0.661	0.580
+Protonated	family balanced score	7	0.658	0.558	0.762	0.688
+Protonated	primitive score	7	0.620	0.491	0.770	0.633
+State	Endpoint	Series	Upper-lower mean	Resampling low	Resampling high	Positive	Zero	Negative	Without S_UPAD
+Neutral	family balanced score	5	0.005	-0.084	0.064	4	0	1	-0.012
+Neutral	primitive score	5	-0.018	-0.178	0.098	2	2	1	-0.056
+Neutral	raw9 score legacy comparator	5	0.015	-0.009	0.044	2	2	1	0.013
+Protonated	family balanced score	5	0.186	0.068	0.366	5	0	0	0.223
+Protonated	primitive score	5	0.116	0.036	0.227	4	1	0	0.128
+Protonated	raw9 score legacy comparator	5	0.170	0.067	0.311	5	0	0	0.207
+State	Endpoint	Left-out series	LOSO mean difference
+Neutral	family balanced score	S_DUTTA	+0.0038
+Neutral	family balanced score	S_GOPI	-0.0045
+Neutral	family balanced score	S_OKEY	-0.0115
+Neutral	family balanced score	S_PRAJILA	+0.0476
+Neutral	family balanced score	S_UPAD	-0.0118
+Neutral	primitive score	S_DUTTA	-0.0222
+Neutral	primitive score	S_GOPI	-0.0222
+Neutral	primitive score	S_OKEY	-0.0500
+Neutral	primitive score	S_PRAJILA	+0.0611
+Neutral	primitive score	S_UPAD	-0.0556
+Protonated	family balanced score	S_DUTTA	+0.2073
+Protonated	family balanced score	S_GOPI	+0.0969
+Protonated	family balanced score	S_OKEY	+0.1906
+Protonated	family balanced score	S_PRAJILA	+0.2115
+Protonated	family balanced score	S_UPAD	+0.2229
+Protonated	primitive score	S_DUTTA	+0.1278
+Protonated	primitive score	S_GOPI	+0.0611
+Protonated	primitive score	S_OKEY	+0.1167
+Protonated	primitive score	S_PRAJILA	+0.1444
+Protonated	primitive score	S_UPAD	+0.1278
+Minimum |ΔIE| (pp)	State	Endpoint	Series	Upper-lower mean	Positive	Zero	Negative	Series differences
+0.0	Neutral	family balanced score	5	+0.0047	4	0	1	S_DUTTA:0.0083; S_GOPI:0.0417; S_OKEY:0.0694; S_PRAJILA:-0.1667; S_UPAD:0.0708
+0.0	Neutral	primitive score	5	-0.0178	2	2	1	S_DUTTA:0.0000; S_GOPI:0.0000; S_OKEY:0.1111; S_PRAJILA:-0.3333; S_UPAD:0.1333
+0.0	Protonated	family balanced score	5	+0.1858	5	0	0	S_DUTTA:0.1000; S_GOPI:0.5417; S_OKEY:0.1667; S_PRAJILA:0.0833; S_UPAD:0.0375
+0.0	Protonated	primitive score	5	+0.1156	4	1	0	S_DUTTA:0.0667; S_GOPI:0.3333; S_OKEY:0.1111; S_PRAJILA:0.0000; S_UPAD:0.0667
+0.5	Neutral	family balanced score	5	-0.0261	3	0	2	S_DUTTA:0.0083; S_GOPI:0.0417; S_OKEY:0.0694; S_PRAJILA:-0.1667; S_UPAD:-0.0833
+0.5	Neutral	primitive score	5	-0.0370	2	2	1	S_DUTTA:0.0000; S_GOPI:0.0000; S_OKEY:0.1111; S_PRAJILA:-0.3333; S_UPAD:0.0370
+0.5	Protonated	family balanced score	5	+0.1635	4	0	1	S_DUTTA:0.1000; S_GOPI:0.5417; S_OKEY:0.1667; S_PRAJILA:0.0833; S_UPAD:-0.0741
+0.5	Protonated	primitive score	5	+0.1096	4	1	0	S_DUTTA:0.0667; S_GOPI:0.3333; S_OKEY:0.1111; S_PRAJILA:0.0000; S_UPAD:0.0370
+1.0	Neutral	family balanced score	5	-0.0317	3	0	2	S_DUTTA:0.0083; S_GOPI:0.0417; S_OKEY:0.0417; S_PRAJILA:-0.1667; S_UPAD:-0.0833
+1.0	Neutral	primitive score	5	-0.0259	2	2	1	S_DUTTA:0.0000; S_GOPI:0.0000; S_OKEY:0.1667; S_PRAJILA:-0.3333; S_UPAD:0.0370
+1.0	Protonated	family balanced score	5	+0.1760	4	0	1	S_DUTTA:0.1000; S_GOPI:0.5417; S_OKEY:0.2292; S_PRAJILA:0.0833; S_UPAD:-0.0741
+1.0	Protonated	primitive score	5	+0.1207	4	1	0	S_DUTTA:0.0667; S_GOPI:0.3333; S_OKEY:0.1667; S_PRAJILA:0.0000; S_UPAD:0.0370
+2.0	Neutral	family balanced score	4	-0.0039	2	0	2	S_DUTTA:0.1667; S_GOPI:0.0417; S_OKEY:-0.1458; S_UPAD:-0.0781
+2.0	Neutral	primitive score	4	+0.0312	2	2	0	S_DUTTA:0.0833; S_GOPI:0.0000; S_OKEY:0.0000; S_UPAD:0.0417
+2.0	Protonated	family balanced score	4	+0.1328	2	0	2	S_DUTTA:0.1354; S_GOPI:0.5417; S_OKEY:-0.1250; S_UPAD:-0.0208
+2.0	Protonated	primitive score	4	+0.0833	3	0	1	S_DUTTA:0.0833; S_GOPI:0.3333; S_OKEY:-0.1667; S_UPAD:0.0833
+Pair ID	Source winner	Source loser	Source ΔIE (pp)	Recomputed ΔIE (pp)	SE(ΔIE)	Approx. 95% low	Approx. 95% high	Resolution
+S_DUTTA::DUT_4NPBI::DUT_4APBI	DUT_4NPBI	DUT_4APBI	2.000	1.991	0.139	1.393	2.589	RESOLVED_95
+S_DUTTA::DUT_4NPBI::DUT_2NPBI	DUT_4NPBI	DUT_2NPBI	5.000	4.940	0.193	4.108	5.771	RESOLVED_95
+S_DUTTA::DUT_4NPBI::DUT_2APBI	DUT_4NPBI	DUT_2APBI	6.600	6.584	0.297	5.308	7.860	RESOLVED_95
+S_DUTTA::DUT_4NPBI::DUT_PBI	DUT_4NPBI	DUT_PBI	8.000	8.064	0.328	6.651	9.476	RESOLVED_95
+S_DUTTA::DUT_4APBI::DUT_2NPBI	DUT_4APBI	DUT_2NPBI	3.000	2.949	0.233	1.947	3.951	RESOLVED_95
+S_DUTTA::DUT_4APBI::DUT_2APBI	DUT_4APBI	DUT_2APBI	4.600	4.593	0.323	3.204	5.982	RESOLVED_95
+S_DUTTA::DUT_4APBI::DUT_PBI	DUT_4APBI	DUT_PBI	6.000	6.073	0.351	4.561	7.585	RESOLVED_95
+S_DUTTA::DUT_2NPBI::DUT_2APBI	DUT_2NPBI	DUT_2APBI	1.600	1.644	0.344	0.163	3.125	RESOLVED_95
+S_DUTTA::DUT_2NPBI::DUT_PBI	DUT_2NPBI	DUT_PBI	3.000	3.124	0.370	1.532	4.716	RESOLVED_95
+S_DUTTA::DUT_2APBI::DUT_PBI	DUT_2APBI	DUT_PBI	1.400	1.480	0.430	-0.371	3.330	UNRESOLVED_95
+Series	Method comparison	Compound i	Compound j	Method 1 higher	Method 2 higher	Concordant
+S_DUTTA	EIS vs PDP	DUT_4NPBI	DUT_4APBI	DUT_4NPBI	DUT_4NPBI	Yes
+S_DUTTA	EIS vs PDP	DUT_4NPBI	DUT_2NPBI	DUT_4NPBI	DUT_4NPBI	Yes
+S_DUTTA	EIS vs PDP	DUT_4NPBI	DUT_2APBI	DUT_4NPBI	DUT_4NPBI	Yes
+S_DUTTA	EIS vs PDP	DUT_4NPBI	DUT_PBI	DUT_4NPBI	DUT_4NPBI	Yes
+S_DUTTA	EIS vs PDP	DUT_4APBI	DUT_2NPBI	DUT_4APBI	DUT_4APBI	Yes
+S_DUTTA	EIS vs PDP	DUT_4APBI	DUT_2APBI	DUT_4APBI	DUT_4APBI	Yes
+S_DUTTA	EIS vs PDP	DUT_4APBI	DUT_PBI	DUT_4APBI	DUT_4APBI	Yes
+S_DUTTA	EIS vs PDP	DUT_2NPBI	DUT_2APBI	DUT_2NPBI	DUT_2NPBI	Yes
+S_DUTTA	EIS vs PDP	DUT_2NPBI	DUT_PBI	DUT_2NPBI	DUT_2NPBI	Yes
+S_DUTTA	EIS vs PDP	DUT_2APBI	DUT_PBI	DUT_2APBI	DUT_2APBI	Yes
+S_OKEY	PDP vs EIS	HMAMB	HNCAMB	HNCAMB	HNCAMB	Yes
+S_OKEY	PDP vs EIS	HMAMB	TMCAMB	TMCAMB	TMCAMB	Yes
+S_OKEY	PDP vs EIS	HMAMB	TMCATP	TMCATP	TMCATP	Yes
+S_OKEY	PDP vs EIS	HNCAMB	TMCAMB	TMCAMB	TMCAMB	Yes
+S_OKEY	PDP vs EIS	HNCAMB	TMCATP	TMCATP	TMCATP	Yes
+S_OKEY	PDP vs EIS	TMCAMB	TMCATP	TMCATP	TMCATP	Yes
+S_PRAJILA	EIS vs PDP	PRA_HATD	PRA_MATD	PRA_MATD	PRA_MATD	Yes
+S_PRAJILA	EIS vs PDP	PRA_HATD	PRA_DMATD	PRA_DMATD	PRA_DMATD	Yes
+S_PRAJILA	EIS vs PDP	PRA_MATD	PRA_DMATD	PRA_DMATD	PRA_DMATD	Yes
+S_GOPI	PDP vs EIS (recomputed from Rp)	GOP_TA	GOP_ATA	GOP_ATA	GOP_ATA	Yes
+S_GOPI	PDP vs EIS (recomputed from Rp)	GOP_TA	GOP_FTA	GOP_FTA	GOP_FTA	Yes
+S_GOPI	PDP vs EIS (recomputed from Rp)	GOP_TA	GOP_VTA	GOP_VTA	GOP_VTA	Yes
+S_GOPI	PDP vs EIS (recomputed from Rp)	GOP_ATA	GOP_FTA	GOP_FTA	GOP_FTA	Yes
+S_GOPI	PDP vs EIS (recomputed from Rp)	GOP_ATA	GOP_VTA	GOP_VTA	GOP_VTA	Yes
+S_GOPI	PDP vs EIS (recomputed from Rp)	GOP_FTA	GOP_VTA	GOP_VTA	GOP_VTA	Yes
+S_INDAZOLE	PDP vs EIS	AIA	NIA	AIA	AIA	Yes
+Pair	Class	Source ΔIE (pp)	Donor	Acceptor	Gap	Dipole	Family score	Primitive	A10 ties	r2SCAN scope	Interpretation
+MC02: L3/L6	D	13.951	Concordant	Discordant	Discordant	Discordant	0.250	0.333	0/9 neutral; 0/18 both states	Selected neutral only	Post hoc bounded local example
+DUT_4NPBI/DUT_PBI	A	8.000	Discordant	Concordant	Concordant	Concordant	0.750	0.667	0/9 neutral	Not required	Formally resolved contrasting example
+Metric	L3 (eV)	L6 (eV)	Absolute margin (eV)	Predicted higher IE	Matches source direction
+HOMO	-4.7694	-5.1715	0.4021	L3	Yes
+LUMO	-1.9758	-3.5666	1.5908	L6	No
+gap	2.7936	1.6049	1.1887	L6	No
+Compound	Formula	Atoms	ORCA	Method line	Charge	Mult.	SCF cycles	Normal term.	Property term.	Small-gap note	Energy residual (Eh)	Protocol	Execution
+DUT_4NPBI	C13H9N3O2	27	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	16	True	True	True	0.00e+00	PASS	PASS
+DUT_PBI	C13H10N2	25	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	12	True	True	False	0.00e+00	PASS	PASS
+L1	C18H17N3O	39	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	15	True	True	False	0.00e+00	PASS	PASS
+L2	C19H19N3O2	43	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	15	True	True	False	0.00e+00	PASS	PASS
+L3	C18H17N3O2	40	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	15	True	True	False	0.00e+00	PASS	PASS
+L6	C18H16N4O3	41	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	17	True	True	True	0.00e+00	PASS	PASS
+PRA_DMATD	C13H16N4O4	37	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	14	True	True	False	0.00e+00	PASS	PASS
+PRA_MATD	C12H14N4O3	33	6.1.1	r2SCAN-3c TightSCF CPCM(Water)	0	1	14	True	True	False	0.00e+00	PASS	PASS
+Descriptor	Unit	A1	A5	A10	Role
+E_HOMO_eV	eV	0.01	0.05	0.1	Sensitivity margin; not calibrated uncertainty
+E_LUMO_eV	eV	0.01	0.05	0.1	Sensitivity margin; not calibrated uncertainty
+electronegativity_chi_eV	eV	0.01	0.05	0.1	Sensitivity margin; not calibrated uncertainty
+homo_lumo_gap_eV	eV	0.02	0.1	0.2	Sensitivity margin; not calibrated uncertainty
+hardness_eta_eV	eV	0.01	0.05	0.1	Sensitivity margin; not calibrated uncertainty
+softness_S_eV_inv	eV^-1	0.01	0.05	0.1	Sensitivity margin; not calibrated uncertainty
+electrophilicity_omega_eV	eV	0.1	0.5	1	Sensitivity margin; not calibrated uncertainty
+deltaN_PhiFe4p82	dimensionless	0.01	0.05	0.1	Sensitivity margin; not calibrated uncertainty
+dipole_D	D	0.1	0.5	1	Sensitivity margin; not calibrated uncertainty
+State	Endpoint	Profile	Overall score	Resampling low	Resampling high	Upper-lower contrast	Positive/zero/negative series
+Neutral	Primitive	A0	0.5694	0.4705	0.6610	-0.0178	2/2/1
+Neutral	Family-balanced (secondary)	A0	0.5868	0.4578	0.6887	+0.0047	4/0/1
+Protonated (exploratory)	Primitive	A0	0.6200	0.4898	0.7698	+0.1156	4/1/0
+Protonated (exploratory)	Family-balanced (secondary)	A0	0.6576	0.5573	0.7639	+0.1858	5/0/0
+Neutral	Primitive	A1	0.5586	0.4705	0.6293	+0.0344	2/3/0
+Neutral	Family-balanced (secondary)	A1	0.5811	0.4546	0.6794	+0.0211	4/0/1
+Protonated (exploratory)	Primitive	A1	0.6211	0.4989	0.7528	+0.1456	4/1/0
+Protonated (exploratory)	Family-balanced (secondary)	A1	0.6588	0.5657	0.7579	+0.1831	4/0/1
+Neutral	Primitive	A5	0.5685	0.4812	0.6365	+0.0956	4/1/0
+Neutral	Family-balanced (secondary)	A5	0.5769	0.4484	0.6806	+0.0740	5/0/0
+Protonated (exploratory)	Primitive	A5	0.6336	0.5068	0.7571	+0.1622	4/0/1
+Protonated (exploratory)	Family-balanced (secondary)	A5	0.6633	0.5599	0.7718	+0.1735	4/0/1
+Neutral	Primitive	A10	0.5641	0.4802	0.6315	+0.0367	3/1/1
+Neutral	Family-balanced (secondary)	A10	0.5592	0.4419	0.6554	+0.0669	4/0/1
+Protonated (exploratory)	Primitive	A10	0.6137	0.4955	0.7248	+0.0989	3/0/2
+Protonated (exploratory)	Family-balanced (secondary)	A10	0.6414	0.5451	0.7442	+0.1161	4/0/1
+State	Descriptor	Absolute margin	Unit	A10 threshold	Margin/A10	A10 status	Baseline call
+Neutral	E_HOMO_eV	0.3970	eV	0.1000	3.97	Determinate	Concordant
+Protonated (exploratory)	E_HOMO_eV	0.3780	eV	0.1000	3.78	Determinate	Concordant
+Neutral	E_LUMO_eV	1.6976	eV	0.1000	16.98	Determinate	Discordant
+Protonated (exploratory)	E_LUMO_eV	0.9681	eV	0.1000	9.68	Determinate	Discordant
+Neutral	homo_lumo_gap_eV	1.3006	eV	0.2000	6.50	Determinate	Discordant
+Protonated (exploratory)	homo_lumo_gap_eV	0.5901	eV	0.2000	2.95	Determinate	Discordant
+Neutral	dipole_D	9.8230	D	1.0000	9.82	Determinate	Discordant
+Protonated (exploratory)	dipole_D	4.1040	D	1.0000	4.10	Determinate	Discordant
+Neutral	hardness_eta_eV	0.6503	eV	0.1000	6.50	Determinate	Discordant
+Protonated (exploratory)	hardness_eta_eV	0.2950	eV	0.1000	2.95	Determinate	Discordant
+Neutral	softness_S_eV_inv	0.9521	eV^-1	0.1000	9.52	Determinate	Discordant
+Protonated (exploratory)	softness_S_eV_inv	0.5143	eV^-1	0.1000	5.14	Determinate	Discordant
+Neutral	electronegativity_chi_eV	1.0473	eV	0.1000	10.47	Determinate	Concordant
+Protonated (exploratory)	electronegativity_chi_eV	0.6730	eV	0.1000	6.73	Determinate	Concordant
+Neutral	electrophilicity_omega_eV	50.3961	eV	1.0000	50.40	Determinate	Discordant
+Protonated (exploratory)	electrophilicity_omega_eV	33.4713	eV	1.0000	33.47	Determinate	Discordant
+Neutral	deltaN_PhiFe4p82	2.6443	dimensionless	0.1000	26.44	Determinate	Concordant
+Protonated (exploratory)	deltaN_PhiFe4p82	1.7278	dimensionless	0.1000	17.28	Determinate	Concordant
+Figure	File	Frozen source
+Figure 1	Figure1_chemical_context_FINAL.pdf/svg/png	Canonical selected structures; bounded MC02, Dutta tier-A comparator and Prajila progression
+Figure 2	Figure2_audit_workflow_v43_Q1_FINAL.pdf/svg/png	Frozen series/compound/pair counts, provenance tiers and audit architecture
+Figure 3	Figure3_algebraic_redundancy_Q1_FINAL.pdf/svg/png	Raw-nine legacy summaries, primary primitive scores and A10 series values
+Figure 4	Figure4_robustness_heterogeneity_Q1_FINAL.pdf/svg/png	Gate 6 A0/A1/A5/A10 overall and contrast summaries
+Figure 5	Figure5_bounded_MC02_FINAL.pdf/svg/png	Canonical MC02 and Dutta pair rows; selected r2SCAN-3c MC02 margins
+Figure S1a	FigureS1a_structure_atlas_FINAL.pdf/svg/png	Frozen structure registry: Upadhyay and Dutta series
+Figure S1b	FigureS1b_structure_atlas_FINAL.pdf/svg/png	Frozen structure registry: Okey, Gopi, Prajila, Odewole and indazole series
+Descriptor	Level	Class	Formula/definition	Directional relation
+HOMO	1	primitive_input	Direct frontier-orbital input	primitive nomination
+LUMO	1	primitive_input	Direct frontier-orbital input	primitive nomination
+Dipole	1	primitive_independent_formula_branch	Molecular dipole magnitude	not algebraically derived from HOMO/LUMO in the frozen architecture
+Gap	2	algebraically_identical_direction_family_A0	Gap = LUMO - HOMO	identical to hardness eta and softness S under frozen directions
+Hardness eta	2	algebraically_identical_direction_family_A0	eta = Gap / 2	identical to gap and softness S under frozen directions
+Softness S	2	algebraically_identical_direction_family_A0	S = 1 / eta	identical to gap and hardness eta under frozen directions
+Electronegativity chi	3	shared_information_functionally_nonidentical	chi = -(HOMO + LUMO) / 2	reuses frontier information but can nominate a different compound
+Electrophilicity omega	3	shared_information_functionally_nonidentical	omega = chi^2 / (2 eta)	reuses frontier/gap information but can nominate a different compound
+deltaN (Phi=4.82 eV)	3	shared_information_functionally_nonidentical	deltaN = (4.82 - chi) / (2 eta)	reuses frontier/gap information but can nominate a different compound
+descriptor	E_HOMO_eV	E_LUMO_eV	homo_lumo_gap_eV	hardness_eta_eV	softness_S_eV_inv	electronegativity_chi_eV	electrophilicity_omega_eV	deltaN_PhiFe4p82	dipole_D
+E_HOMO_eV	1.000	0.156	0.533	0.533	0.533	0.922	0.333	0.722	0.433
+E_LUMO_eV	0.156	1.000	0.622	0.622	0.622	0.078	0.822	0.122	0.567
+homo_lumo_gap_eV	0.533	0.622	1.000	1.000	1.000	0.456	0.800	0.256	0.744
+hardness_eta_eV	0.533	0.622	1.000	1.000	1.000	0.456	0.800	0.256	0.744
+softness_S_eV_inv	0.533	0.622	1.000	1.000	1.000	0.456	0.800	0.256	0.744
+electronegativity_chi_eV	0.922	0.078	0.456	0.456	0.456	1.000	0.256	0.800	0.422
+electrophilicity_omega_eV	0.333	0.822	0.800	0.800	0.800	0.256	1.000	0.056	0.656
+deltaN_PhiFe4p82	0.722	0.122	0.256	0.256	0.256	0.800	0.056	1.000	0.333
+dipole_D	0.433	0.567	0.744	0.744	0.744	0.422	0.656	0.333	1.000
+Profile	Observed	Null mean	2.5%	97.5%	Upper-tail p(+1)	Assignments
+A0	0.569388	0.500000	0.405669	0.594331	0.081345	8,360,755,200
+A10	0.564059	0.500000	0.421655	0.578345	0.063765	8,360,755,200
+ID	Section	Item	Definition
+EXP01	Experimental evidence	metal or substrate	Metal/substrate identity is explicitly reported
+EXP02	Experimental evidence	electrolyte acid concentration	Electrolyte identity and acid concentration are explicitly reported
+EXP03	Experimental evidence	temperature	Selected-condition temperature is explicitly reported
+EXP04	Experimental evidence	inhibitor concentration	Selected inhibitor concentration and unit are explicitly reported
+EXP05	Experimental evidence	exposure or ocp stabilization	Exposure or OCP stabilization condition includes a usable duration
+EXP06	Experimental evidence	selected endpoint and source location	Selected endpoint and source table/location are both traceable
+EXP07	Experimental evidence	replicate count selected endpoint	Replicate count for the selected endpoint is explicitly reported
+EXP08	Experimental evidence	dispersion uncertainty selected endpoint	Dispersion/uncertainty for the selected endpoint is reported in a form suitable for formal pair assessment
+EXP09	Experimental evidence	source anomaly disclosure	Known source anomaly is explicitly disclosed, or absence of an endpoint-affecting anomaly is stated
+EXP10	Experimental evidence	formal pair direction assessment	Selected-endpoint uncertainty permits pair direction to be classified as resolved or unresolved
+CMP01	Computational descriptor claim	molecular state	Molecular state is reported
+CMP02	Computational descriptor claim	solvent model	Solvent model is reported
+CMP03	Computational descriptor claim	conformer protomer policy	Conformer/protomer policy is reported
+CMP04	Computational descriptor claim	primitive vs derived status	Primitive versus derived status is declared
+CMP05	Computational descriptor claim	raw pair margin	Raw pair margin is reported
+CMP06	Computational descriptor claim	declared tie rule	Numerical tie rule is declared
+CMP07	Computational descriptor claim	cluster generalization unit	Cluster/generalization unit is declared
+CMP08	Computational descriptor claim	interpretation level	Pair, series, or corpus interpretation level is declared
+CMP09	Computational descriptor claim	molecular heuristic vs surface	Molecular heuristic is distinguished from an actual surface calculation
+Item	PASS	PARTIAL	ABSENT	NOT ASSESSABLE	PASS fraction
+EXP01	7	0	0	0	1.000
+EXP02	7	0	0	0	1.000
+EXP03	7	0	0	0	1.000
+EXP04	7	0	0	0	1.000
+EXP05	6	1	0	0	0.857
+EXP06	7	0	0	0	1.000
+EXP07	2	0	5	0	0.286
+EXP08	1	0	6	0	0.143
+EXP09	7	0	0	0	1.000
+EXP10	1	0	0	6	0.143

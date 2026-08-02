@@ -1,0 +1,9 @@
+{
+  "file": "/mnt/data/CLR_V4_3_CS_PHASE_C2_2026-08-01/Gunes_CLR_Supplementary_Information_v4_3_CS.docx",
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": []
+}

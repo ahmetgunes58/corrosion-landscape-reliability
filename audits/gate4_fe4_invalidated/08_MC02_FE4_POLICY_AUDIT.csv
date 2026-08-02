@@ -1,0 +1,7 @@
+selection_id,series_id,state,compound_i,compound_j,observed_higher_IE,orientation_policy,Eint_i_eV,Eint_j_eV,delta_Eint_j_minus_i_eV,predicted_higher_IE,direction_OK
+MC02,S_UPAD,neutral,L3,L6,i,reported_best_of_two_translations,-4.53450646,-7.02445498,-2.4899485199999996,j,False
+MC02,S_UPAD,neutral,L3,L6,i,centroid_only,-4.53450646,-6.94450453,-2.4099980699999994,j,False
+MC02,S_UPAD,neutral,L3,L6,i,hetero_anchor_only,-4.46005635,-7.02445498,-2.5643986299999995,j,False
+MC02,S_UPAD,protonated_lowest,L3,L6,i,reported_best_of_two_translations,-5.79480255,-8.09153998,-2.2967374300000003,j,False
+MC02,S_UPAD,protonated_lowest,L3,L6,i,centroid_only,-5.65193861,-8.09153998,-2.43960137,j,False
+MC02,S_UPAD,protonated_lowest,L3,L6,i,hetero_anchor_only,-5.79480255,-7.75511162,-1.96030907,j,False

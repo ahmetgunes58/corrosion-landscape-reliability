@@ -1,0 +1,11 @@
+series_id,compound_id,substituent,SMILES,canonical_SMILES,valid_rdkit_smiles,IE,Z,n_pair_occurrences,panel
+S_DUTTA,DUT_4NPBI,p-NO2,O=[N+]([O-])c1ccc(-c2nc3ccccc3[nH]2)cc1,O=[N+]([O-])c1ccc(-c2nc3ccccc3[nH]2)cc1,True,95.9,1.314,1,B
+S_DUTTA,DUT_PBI,H,c1ccc(-c2nc3ccccc3[nH]2)cc1,c1ccc(-c2nc3ccccc3[nH]2)cc1,True,87.9,-1.119,1,B
+S_PRAJILA,PRA_DMATD,"3,4-diOMe",OCc1nnc(CO)n1/N=C/c1ccc(OC)c(OC)c1,COc1ccc(/C=N/n2c(CO)nnc2CO)cc1OC,True,97.02,1.068,1,C
+S_PRAJILA,PRA_HATD,4-OH,OCc1nnc(CO)n1/N=C/c1ccc(O)cc1,OCc1nnc(CO)n1/N=C/c1ccc(O)cc1,True,94.05,-0.914,1,C
+S_PRAJILA,PRA_MATD,4-OMe,OCc1nnc(CO)n1/N=C/c1ccc(OC)cc1,COc1ccc(/C=N/n2c(CO)nnc2CO)cc1,True,95.19,-0.154,1,C
+S_UPAD,L1,p-H,Cc1c(/N=C/c2ccccc2)c(=O)n(-c3ccccc3)n1C,Cc1c(/N=C/c2ccccc2)c(=O)n(-c2ccccc2)n1C,True,76.6976,-1.233,1,A
+S_UPAD,L2,p-OMe,Cc1c(/N=C/c2ccc(OC)cc2)c(=O)n(-c3ccccc3)n1C,COc1ccc(/C=N/c2c(C)n(C)n(-c3ccccc3)c2=O)cc1,True,91.6737,1.016,1,A
+S_UPAD,L3,p-OH,Cc1c(/N=C/c2ccc(O)cc2)c(=O)n(-c3ccccc3)n1C,Cc1c(/N=C/c2ccc(O)cc2)c(=O)n(-c2ccccc2)n1C,True,91.8551,1.044,1,A
+S_UPAD,L5,p-Cl,Cc1c(/N=C/c2ccc(Cl)cc2)c(=O)n(-c3ccccc3)n1C,Cc1c(/N=C/c2ccc(Cl)cc2)c(=O)n(-c2ccccc2)n1C,True,91.3939,0.974,1,A
+S_UPAD,L6,p-NO2,Cc1c(/N=C/c2ccc([N+](=O)[O-])cc2)c(=O)n(-c3ccccc3)n1C,Cc1c(/N=C/c2ccc([N+](=O)[O-])cc2)c(=O)n(-c2ccccc2)n1C,True,77.9038,-1.051,1,A

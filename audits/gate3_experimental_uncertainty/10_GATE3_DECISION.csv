@@ -1,0 +1,7 @@
+gate_component,decision,basis,manuscript_consequence
+Condition matching,PASS,All compounds within each series were taken from one fixed source-table condition.,The term condition-matched is supportable at the within-series level.
+Endpoint provenance and transcription,PASS_WITH_SOURCE_ANOMALIES,"27/27 repository IE values match source-reported values; Gopi unit label, Prajila CR entry and Odewole rounded-CR reproducibility require disclosure.",Add a complete condition/provenance table and source-anomaly notes to SI.
+Experimental uncertainty,FAIL_FOR_CONFIRMATORY_INFERENCE,Only Dutta reports selected-endpoint mean ± SD; 35/45 eligible pairs are not formally uncertainty-assessable.,"Use 'source-reported ordering', not 'experimentally significant winner'."
+Direction robustness,DESCRIPTIVE_SUPPORT,Five series show complete primary/secondary electrochemical rank concordance; 23/23 eligible pair directions agree.,"Report as method-concordance sensitivity, not as replacement for uncertainty."
+Series-clustered contrast claim,CLAIM_REDUCTION_REQUIRED,The earlier 5/5 non-negative protonated pattern becomes threshold-sensitive after excluding small ΔIE pairs.,"Do not headline a positive protonated contrast; retain only an exploratory, threshold-sensitive observation."
+Overall Gate 3,CONDITIONAL_PASS,"The corpus supports a transparent source-reported directional audit, but not confirmatory pair-resolution or equivalence claims.",Proceed to manuscript reconstruction with evidence tiers and explicit uncertainty limitations.

@@ -1,0 +1,8 @@
+analysis_role,family,descriptors,family_score_rule,independence_note
+primary_primitive_axis,occupied_donor_axis,E_HOMO_eV,single descriptor call,Primitive frontier quantity
+primary_primitive_axis,unoccupied_acceptor_axis,E_LUMO_eV,single descriptor call,Primitive frontier quantity
+primary_primitive_axis,dipole_orientation_axis,dipole_D,single descriptor call,Non-frontier primitive quantity
+secondary_conceptual_family,donor_transfer,E_HOMO_eV; electronegativity_chi_eV; deltaN_PhiFe4p82,mean correctness of members,Interpretive family; chi and deltaN are algebraically derived from HOMO/LUMO and are not independent replicates
+secondary_conceptual_family,acceptor_electrophilicity,E_LUMO_eV; electrophilicity_omega_eV,mean correctness of members,Interpretive family; omega is algebraically derived and is not an independent replicate
+secondary_conceptual_family,gap_softness,homo_lumo_gap_eV; hardness_eta_eV; softness_S_eV_inv,one representative call: homo_lumo_gap_eV,Exact deterministic equivalence; the three calls are counted once
+secondary_conceptual_family,dipole_orientation,dipole_D,single descriptor call,Separate global descriptor axis

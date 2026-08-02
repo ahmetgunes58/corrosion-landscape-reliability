@@ -1,0 +1,21 @@
+run_id,compound_id,state,anchor_note,actual_anchor_element,anchor_z_A,anchor_min_Fe_distance_A,global_min_Fe_molecule_distance_A,interpretation
+DUT_2NPBI__neutral__hetero_anchor,DUT_2NPBI,neutral,N10,N,4.06899561,4.430792849389291,3.0109275081472964,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+DUT_2NPBI__protonated_lowest__hetero_anchor,DUT_2NPBI,protonated_lowest,N10,N,3.58070793,3.9870627384034085,3.041949257098504,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+DUT_4NPBI__neutral__hetero_anchor,DUT_4NPBI,neutral,N8,N,2.41959935,2.9882538403757506,2.425987871750849,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+DUT_4NPBI__protonated_lowest__hetero_anchor,DUT_4NPBI,protonated_lowest,N15,N,4.60264865,4.925400957825344,2.835636210755798,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+DUT_PBI__neutral__hetero_anchor,DUT_PBI,neutral,N12,N,2.3491873,2.93153218820488,2.4234053235729176,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+DUT_PBI__protonated_lowest__hetero_anchor,DUT_PBI,protonated_lowest,N12,N,3.19343199,3.6432413967174013,2.4082861495228975,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L1__neutral__hetero_anchor,L1,neutral,N3,N,3.92607568,4.299915143940338,3.745629721146287,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L1__protonated_lowest__hetero_anchor,L1,protonated_lowest,N3,N,5.00553952,5.3038312460222405,2.252671378972328,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L2__neutral__hetero_anchor,L2,neutral,N3,N,4.63527418,4.955902210876912,2.3744205115927945,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L2__protonated_lowest__hetero_anchor,L2,protonated_lowest,N3,N,5.22273917,5.509283477717614,2.185258357635556,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L3__neutral__hetero_anchor,L3,neutral,N3,N,4.44411512,4.777589266545693,2.555573510930114,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L3__protonated_lowest__hetero_anchor,L3,protonated_lowest,N3,N,5.43731083,5.713103277732277,3.3315823625050376,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L6__neutral__hetero_anchor,L6,neutral,N3,N,3.77022915,4.158103875988396,3.5012192850984714,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L6__protonated_lowest__hetero_anchor,L6,protonated_lowest,N3,N,5.3029012,5.585334469569521,2.9286119726702213,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L7__neutral__hetero_anchor,L7,neutral,N3,N,4.35610449,4.695832868384283,2.4797428132489054,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+L7__protonated_lowest__hetero_anchor,L7,protonated_lowest,N3,N,4.61389163,4.935908829525122,2.382090554070971,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+PRA_DMATD__neutral__hetero_anchor,PRA_DMATD,neutral,N9,N,4.26661112,4.612935123032586,2.2300663763418633,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+PRA_DMATD__protonated_lowest__hetero_anchor,PRA_DMATD,protonated_lowest,N9,N,4.63645305,4.957004830021281,3.114305639508635,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+PRA_MATD__neutral__hetero_anchor,PRA_MATD,neutral,N9,N,4.23945424,4.587828707902462,2.7030474811685408,The script aligns this atom only in x-y; it does not place the atom at the surface gap.
+PRA_MATD__protonated_lowest__hetero_anchor,PRA_MATD,protonated_lowest,N9,N,4.11664992,4.4745956871918615,2.8998673984001266,The script aligns this atom only in x-y; it does not place the atom at the surface gap.

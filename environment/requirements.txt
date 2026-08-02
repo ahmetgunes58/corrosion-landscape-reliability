@@ -1,6 +1,7 @@
-pandas
-numpy
-matplotlib
-rdkit
-pillow
-cairosvg
+pandas>=2.0
+matplotlib>=3.7
+rdkit>=2024.03
+cairosvg>=2.7
+python-docx>=1.1
+
+Pillow

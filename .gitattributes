@@ -1,17 +1,13 @@
-# Preserve checksum-stable LF line endings across Windows, macOS and Linux clones.
-* text=auto eol=lf
-
-# Explicit binary formats.
-*.png binary
-*.jpg binary
-*.jpeg binary
-*.gif binary
-*.tif binary
-*.tiff binary
+* text=auto
+*.csv text eol=lf
+*.tsv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
 *.pdf binary
-*.zip binary
-*.docx binary
-*.xlsx binary
-
-# SVG is text and should remain LF-normalized.
-*.svg text eol=lf
+*.png binary
+*.xyz text eol=lf
+*.out text eol=lf
+*.inp text eol=lf

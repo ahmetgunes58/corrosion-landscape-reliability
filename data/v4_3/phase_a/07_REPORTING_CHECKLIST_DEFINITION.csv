@@ -1,0 +1,20 @@
+item_id,item_name,section,definition,source_field_or_basis,coverage_application
+EXP01,metal_or_substrate,Experimental evidence,Metal/substrate identity is explicitly reported,metal,FULL
+EXP02,electrolyte_acid_concentration,Experimental evidence,Electrolyte identity and acid concentration are explicitly reported,medium,FULL
+EXP03,temperature,Experimental evidence,Selected-condition temperature is explicitly reported,temperature,FULL
+EXP04,inhibitor_concentration,Experimental evidence,Selected inhibitor concentration and unit are explicitly reported,inhibitor_concentration,FULL
+EXP05,exposure_or_ocp_stabilization,Experimental evidence,Exposure or OCP stabilization condition includes a usable duration,stabilization_or_exposure,FULL_OR_PARTIAL
+EXP06,selected_endpoint_and_source_location,Experimental evidence,Selected endpoint and source table/location are both traceable,primary_endpoint;source_table,FULL
+EXP07,replicate_count_selected_endpoint,Experimental evidence,Replicate count for the selected endpoint is explicitly reported,replicate_statement_for_selected_endpoint,FULL
+EXP08,dispersion_uncertainty_selected_endpoint,Experimental evidence,Dispersion/uncertainty for the selected endpoint is reported in a form suitable for formal pair assessment,uncertainty_for_selected_endpoint,FULL
+EXP09,source_anomaly_disclosure,Experimental evidence,"Known source anomaly is explicitly disclosed, or absence of an endpoint-affecting anomaly is stated",source_anomaly,AUDIT_LEVEL
+EXP10,formal_pair_direction_assessment,Experimental evidence,Selected-endpoint uncertainty permits pair direction to be classified as resolved or unresolved,evidence tier registry,SERIES_LEVEL
+CMP01,molecular_state,Computational descriptor claim,Molecular state is reported,not applied in source-series coverage,DEFINITION_ONLY
+CMP02,solvent_model,Computational descriptor claim,Solvent model is reported,not applied in source-series coverage,DEFINITION_ONLY
+CMP03,conformer_protomer_policy,Computational descriptor claim,Conformer/protomer policy is reported,not applied in source-series coverage,DEFINITION_ONLY
+CMP04,primitive_vs_derived_status,Computational descriptor claim,Primitive versus derived status is declared,not applied in source-series coverage,DEFINITION_ONLY
+CMP05,raw_pair_margin,Computational descriptor claim,Raw pair margin is reported,not applied in source-series coverage,DEFINITION_ONLY
+CMP06,declared_tie_rule,Computational descriptor claim,Numerical tie rule is declared,not applied in source-series coverage,DEFINITION_ONLY
+CMP07,cluster_generalization_unit,Computational descriptor claim,Cluster/generalization unit is declared,not applied in source-series coverage,DEFINITION_ONLY
+CMP08,interpretation_level,Computational descriptor claim,"Pair, series, or corpus interpretation level is declared",not applied in source-series coverage,DEFINITION_ONLY
+CMP09,molecular_heuristic_vs_surface,Computational descriptor claim,Molecular heuristic is distinguished from an actual surface calculation,not applied in source-series coverage,DEFINITION_ONLY

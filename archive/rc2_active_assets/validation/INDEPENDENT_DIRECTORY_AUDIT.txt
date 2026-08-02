@@ -1,0 +1,7 @@
+CLR v2.0.0-rc2 independent directory audit
+RELEASE_VALIDATION=PASS_RC2 checks=54 failed=0
+CORE_REPRODUCTION=PASS series=7 pairs=45 pair_states=90 calls=810
+FIGURE_REGENERATION=PASS figures=7 formats=3 png_pixel_match=7
+MANUSCRIPT_NUMERIC_CROSSWALK=PASS rows=21
+FIGURE_INTEGRATION_CROSSWALK=PASS rows=31
+DOCX_RENDER_QA=PASS checks=15

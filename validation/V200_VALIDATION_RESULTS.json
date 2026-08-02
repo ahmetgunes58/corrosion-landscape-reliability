@@ -1,0 +1,2531 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "version",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "active concordance row count",
+      "status": "PASS",
+      "detail": "36"
+    },
+    {
+      "name": "active concordance all 90",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "active concordance provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/Figure1_chemical_context_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/Figure2_audit_workflow_v43_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/Figure3_algebraic_redundancy_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/Figure4_robustness_heterogeneity_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/Figure5_bounded_MC02_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/FigureS1a_structure_atlas_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/FigureS1b_structure_atlas_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/FigureS2_reporting_coverage_matrix_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/FigureS3_state_specific_call_identity_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure png/FigureS4_exact_label_shuffle_reference_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/Figure1_chemical_context_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/Figure2_audit_workflow_v43_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/Figure3_algebraic_redundancy_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/Figure4_robustness_heterogeneity_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/Figure5_bounded_MC02_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/FigureS1a_structure_atlas_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/FigureS1b_structure_atlas_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/FigureS2_reporting_coverage_matrix_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/FigureS3_state_specific_call_identity_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure pdf/FigureS4_exact_label_shuffle_reference_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/Figure1_chemical_context_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/Figure2_audit_workflow_v43_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/Figure3_algebraic_redundancy_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/Figure4_robustness_heterogeneity_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/Figure5_bounded_MC02_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/FigureS1a_structure_atlas_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/FigureS1b_structure_atlas_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/FigureS2_reporting_coverage_matrix_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/FigureS3_state_specific_call_identity_Q1_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "figure svg/FigureS4_exact_label_shuffle_reference_FINAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manuscript file Gunes_CLR_Manuscript_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manuscript file Gunes_CLR_Supplementary_Information_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manuscript file Gunes_CLR_Highlights_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "final figure freeze note",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manuscript embedded Figure 2 equals repository Figure 2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "manuscript embedded Figure 3 equals repository Figure 3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "final DOI in release metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no DOI placeholder in active metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "final version label",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "DOI consistency README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "DOI consistency CITATION.cff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "DOI consistency .zenodo.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "DOI consistency RELEASE_METADATA.yaml",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "DOI consistency manuscript/Gunes_CLR_Manuscript_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "DOI consistency manuscript/Gunes_CLR_Supplementary_Information_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "top-level reproduce.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum .gitattributes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum .gitignore",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum .zenodo.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum CHANGELOG.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum CITATION.cff",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum DOI_FINALIZED.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum LICENSE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum LICENSE-CODE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum LICENSE-DATA.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum RELEASE_METADATA.yaml",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum VERSION.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/00_FE110_EXCLUSION_MANIFEST.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/01_DESCRIPTOR_FORMULA_VALIDATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/02_DESCRIPTOR_FORMULA_VALIDATION_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/03_DESCRIPTOR_CALL_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/04_DESCRIPTOR_FAMILY_MAP.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/05_LEGACY_DZ_SERIES_SIZE_DIAGNOSTICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/06_WITHIN_SERIES_RAW_DIE_CONTRAST_RANKS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/07_PAIR_STATE_DESCRIPTOR_FAMILY_SCORES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/08_SERIES_LEVEL_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/09_EQUAL_SERIES_CLUSTER_BOOTSTRAP_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/10_SERIES_LEVEL_HIGH_LOW_CONTRAST_DIFFERENCES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/11_SERIES_CLUSTERED_CONTRAST_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/12_LEAVE_ONE_SERIES_OUT_CONTRAST_RESULTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/13_WITHIN_SERIES_SPEARMAN_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/14_MC02_FAMILY_LEVEL_STATUS_WITHOUT_FE110.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/16_REVISED_CLAIM_GUARDRAILS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/17_METHODS_SPECIFICATION.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/audits/gate2_descriptor_reanalysis/CLR_V2_REANALYSIS_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/00_FE110_EXCLUSION_MANIFEST.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/01_DESCRIPTOR_FORMULA_VALIDATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/02_DESCRIPTOR_FORMULA_VALIDATION_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/03_DESCRIPTOR_CALL_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/04_DESCRIPTOR_FAMILY_MAP.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/05_LEGACY_DZ_SERIES_SIZE_DIAGNOSTICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/06_WITHIN_SERIES_RAW_DIE_CONTRAST_RANKS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/07_PAIR_STATE_DESCRIPTOR_FAMILY_SCORES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/08_SERIES_LEVEL_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/09_EQUAL_SERIES_CLUSTER_BOOTSTRAP_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/10_SERIES_LEVEL_HIGH_LOW_CONTRAST_DIFFERENCES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/11_SERIES_CLUSTERED_CONTRAST_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/12_LEAVE_ONE_SERIES_OUT_CONTRAST_RESULTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/13_WITHIN_SERIES_SPEARMAN_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/14_MC02_FAMILY_LEVEL_STATUS_WITHOUT_FE110.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/16_REVISED_CLAIM_GUARDRAILS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/17_METHODS_SPECIFICATION.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/data/descriptor/CLR_V2_REANALYSIS_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/CLR_FINAL_FIGURE_CONTACT_SHEET_v1_1.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/FIGURE_FREEZE_NOTE_v1_1_fix1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/FINAL_CAPTIONS_v1_1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/FINAL_CAPTIONS_v4_2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/FROZEN_FIGURE_PACKAGE_README_v1_1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/MANIFEST_SHA256.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/Figure1_chemical_context_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/Figure2_audit_workflow_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/Figure3_naive_vs_audited_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/Figure4_tie_margin_sensitivity_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/Figure5_bounded_MC02_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/FigureS1a_structure_atlas_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/pdf/FigureS1b_structure_atlas_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/Figure1_chemical_context_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/Figure2_audit_workflow_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/Figure3_naive_vs_audited_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/Figure4_tie_margin_sensitivity_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/Figure5_bounded_MC02_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/FigureS1a_structure_atlas_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/png/FigureS1b_structure_atlas_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/scripts/generate_all_final_figures.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/scripts/generate_figure1_5_S1.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/scripts/generate_figure2_3_4.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/compound_structure_registry_v01.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure1_selected_structures.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure2_workflow.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure3_series.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure3_summary.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure4_sensitivity.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure5_family_patterns.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure5_provenance.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/source_data/figure5_r2scan.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/Figure1_chemical_context_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/Figure2_audit_workflow_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/Figure3_naive_vs_audited_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/Figure4_tie_margin_sensitivity_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/Figure5_bounded_MC02_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/FigureS1a_structure_atlas_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/figures/svg/FigureS1b_structure_atlas_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/manuscript_crosswalk/CLR_v4_2_FIGURE_CROSSWALK_AUDIT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/manuscript_crosswalk/FIGURE_PACKAGE_SHA256.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/manuscript_crosswalk/FINAL_RENDER_QA_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/manuscript_crosswalk/MANUSCRIPT_V4_2_SHA256.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/manuscript_crosswalk/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/CORE_REPRODUCTION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/CORE_REPRODUCTION_RESULTS.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/FIGURE_GENERATION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/INDEPENDENT_DIRECTORY_AUDIT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/MANUSCRIPT_SI_FIGURE_CROSSWALK_RC2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/MANUSCRIPT_SI_NUMERIC_CROSSWALK.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/RELEASE_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/RELEASE_VALIDATION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/RELEASE_VALIDATION_RESULTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum archive/rc2_active_assets/validation/RELEASE_VALIDATION_SUMMARY.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/README_INVALIDATED_MODELS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/authority/CLR_V4_3_CS_MASTER_HANDOFF_2026-08-01.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/authority/IMMUTABLE_BASELINE_HASHES.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/framing_record/CLAUDE_REVIEW_IMPLEMENTATION_LOG.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/framing_record/CLR_V4_3_CS_PHASE_C1_REVISED_FRAMING_DRAFT_2026-08-01.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/framing_record/CLR_V4_3_CS_PHASE_C1_REVISED_FRAMING_DRAFT_2026-08-01.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/framing_record/CLR_V4_3_CS_PHASE_C1_REVISED_FRAMING_DRAFT_2026-08-01.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/framing_record/PHASE_C1_REVISED_FRAMING_AUDIT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/01_fe110_job_level_forensic_audit.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/02_fe110_orientation_sensitivity.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/03_fe110_pair_direction_orientation_sensitivity.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/04_mc02_fe110_forensic_summary.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/FE110_DEFINITIVE_FORENSIC_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/FE110_GATE1_DECISION.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate1_fe110_invalidated/README.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/00_FE110_EXCLUSION_MANIFEST.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/01_DESCRIPTOR_FORMULA_VALIDATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/02_DESCRIPTOR_FORMULA_VALIDATION_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/03_DESCRIPTOR_CALL_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/04_DESCRIPTOR_FAMILY_MAP.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/05_LEGACY_DZ_SERIES_SIZE_DIAGNOSTICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/06_WITHIN_SERIES_RAW_DIE_CONTRAST_RANKS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/07_PAIR_STATE_DESCRIPTOR_FAMILY_SCORES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/08_SERIES_LEVEL_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/09_EQUAL_SERIES_CLUSTER_BOOTSTRAP_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/10_SERIES_LEVEL_HIGH_LOW_CONTRAST_DIFFERENCES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/11_SERIES_CLUSTERED_CONTRAST_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/12_LEAVE_ONE_SERIES_OUT_CONTRAST_RESULTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/13_WITHIN_SERIES_SPEARMAN_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/14_MC02_FAMILY_LEVEL_STATUS_WITHOUT_FE110.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/16_REVISED_CLAIM_GUARDRAILS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/17_METHODS_SPECIFICATION.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate2_descriptor_reanalysis/CLR_V2_REANALYSIS_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/01_SERIES_CONDITION_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/02_COMPOUND_ENDPOINT_PROVENANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/03_DUTTA_COMPOUND_UNCERTAINTY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/04_DUTTA_PAIR_UNCERTAINTY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/05_METHOD_PAIR_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/06_METHOD_SERIES_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/07_PAIR_UNCERTAINTY_EVIDENCE_TIERS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/08_MINIMUM_EFFECT_THRESHOLD_COUNTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/09_THRESHOLD_SENSITIVITY_REANALYSIS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/10_GATE3_DECISION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/11_CLAIM_GUARDRAILS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/12_SUMMARY_METRICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/EXPERIMENTAL_CONDITION_UNCERTAINTY_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate3_experimental_uncertainty/SOURCE_EXTRACTION_AND_CLASSIFICATION_NOTES.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/01_FE4_JOB_LEVEL_FORENSIC_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/02_FE4_HETERO_ANCHOR_GEOMETRY_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/03_FE4_RAW_COORDINATE_ORIENTATION_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/04_FE4_TRANSLATION_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/05_FE4_PAIR_DIRECTION_POLICY_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/06_FE4_PAIR_DIRECTION_POLICY_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/07_FE4_SELECTED_RESULT_DIAGNOSTIC_CORRELATIONS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/08_MC02_FE4_POLICY_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/09_FE4_AUDIT_SUMMARY.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/FE4_DEFINITIVE_FORENSIC_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/FE4_GATE4_DECISION.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate4_fe4_invalidated/FE4_MANUSCRIPT_REMOVAL_MAP.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/01_R2SCAN3C_JOB_LEVEL_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/02_R2SCAN3C_GEOMETRY_PROVENANCE_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/03_R2SCAN3C_ORBITAL_PARSE_REPRODUCTION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/04_R2SCAN3C_PROTOCOL_CONSISTENCY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/05_R2SCAN3C_PAIR_DIRECTION_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/06_XTB_R2SCAN3C_DIRECTION_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/07_R2SCAN3C_SELECTED_PANEL_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/08_R2SCAN3C_SELECTION_CHRONOLOGY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/09_GATE5_DECISION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/10_R2SCAN3C_CLAIM_GUARDRAILS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/R2SCAN3C_GATE5_DEFINITIVE_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate5_r2scan3c/R2SCAN3C_MANUSCRIPT_RETENTION_MAP.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/01_GATE6_THRESHOLD_SPECIFICATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/02_DESCRIPTOR_MARGIN_REGISTRY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/03_PAIR_STATE_TIE_ADJUSTED_SCORES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/04_TIE_PREVALENCE_BY_DESCRIPTOR_STATE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/05_SERIES_LEVEL_TIE_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/06_HEADLINE_TIE_SENSITIVITY_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/07_SERIES_RESAMPLING_INTERVALS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/08_LEAVE_ONE_SERIES_OUT_TIE_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/09_PAIR_STATE_SCORE_CHANGE_DIAGNOSTICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/10_TIE_RULE_COMPARISON.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/11_MC02_DESCRIPTOR_MARGIN_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/12_OVERALL_SCORE_ROBUSTNESS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/13_GATE6_DECISION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/14_GATE6_CLAIM_GUARDRAILS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/15_GATE6_SUMMARY.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/GATE6_DEFINITIVE_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/gate6_tie_margin/GATE6_PROTOCOL.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Highlights_v4_3_CS_a11y_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Highlights_v4_3_CS_heading_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Highlights_v4_3_CS_images_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Highlights_v4_3_CS_section_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Manuscript_v4_3_CS_a11y_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Manuscript_v4_3_CS_heading_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Manuscript_v4_3_CS_images_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Manuscript_v4_3_CS_section_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Supplementary_Information_v4_3_CS_a11y_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Supplementary_Information_v4_3_CS_heading_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Supplementary_Information_v4_3_CS_images_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/Gunes_CLR_Supplementary_Information_v4_3_CS_section_audit.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/PHASE_C2_IMPLEMENTATION_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_C2_AUDIT.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_CLAIM_GUARDRAIL_AUDIT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_INDEPENDENT_REPRODUCTION_AUDIT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_NUMERIC_CROSSWALK.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_NUMERIC_CROSSWALK_AUDIT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_PRE_SUBMISSION_ATTACK_TEST.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum audits/v4_3_c2/V4_3_CS_RENDER_QA_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/analysis_layer_final_disposition.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/canonical_compound_endpoint_registry_v2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/canonical_pair_state_registry_v2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/canonical_series_registry_v2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/canonical_series_state_results_v2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/final_claim_freeze_matrix.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/frozen_headline_results_v2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/gates_1_to_5_final_ledger.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/canonical/mc02_bounded_case_freeze_v2.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/00_FE110_EXCLUSION_MANIFEST.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/01_DESCRIPTOR_FORMULA_VALIDATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/02_DESCRIPTOR_FORMULA_VALIDATION_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/03_DESCRIPTOR_CALL_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/04_DESCRIPTOR_FAMILY_MAP.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/05_LEGACY_DZ_SERIES_SIZE_DIAGNOSTICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/06_WITHIN_SERIES_RAW_DIE_CONTRAST_RANKS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/07_PAIR_STATE_DESCRIPTOR_FAMILY_SCORES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/08_SERIES_LEVEL_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/09_EQUAL_SERIES_CLUSTER_BOOTSTRAP_SCORE_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/10_SERIES_LEVEL_HIGH_LOW_CONTRAST_DIFFERENCES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/11_SERIES_CLUSTERED_CONTRAST_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/12_LEAVE_ONE_SERIES_OUT_CONTRAST_RESULTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/13_WITHIN_SERIES_SPEARMAN_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/14_MC02_FAMILY_LEVEL_STATUS_WITHOUT_FE110.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/16_REVISED_CLAIM_GUARDRAILS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/17_METHODS_SPECIFICATION.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/descriptor/CLR_V2_REANALYSIS_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/01_R2SCAN3C_JOB_LEVEL_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/02_R2SCAN3C_GEOMETRY_PROVENANCE_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/03_R2SCAN3C_ORBITAL_PARSE_REPRODUCTION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/04_R2SCAN3C_PROTOCOL_CONSISTENCY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/05_R2SCAN3C_PAIR_DIRECTION_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/06_XTB_R2SCAN3C_DIRECTION_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/07_R2SCAN3C_SELECTED_PANEL_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/08_R2SCAN3C_SELECTION_CHRONOLOGY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/09_GATE5_DECISION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/10_R2SCAN3C_CLAIM_GUARDRAILS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/R2SCAN3C_GATE5_DEFINITIVE_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/dft_sentinel/R2SCAN3C_MANUSCRIPT_RETENTION_MAP.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/01_SERIES_CONDITION_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/02_COMPOUND_ENDPOINT_PROVENANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/03_DUTTA_COMPOUND_UNCERTAINTY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/04_DUTTA_PAIR_UNCERTAINTY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/05_METHOD_PAIR_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/06_METHOD_SERIES_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/07_PAIR_UNCERTAINTY_EVIDENCE_TIERS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/08_MINIMUM_EFFECT_THRESHOLD_COUNTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/09_THRESHOLD_SENSITIVITY_REANALYSIS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/10_GATE3_DECISION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/11_CLAIM_GUARDRAILS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/experimental/12_SUMMARY_METRICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/compound_structure_registry_v01.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/descriptor_direction_audit_matrix_all_pairs_v03.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/descriptor_direction_rules_v03.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/neutral_vs_lowest_protonated_descriptor_comparison_v03.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/pair_registry_v03_legacy_provenance.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/xtb_neutral_descriptor_registry_v03_fix02.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/source_inputs/xtb_protonated_lowest_energy_selected_v03.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/01_GATE6_THRESHOLD_SPECIFICATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/02_DESCRIPTOR_MARGIN_REGISTRY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/03_PAIR_STATE_TIE_ADJUSTED_SCORES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/04_TIE_PREVALENCE_BY_DESCRIPTOR_STATE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/05_SERIES_LEVEL_TIE_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/06_HEADLINE_TIE_SENSITIVITY_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/07_SERIES_RESAMPLING_INTERVALS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/08_LEAVE_ONE_SERIES_OUT_TIE_SENSITIVITY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/09_PAIR_STATE_SCORE_CHANGE_DIAGNOSTICS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/10_TIE_RULE_COMPARISON.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/11_MC02_DESCRIPTOR_MARGIN_AUDIT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/12_OVERALL_SCORE_ROBUSTNESS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/13_GATE6_DECISION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/14_GATE6_CLAIM_GUARDRAILS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/15_GATE6_SUMMARY.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/GATE6_DEFINITIVE_AUDIT_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/tie_margin/GATE6_PROTOCOL.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/00_PHASE_A_REPRODUCTION_SUMMARY.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/01_DESCRIPTOR_DEPENDENCE_CLASSIFICATION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/02_CALL_IDENTITY_MATRIX_A0_ALL_STATES.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/03_CALL_IDENTITY_MATRIX_A0_BY_STATE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/03_DESCRIPTOR_CALL_CONCORDANCE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/03_DESCRIPTOR_CALL_CONCORDANCE_CANONICAL90_ACTIVE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/03_DESCRIPTOR_CALL_CONCORDANCE_CANONICAL90_REBUILT.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/04_EQUAL_SERIES_SCORE_DECOMPOSITION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/04_EQUAL_SERIES_SCORE_INTERVALS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/05_WITHIN_SERIES_LABEL_SHUFFLE_PROTOCOL.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/06_WITHIN_SERIES_LABEL_SHUFFLE_JOINT_DISTRIBUTION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/06_WITHIN_SERIES_LABEL_SHUFFLE_RESULTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/07_REPORTING_CHECKLIST_DEFINITION.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/08_CORPUS_CHECKLIST_COVERAGE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/08_CORPUS_CHECKLIST_COVERAGE_COUNTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_a/09_V4_3_CLAIM_MATRIX.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/11_FIGURE4_PANELA_SERIES_PRIMITIVE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/12_FIGURE4_PANELBC_OVERALL_AND_CONTRAST.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/13_FIGURES2_REPORTING_COVERAGE_LONG.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/13_FIGURES2_REPORTING_COVERAGE_WIDE.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/14_FIGURES3_STATE_SPECIFIC_IDENTITY_LONG.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/14_FIGURES3_STATE_SPECIFIC_IDENTITY_NEUTRAL.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/14_FIGURES3_STATE_SPECIFIC_IDENTITY_PROTONATED_LOWEST.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/15_FIGURE2_CHECKPOINTS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_b/15_FIGURE2_WORKFLOW_CARDS.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_c2/FigureS4_label_shuffle_joint_distribution.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum data/v4_3/phase_c2/FigureS4_label_shuffle_results.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/ACTIVE_CONCORDANCE_PROVENANCE_V43.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/CHANGE_CONTROL_AFTER_FREEZE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/CORPUS_SELECTION_PROTOCOL_v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/DATA_DICTIONARY.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/MANUSCRIPT_DOI_PATCH_AFTER_RELEASE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/R2SCAN3C_SCOPE_NOTICE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/REPRODUCIBILITY_LIMITS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/SCIENTIFIC_SCOPE_FREEZE_v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum docs/VERSION_CHANGELOG_v1.0.1_TO_v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum environment/requirements.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum environment/software_versions.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/CLR_FINAL_FIGURE_CONTACT_SHEET_v1_1.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FIGURE3_Q1_REV3_LAYOUT_AUDIT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FIGURE_FREEZE_NOTE_v1_1_fix1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FINAL_CAPTIONS_Q1_POLISHED.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FINAL_CAPTIONS_v1_1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FINAL_CAPTIONS_v4_2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FINAL_FIGURE_FREEZE_2026-08-02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/FROZEN_FIGURE_PACKAGE_README_v1_1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/MANIFEST_SHA256.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/Figure1_chemical_context_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/Figure2_audit_workflow_v43_Q1_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/Figure3_algebraic_redundancy_Q1_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/Figure4_robustness_heterogeneity_Q1_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/Figure5_bounded_MC02_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/FigureS1a_structure_atlas_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/FigureS1b_structure_atlas_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/FigureS2_reporting_coverage_matrix_Q1_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/FigureS3_state_specific_call_identity_Q1_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/pdf/FigureS4_exact_label_shuffle_reference_FINAL.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/Figure1_chemical_context_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/Figure2_audit_workflow_v43_Q1_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/Figure3_algebraic_redundancy_Q1_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/Figure4_robustness_heterogeneity_Q1_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/Figure5_bounded_MC02_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/FigureS1a_structure_atlas_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/FigureS1b_structure_atlas_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/FigureS2_reporting_coverage_matrix_Q1_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/FigureS3_state_specific_call_identity_Q1_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/png/FigureS4_exact_label_shuffle_reference_FINAL.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/scripts/audit_q1_polished_figures.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/scripts/build_contact_sheets.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/scripts/generate_figure2_final_accepted.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/scripts/generate_figure3_q1_rev3_final.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/scripts/generate_figure_s4.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/scripts/generate_q1_polished_figures.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/Figure3_panelB_descriptor_concordance_canonical90.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/Figure3_panelC_scores_and_intervals.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/Figure4_panelA_series_primitive.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/Figure4_panelBC_overall_and_contrast.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/FigureS2_reporting_coverage_long.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/FigureS3_identity_neutral.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/FigureS3_identity_protonated_lowest.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/FigureS4_label_shuffle_joint_distribution.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/source_data/FigureS4_label_shuffle_results.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/Figure1_chemical_context_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/Figure2_audit_workflow_v43_Q1_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/Figure3_algebraic_redundancy_Q1_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/Figure4_robustness_heterogeneity_Q1_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/Figure5_bounded_MC02_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/FigureS1a_structure_atlas_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/FigureS1b_structure_atlas_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/FigureS2_reporting_coverage_matrix_Q1_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/FigureS3_state_specific_call_identity_Q1_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum figures/svg/FigureS4_exact_label_shuffle_reference_FINAL.svg",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Highlights_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Highlights_v4_3_CS_QA.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Manuscript_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Manuscript_v4_3_CS.extracted.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Manuscript_v4_3_CS_QA.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Supplementary_Information_v4_3_CS.docx",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Supplementary_Information_v4_3_CS.extracted.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/Gunes_CLR_Supplementary_Information_v4_3_CS_QA.pdf",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript/HIGHLIGHTS_CHARACTER_COUNTS.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/FINAL_FIGURE_FREEZE_2026-08-02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/MANUSCRIPT_FILE_HASHES.tsv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_C2_AUDIT.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_CLAIM_GUARDRAIL_AUDIT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_INDEPENDENT_REPRODUCTION_AUDIT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_NUMERIC_CROSSWALK.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_NUMERIC_CROSSWALK_AUDIT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_PRE_SUBMISSION_ATTACK_TEST.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum manuscript_crosswalk/V4_3_CS_RENDER_QA_REPORT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_DUT_4NPBI.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_DUT_4NPBI.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_DUT_4NPBI_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_DUT_PBI.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_DUT_PBI.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_DUT_PBI_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L1.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L1.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L1_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L2.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L2.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L2_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L3.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L3.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L3_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L6.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L6.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_L6_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_PRA_DMATD.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_PRA_DMATD.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_PRA_DMATD_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_PRA_MATD.inp",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_PRA_MATD.property.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/inputs/DFT_r2scan3c_PRA_MATD_source_xtbopt.xyz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_DUT_4NPBI.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_DUT_PBI.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_L1.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_L2.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_L3.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_L6.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_PRA_DMATD.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum raw_calculations/r2scan3c/outputs/DFT_r2scan3c_PRA_MATD.out",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum reproduce.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/add_docx_alt_text.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/audit_c2_package.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/audit_phase_b_outputs.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/build_c2_documents.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/build_descriptor_dependency_outputs.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/build_phase_b_outputs.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/generate_figure_s4.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/generate_phase_b_figures.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/generate_v4_3_figure3.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/independent_audit_phase_a.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/analysis/reproduce_core_results.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/validation/validate_figure_regeneration.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/validation/validate_release.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/validation/validate_release_v43_v200.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum scripts/validation/verify_checksums.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC3_INDEPENDENT_AUDIT_SUMMARY.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC3_RELEASE_VALIDATION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC3_REPRODUCTION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC3_VALIDATION_RESULTS.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC4_RELEASE_VALIDATION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC4_REPRODUCTION_LOG.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/RC4_VALIDATION_RESULTS.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checksum validation/V200_INDEPENDENT_AUDIT_SUMMARY.md",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "n_checks": 505
+}

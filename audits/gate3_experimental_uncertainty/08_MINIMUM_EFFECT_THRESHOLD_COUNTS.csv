@@ -1,0 +1,6 @@
+minimum_dIE_pp,eligible_pairs_retained,eligible_pairs_removed,MC02_retained,guardrail
+0.0,45,0,True,"Magnitude filter is a sensitivity analysis, not an estimate of experimental uncertainty."
+0.5,42,3,True,"Magnitude filter is a sensitivity analysis, not an estimate of experimental uncertainty."
+1.0,41,4,True,"Magnitude filter is a sensitivity analysis, not an estimate of experimental uncertainty."
+2.0,34,11,True,"Magnitude filter is a sensitivity analysis, not an estimate of experimental uncertainty."
+5.0,26,19,True,"Magnitude filter is a sensitivity analysis, not an estimate of experimental uncertainty."

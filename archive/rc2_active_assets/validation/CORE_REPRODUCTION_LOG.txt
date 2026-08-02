@@ -1,0 +1,1 @@
+CORE_REPRODUCTION=PASS series=7 pairs=45 pair_states=90 calls=810

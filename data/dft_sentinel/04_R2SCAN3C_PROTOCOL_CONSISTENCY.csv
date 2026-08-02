@@ -1,0 +1,12 @@
+﻿audit_item,observed,expected,status,interpretation
+Archive SHA-256,14c0f2205d543fdf0f17512b261ad5524ed751edc946a96b18dbeea7d96d33e4,14c0f2205d543fdf0f17512b261ad5524ed751edc946a96b18dbeea7d96d33e4,PASS,Uploaded ZIP matches the supplied checksum file.
+Expected compound coverage,8/8,8/8,PASS,All planned sentinel compounds have input/output data.
+ORCA version,6.1.1,single consistent version,PASS,All jobs used ORCA 6.1.1.
+Method and solvent,r2SCAN-3c TightSCF CPCM(Water),r2SCAN-3c TightSCF CPCM(Water),PASS,Identical electronic-structure and continuum-solvent keywords.
+Charge/multiplicity,0/1,0/1 for neutral closed-shell molecules,PASS,Appropriate for the selected neutral organic structures; no open-shell alternatives were tested.
+SCF convergence and normal termination,8/8,8/8,PASS,All calculations converged and terminated normally.
+Geometry identity,8/8 exact,8/8,PASS,Each ORCA input exactly reproduces the archived neutral xTB geometry.
+Geometry optimization at r2SCAN-3c,0/8,not required for a fixed-geometry sentinel,LIMITATION,The layer is not an r2SCAN-3c geometry benchmark.
+Conformer/protomer robustness,not tested,required for robustness claims,NOT_TESTED,Only one neutral xTB geometry per compound was evaluated.
+Wavefunction stability analysis,not run,"not mandatory for routine neutral singlets, but needed for a stronger benchmark claim",NOT_TESTED,The calculation cannot be described as an exhaustive electronic-state benchmark.
+Small-gap startup warnings,"DUT_4NPBI, L6",document and inspect,PASS_WITH_NOTE,DUT_4NPBI and L6 show ORCA startup small-gap warnings; both nevertheless converge normally.

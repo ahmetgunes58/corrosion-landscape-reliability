@@ -1,0 +1,17 @@
+minimum_dIE_filter_pp,descriptor_state,endpoint,n_series_with_contrast,equal_series_mean_upper_minus_lower,n_positive_series,n_zero_series,n_negative_series,series_differences
+0.0,neutral,family_balanced_score,5,0.004722222222222239,4,0,1,S_DUTTA:0.0083; S_GOPI:0.0417; S_OKEY:0.0694; S_PRAJILA:-0.1667; S_UPAD:0.0708
+0.0,protonated_lowest,family_balanced_score,5,0.18583333333333335,5,0,0,S_DUTTA:0.1000; S_GOPI:0.5417; S_OKEY:0.1667; S_PRAJILA:0.0833; S_UPAD:0.0375
+0.0,neutral,primitive_score,5,-0.01777777777777777,2,2,1,S_DUTTA:0.0000; S_GOPI:0.0000; S_OKEY:0.1111; S_PRAJILA:-0.3333; S_UPAD:0.1333
+0.0,protonated_lowest,primitive_score,5,0.11555555555555555,4,1,0,S_DUTTA:0.0667; S_GOPI:0.3333; S_OKEY:0.1111; S_PRAJILA:0.0000; S_UPAD:0.0667
+0.5,neutral,family_balanced_score,5,-0.026111111111111106,3,0,2,S_DUTTA:0.0083; S_GOPI:0.0417; S_OKEY:0.0694; S_PRAJILA:-0.1667; S_UPAD:-0.0833
+0.5,protonated_lowest,family_balanced_score,5,0.16351851851851854,4,0,1,S_DUTTA:0.1000; S_GOPI:0.5417; S_OKEY:0.1667; S_PRAJILA:0.0833; S_UPAD:-0.0741
+0.5,neutral,primitive_score,5,-0.03703703703703702,2,2,1,S_DUTTA:0.0000; S_GOPI:0.0000; S_OKEY:0.1111; S_PRAJILA:-0.3333; S_UPAD:0.0370
+0.5,protonated_lowest,primitive_score,5,0.10962962962962963,4,1,0,S_DUTTA:0.0667; S_GOPI:0.3333; S_OKEY:0.1111; S_PRAJILA:0.0000; S_UPAD:0.0370
+1.0,neutral,family_balanced_score,5,-0.03166666666666666,3,0,2,S_DUTTA:0.0083; S_GOPI:0.0417; S_OKEY:0.0417; S_PRAJILA:-0.1667; S_UPAD:-0.0833
+1.0,protonated_lowest,family_balanced_score,5,0.17601851851851852,4,0,1,S_DUTTA:0.1000; S_GOPI:0.5417; S_OKEY:0.2292; S_PRAJILA:0.0833; S_UPAD:-0.0741
+1.0,neutral,primitive_score,5,-0.02592592592592593,2,2,1,S_DUTTA:0.0000; S_GOPI:0.0000; S_OKEY:0.1667; S_PRAJILA:-0.3333; S_UPAD:0.0370
+1.0,protonated_lowest,primitive_score,5,0.12074074074074075,4,1,0,S_DUTTA:0.0667; S_GOPI:0.3333; S_OKEY:0.1667; S_PRAJILA:0.0000; S_UPAD:0.0370
+2.0,neutral,family_balanced_score,4,-0.0039062499999999722,2,0,2,S_DUTTA:0.1667; S_GOPI:0.0417; S_OKEY:-0.1458; S_UPAD:-0.0781
+2.0,protonated_lowest,family_balanced_score,4,0.13281249999999997,2,0,2,S_DUTTA:0.1354; S_GOPI:0.5417; S_OKEY:-0.1250; S_UPAD:-0.0208
+2.0,neutral,primitive_score,4,0.031249999999999972,2,2,0,S_DUTTA:0.0833; S_GOPI:0.0000; S_OKEY:0.0000; S_UPAD:0.0417
+2.0,protonated_lowest,primitive_score,4,0.08333333333333337,3,0,1,S_DUTTA:0.0833; S_GOPI:0.3333; S_OKEY:-0.1667; S_UPAD:0.0833

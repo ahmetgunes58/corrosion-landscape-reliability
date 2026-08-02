@@ -1,0 +1,13 @@
+﻿claim_id,claim_class,approved_claim,status,required_qualifier
+C01,PRIMARY,Electronic-descriptor direction reliability is evaluated locally within condition-matched source series rather than by pooling raw inhibition efficiencies.,APPROVED,Purposively curated methodological case-study corpus
+C02,PRIMARY,Algebraically related conceptual-DFT descriptors must not be treated as independent votes.,APPROVED,Family-balanced and primitive summaries are the primary analyses
+C03,PRIMARY,"Series, rather than pair or descriptor call, is the principal clustering and weighting unit.",APPROVED,Seven series limit strong inferential generalization
+C04,PRIMARY,"Overall family-balanced and primitive directional scores are descriptive series-equal reliability estimates, not field-prevalence estimates.",APPROVED,Report whole-series bootstrap and leave-one-series-out sensitivity
+C05,RESULT,The neutral upper-versus-lower within-series contrast is unresolved.,APPROVED,Not evidence of equivalence or absence of effect
+C06,RESULT,A positive protonated contrast appears in the unfiltered analysis but is threshold-sensitive and must remain exploratory.,APPROVED_WITH_REDUCTION,Do not headline 5/5 positive series or claim protonation improves reliability
+C07,EXPERIMENTAL,Pair targets are defined by the compound with the higher source-reported IE under the selected within-source condition.,APPROVED,Formal uncertainty is assessable for one of seven selected endpoints
+C08,MC02,MC02 is a post hoc selected local molecular-descriptor case with a large source-reported separation and unreported experimental uncertainty.,APPROVED_WITH_STRICT_BOUND,Not a robust universal counterexample and not surface-supported
+C09,R2SCAN3C,"At selected neutral xTB geometries, the MC02 HOMO versus LUMO/gap directional split persisted in r2SCAN-3c single-point calculations.",APPROVED_WITH_STRICT_BOUND,Selected method-sensitivity sentinel; not independent validation
+C10,PROHIBITED,Descriptor failure is enriched in activity cliffs.,PROHIBITED,Shared ΔZ cliff framework retired
+C11,PROHIBITED,"Fe4 or Fe110 supports adsorption, coordination, or mechanism.",PROHIBITED,Both layers invalidated and removed
+C12,PROHIBITED,The seven-study corpus is systematic or representative of the field.,PROHIBITED,Historical screening denominator is not reconstructable

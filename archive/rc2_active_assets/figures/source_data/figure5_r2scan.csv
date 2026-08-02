@@ -1,0 +1,4 @@
+metric,absolute_r2scan_pair_margin_eV,r2scan_predicted_higher_IE
+HOMO,0.4020999999999999,L3
+LUMO,1.5908000000000002,L6
+gap,1.1887000000000003,L6

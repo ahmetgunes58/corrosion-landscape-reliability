@@ -1,0 +1,10 @@
+﻿descriptor,unit,A1_reporting_scale,A5_moderate_margin,A10_conservative_stress,threshold_role
+E_HOMO_eV,eV,0.01,0.05,0.1,sensitivity margin only; not an estimated numerical uncertainty
+E_LUMO_eV,eV,0.01,0.05,0.1,sensitivity margin only; not an estimated numerical uncertainty
+electronegativity_chi_eV,eV,0.01,0.05,0.1,sensitivity margin only; not an estimated numerical uncertainty
+homo_lumo_gap_eV,eV,0.02,0.1,0.2,sensitivity margin only; not an estimated numerical uncertainty
+hardness_eta_eV,eV,0.01,0.05,0.1,sensitivity margin only; not an estimated numerical uncertainty
+softness_S_eV_inv,eV^-1,0.01,0.05,0.1,sensitivity margin only; not an estimated numerical uncertainty
+electrophilicity_omega_eV,eV,0.1,0.5,1.0,sensitivity margin only; not an estimated numerical uncertainty
+deltaN_PhiFe4p82,dimensionless,0.01,0.05,0.1,sensitivity margin only; not an estimated numerical uncertainty
+dipole_D,D,0.1,0.5,1.0,sensitivity margin only; not an estimated numerical uncertainty

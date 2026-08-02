@@ -1,0 +1,9 @@
+﻿gate_component,decision,basis
+Eligible-call coverage,PASS,810/810 calls recovered for 45 pairs and two molecular states.
+Overall primitive-score robustness,PASS,Maximum A1-A10 absolute shift from the no-tie equal-series baseline is small relative to the 0-1 score scale.
+Overall family-balanced-score robustness,PASS_WITH_NOTE,Overall scores remain moderate; neutral family score decreases under A10 but the qualitative interpretation is unchanged.
+Neutral upper-minus-lower contrast,FAIL_AS_HEADLINE,Sign and magnitude change across tie profiles and tie treatments; the result is margin-policy dependent.
+Protonated upper-minus-lower contrast,EXPLORATORY_ONLY,"The positive pattern persists in several profiles but attenuates, develops mixed series signs and was already minimum-dIE sensitive."
+Tie exclusion policy,REJECT_AS_PRIMARY,Excluding tied calls can substantially inflate apparent concordance; neutral 0.5 credit plus explicit indeterminate fractions is retained.
+MC02 descriptor-class split,PASS_MARGIN_ROBUSTNESS,All 18 neutral/protonated raw descriptor calls remain determinate at A10; the local split is not produced by tiny margins.
+Gate 6 overall,PASS_WITH_CLAIM_REFINEMENT,"Overall series-equal score architecture is robust, but contrast claims must be reduced and numerical ties must be reported explicitly."

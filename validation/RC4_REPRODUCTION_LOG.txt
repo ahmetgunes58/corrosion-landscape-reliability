@@ -1,0 +1,36 @@
+[PASS] pair-state units: 90 expected 90
+[PASS] series: 7 expected 7
+[PASS] eligible pairs: 45 expected 45
+[PASS] compounds: 27 expected 27
+[PASS] descriptor calls: 810 expected 810
+[PASS] raw-nine A0: 0.625321239606954 expected 0.625321239606954
+[PASS] family-balanced A0: 0.5867913832199546 expected 0.5867913832199546
+[PASS] primitive A0: 0.5693877551020408 expected 0.5693877551020408
+[PASS] primitive A10 neutral-credit: 0.5640589569160998 expected 0.5640589569160998
+[PASS] raw-nine minus primitive: 0.0559334845049132 expected 0.0559334845049132
+[PASS] homo_lumo_gap_eV vs hardness_eta_eV units: 90 expected 90
+[PASS] homo_lumo_gap_eV vs hardness_eta_eV identical: 90 expected 90
+[PASS] homo_lumo_gap_eV vs hardness_eta_eV fraction: 1.0 expected 1.0
+[PASS] homo_lumo_gap_eV vs softness_S_eV_inv units: 90 expected 90
+[PASS] homo_lumo_gap_eV vs softness_S_eV_inv identical: 90 expected 90
+[PASS] homo_lumo_gap_eV vs softness_S_eV_inv fraction: 1.0 expected 1.0
+[PASS] hardness_eta_eV vs softness_S_eV_inv units: 90 expected 90
+[PASS] hardness_eta_eV vs softness_S_eV_inv identical: 90 expected 90
+[PASS] hardness_eta_eV vs softness_S_eV_inv fraction: 1.0 expected 1.0
+[PASS] A0 upper-tail p(+1): 0.08134467098362781 expected 0.0813446709836278
+[PASS] A0 null mean: 0.5 expected 0.5
+[PASS] A10 upper-tail p(+1): 0.06376492125211788 expected 0.0637649212521178
+[PASS] A10 null mean: 0.5 expected 0.5
+[PASS] EXP01 pass count: 7 expected 7
+[PASS] EXP06 pass count: 7 expected 7
+[PASS] EXP07 pass count: 2 expected 2
+[PASS] EXP08 pass count: 1 expected 1
+[PASS] EXP10 pass count: 1 expected 1
+[PASS] manuscript token 0.6253
+[PASS] manuscript token 0.5868
+[PASS] manuscript token 0.5694
+[PASS] manuscript token 0.5641
+[PASS] manuscript token 0.0559
+[PASS] manuscript token 0.0813
+[PASS] manuscript token 0.0638
+REPRODUCTION_RESULT=PASS checks=35

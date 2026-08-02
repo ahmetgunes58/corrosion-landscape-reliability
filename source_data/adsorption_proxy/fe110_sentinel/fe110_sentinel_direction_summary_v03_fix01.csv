@@ -1,5 +1,0 @@
-metric,value
-sentinel_pairs_total,6
-sentinel_pairs_PASS,6
-direction_OK,4
-direction_WRONG,2

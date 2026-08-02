@@ -1,0 +1,23 @@
+FE4 GATE 4 DECISION
+
+STATUS:
+FAIL / INVALIDATED / REMOVE FROM MANUSCRIPT
+
+NOT THE SAME FAILURE AS FE(110):
+- no catastrophic atom overlaps were found;
+- arithmetic and output parsing are internally consistent.
+
+DECISIVE FAILURE MODES:
+- “hetero-anchor” is x-y translation only and does not create local Fe coordination;
+- raw molecular rotations are arbitrary and non-standardized;
+- all structures are high-gradient single points;
+- no rotational, site, height or relaxation sampling;
+- closed-shell Fe4/complex treatment without spin-state audit;
+- zero interfacial topology bonds in all 40 structures;
+- strong fragment charge separation tightly tracks the energy ranking.
+
+MC02:
+The Fe4 result is not independent surface or coordination validation and must be removed.
+
+CORRECTION:
+The archived direction rate is 6/7 per state, not 3/7 as stated in the preliminary note.

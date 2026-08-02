@@ -1,0 +1,10 @@
+﻿claim_type,approved_wording,reason
+RETAIN,"At the selected neutral xTB geometries, the MC02 donor/transfer versus acceptor/gap directional split persisted in r2SCAN-3c single-point calculations.",Directly supported by the raw ORCA audit.
+RETAIN,"The r2SCAN-3c layer was a selected molecular method-sensitivity sentinel, not a corpus-wide reoptimization.",Accurate description of scope.
+RETAIN_WITH_NOTE,All eight neutral single-point calculations converged normally under an identical r2SCAN-3c/CPCM(water) protocol.,Execution integrity passed.
+AVOID,r2SCAN-3c independently validated or confirmed MC02.,MC02 and the sentinel panel were selected from the upstream analysis.
+AVOID,"The result is robust to protonation, protomer or conformer choice.",Those alternatives were not calculated at r2SCAN-3c.
+AVOID,r2SCAN-3c provides a full DFT benchmark.,Only eight fixed-geometry neutral single points were run.
+AVOID,"r2SCAN-3c supports adsorption, surface coordination or mechanism.",The calculations are isolated-molecule single points.
+AVOID,The 7/15 selected-call match rate estimates descriptor accuracy.,Small post-selected panel; algebraically related metrics and non-independent calls.
+FLAG,The PRA_MATD/PRA_DMATD LUMO difference is approximately 0.0005 eV and should be treated as a numerical near-tie rather than substantive directional evidence.,The sign changes relative to xTB and is negligible at reported precision.

@@ -1,0 +1,4 @@
+checkpoint_code,checkpoint_title,checkpoint_text
+CP1,Descriptor information lineage,"Primitive, exact-identity and shared-information branches are separated before summary."
+CP2,Within-series label-shuffle reference,"Primitive score is calibrated against the frozen within-series label-shuffle reference, not a universal chance claim."
+CP3,Proposed minimum reporting checklist,Checklist coverage is audited across all seven literature series.

@@ -1,0 +1,8 @@
+series_id,n_compounds,n_all_pairs,n_eligible_tier1_tier2_pairs,theoretical_dZ_max_ddof1,legacy_dZ_threshold_1_as_fraction_of_theoretical_max,observed_numeric_dZ_min,observed_numeric_dZ_max,non_numeric_dZ_entries,v2_decision
+S_DUTTA,5,10,10,2.8284271247461903,0.35355339059327373,0.426,2.433,0,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.
+S_GOPI,4,6,3,2.449489742783178,0.4082482904638631,0.373,2.279,0,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.
+S_INDAZOLE,2,1,1,1.4142135623730951,0.7071067811865475,,,1,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.
+S_ODEW,2,1,1,1.4142135623730951,0.7071067811865475,1.414,1.414,0,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.
+S_OKEY,4,6,6,2.449489742783178,0.4082482904638631,0.108,1.944,0,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.
+S_PRAJILA,3,3,3,2.0,0.5,0.761,1.982,0,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.
+S_UPAD,7,21,21,3.4641016151377544,0.2886751345948129,0.027,2.276,0,Do not use a common dZ threshold across series; retain legacy dZ only for provenance.

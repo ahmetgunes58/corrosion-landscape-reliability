@@ -1,0 +1,7 @@
+orientation_policy,state,n_OK,n_pairs,OK_rate
+centroid_only,neutral,6,7,0.8571428571428571
+centroid_only,protonated_lowest,6,7,0.8571428571428571
+hetero_anchor_only,neutral,6,7,0.8571428571428571
+hetero_anchor_only,protonated_lowest,5,7,0.7142857142857143
+reported_best_of_two_translations,neutral,6,7,0.8571428571428571
+reported_best_of_two_translations,protonated_lowest,6,7,0.8571428571428571

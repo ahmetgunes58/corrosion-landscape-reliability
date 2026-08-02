@@ -1,0 +1,13 @@
+﻿profile_code,descriptor_state,endpoint,n_pair_state_units,n_changed,n_changed_ge_0p05,mean_absolute_score_change,maximum_absolute_score_change
+A1,neutral,primitive_score,45,3,3,0.014814814814814817,0.33333333333333337
+A1,neutral,family_balanced_score,45,12,10,0.02824074074074074,0.22916666666666663
+A1,protonated_lowest,primitive_score,45,3,3,0.011111111111111112,0.16666666666666674
+A1,protonated_lowest,family_balanced_score,45,11,8,0.02361111111111111,0.20833333333333337
+A5,neutral,primitive_score,45,8,8,0.03703703703703704,0.33333333333333337
+A5,neutral,family_balanced_score,45,23,20,0.05370370370370371,0.25
+A5,protonated_lowest,primitive_score,45,9,9,0.03703703703703704,0.33333333333333337
+A5,protonated_lowest,family_balanced_score,45,22,19,0.05555555555555555,0.2916666666666667
+A10,neutral,primitive_score,45,12,12,0.05555555555555555,0.5
+A10,neutral,family_balanced_score,45,30,24,0.07916666666666666,0.33333333333333337
+A10,protonated_lowest,primitive_score,45,16,16,0.07407407407407408,0.5
+A10,protonated_lowest,family_balanced_score,45,26,22,0.07916666666666666,0.3125

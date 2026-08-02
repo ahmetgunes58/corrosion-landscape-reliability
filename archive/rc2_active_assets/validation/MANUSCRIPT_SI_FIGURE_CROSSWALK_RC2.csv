@@ -1,0 +1,32 @@
+﻿check_id,check,observed,status
+F01,Registry has 27 compounds,n=27,PASS
+F02,Registry compound IDs unique,unique=27,PASS
+F03,Seven source series represented,n=7,PASS
+F04,All registry SMILES validated,,PASS
+F05,Prajila IE order HATD < MATD < DMATD,"[94.05, 95.19, 97.02]",PASS
+F06,MC02 L3 > L6 source-reported IE,,PASS
+F07,Figure 3 summary Pooled raw-9 (call-weighted),0.565432098765,PASS
+F08,Figure 3 summary Equal-series raw-9,0.625321239607,PASS
+F09,Figure 3 summary Equal-series primitive,0.569387755102,PASS
+F10,Figure 3 summary A10 tie-adjusted primitive,0.564058956916,PASS
+F11,Figure 4 profiles A0/A1/A5/A10 complete,"['A0', 'A1', 'A10', 'A5']",PASS
+F12,Figure 4 contains primitive and family-balanced endpoints,,PASS
+F13,Figure 5 family matrix has 8 cells,n=8,PASS
+F14,Figure 5 provenance has MC02 tier D and Dutta tier A,"[['MC02 (Upadhyay)', 'D'], ['DUT_4NPBI / DUT_PBI', 'A']]",PASS
+F15,Figure 5 r2SCAN axes HOMO/LUMO/gap complete,,PASS
+F16,r2SCAN favors L3 for HOMO only,,PASS
+F17,Manuscript contains final Figure 1 caption,,PASS
+F18,Manuscript contains final Figure 2 caption,,PASS
+F19,Manuscript contains final Figure 3 caption,,PASS
+F20,Manuscript contains final Figure 4 caption,,PASS
+F21,Manuscript contains final Figure 5 caption,,PASS
+F22,Manuscript contains HATD < MATD < DMATD correction,,PASS
+F23,Figure 5 nonzero-margin clarification present,,PASS
+F24,SI contains Figure S1a,,PASS
+F25,SI contains Figure S1b,,PASS
+F26,Obsolete selected-15-compound S1 caption removed,,PASS
+F27,Obsolete standalone Figure S1 caption removed,,PASS
+F28,Version-specific manuscript v4.1 wording removed,,PASS
+F29,Active figure captions contain no Fe layer claims,,PASS
+F30,Manuscript has 5 inline figures,n=5,PASS
+F31,SI has 2 inline atlas figures,n=2,PASS

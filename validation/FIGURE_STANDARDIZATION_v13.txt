@@ -1,9 +1,0 @@
-FIGURE_STANDARDIZATION=PASS
-release_layer=v13
-canonical_scripts=7
-canonical_stems=Graphical_Abstract_final_v13; Figure1_chemical_context_final_v13; Figure2_workflow_final_v13; Figure3_cliff_control_final_v13; Figure4_series_landscape_final_v13; Figure5_mc02_convergent_node_final_v13; FigureS1_structure_atlas_final_v13
-standard_output_dirs=figures/output_final/svg; figures/output_final/pdf; figures/output_final/png; figures/output_final/tiff
-variant_output_working_paths=removed
-matplotlib_ticklabel_warning=resolved
-visual_qc=no clipping; no structure-panel overflow; no molecule-label collision in inspected final PNG outputs
-raw_tiff_policy=generated locally; Git-ignored; compressed v13 submission bundle tracked

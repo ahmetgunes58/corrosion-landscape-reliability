@@ -1,6 +1,0 @@
-endpoint,observed,null_mean,q95,p_ge,z,interpretation
-eligible_dZ_ge_1_cliffs,24,25.004,26.000,1.00000,-1.41,not enriched
-tier1_strict_MMP_cliffs_dZ_ge_1,17,17.330,19.000,0.82026,-0.38,not enriched
-fp_primary_cliffs_maxFP_ge_0p80_dZ_ge_1,16,13.408,15.000,0.02565,2.18,modestly enriched; not descriptor-failure enrichment
-fp_strong_cliffs_maxFP_ge_0p85_dZ_ge_1p5,5,5.793,8.000,0.82041,-0.56,not enriched
-UPAD_L6_tier1_cliffs_dZ_ge_1,3,3.426,4.000,1.00000,-0.86,not enriched

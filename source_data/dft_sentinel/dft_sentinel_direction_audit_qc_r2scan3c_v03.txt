@@ -1,8 +1,0 @@
-DFT_SENTINEL_DIRECTION_AUDIT_QC_v03
-method=r2scan3c
-pair_rows=5
-scored_rows=5
-MC02_present=yes
-MC02_status=PASS
-OVERALL=PASS
-Wrote: PROJECT_ROOT\12_DFT_SENTINEL\dft_sentinel_direction_audit_r2scan3c_v03.csv

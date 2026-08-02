@@ -1,0 +1,71 @@
+series_id,source_short,item_id,status,evidence
+S_UPAD,Upadhyay et al. 2021,EXP01,PASS,Mild steel
+S_UPAD,Upadhyay et al. 2021,EXP02,PASS,1 N HCl
+S_UPAD,Upadhyay et al. 2021,EXP03,PASS,303 K
+S_UPAD,Upadhyay et al. 2021,EXP04,PASS,0.01 M
+S_UPAD,Upadhyay et al. 2021,EXP05,PASS,4 h immersion to attain OCP
+S_UPAD,Upadhyay et al. 2021,EXP06,PASS,EIS inhibition efficiency from Rct; Table 1
+S_UPAD,Upadhyay et al. 2021,EXP07,ABSENT,Not reported
+S_UPAD,Upadhyay et al. 2021,EXP08,ABSENT,Not reported
+S_UPAD,Upadhyay et al. 2021,EXP09,PASS,IE values are derived to four decimals from Rct point estimates without reported uncertainty.
+S_UPAD,Upadhyay et al. 2021,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable
+S_DUTTA,Dutta et al. 2017,EXP01,PASS,Mild steel
+S_DUTTA,Dutta et al. 2017,EXP02,PASS,1 M HCl
+S_DUTTA,Dutta et al. 2017,EXP03,PASS,303 K / approximately 30 °C
+S_DUTTA,Dutta et al. 2017,EXP04,PASS,1.00 mM
+S_DUTTA,Dutta et al. 2017,EXP05,PASS,Rest potential recorded after approximately 45 min
+S_DUTTA,Dutta et al. 2017,EXP06,PASS,EIS inhibition efficiency from Rp; Table 3
+S_DUTTA,Dutta et al. 2017,EXP07,PASS,Electrochemical experiments carried out in triplicate
+S_DUTTA,Dutta et al. 2017,EXP08,PASS,Mean ± SD reported for Rp; n = 3
+S_DUTTA,Dutta et al. 2017,EXP09,PASS,None affecting selected endpoint.
+S_DUTTA,Dutta et al. 2017,EXP10,PASS,RESOLVED_95=9; UNRESOLVED_95=1
+S_PRAJILA,Prajila and Joseph 2017,EXP01,PASS,Mild steel
+S_PRAJILA,Prajila and Joseph 2017,EXP02,PASS,0.5 N HCl
+S_PRAJILA,Prajila and Joseph 2017,EXP03,PASS,303 K
+S_PRAJILA,Prajila and Joseph 2017,EXP04,PASS,400 ppm
+S_PRAJILA,Prajila and Joseph 2017,EXP05,PASS,1 h immersion to establish OCP
+S_PRAJILA,Prajila and Joseph 2017,EXP06,PASS,EIS inhibition efficiency from Rct; Table 3
+S_PRAJILA,Prajila and Joseph 2017,EXP07,ABSENT,Not reported
+S_PRAJILA,Prajila and Joseph 2017,EXP08,ABSENT,Not reported
+S_PRAJILA,Prajila and Joseph 2017,EXP09,PASS,MATD 303 K/400 ppm corrosion-rate entry appears as 6.95; Rct and IE remain internally consistent.
+S_PRAJILA,Prajila and Joseph 2017,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable
+S_OKEY,Okey et al. 2020,EXP01,PASS,Mild steel
+S_OKEY,Okey et al. 2020,EXP02,PASS,1 M HCl
+S_OKEY,Okey et al. 2020,EXP03,PASS,303 K
+S_OKEY,Okey et al. 2020,EXP04,PASS,1.00 mM
+S_OKEY,Okey et al. 2020,EXP05,PASS,30 min OCP stabilization
+S_OKEY,Okey et al. 2020,EXP06,PASS,Potentiodynamic-polarization inhibition efficiency from icorr; Table 1
+S_OKEY,Okey et al. 2020,EXP07,ABSENT,Not reported
+S_OKEY,Okey et al. 2020,EXP08,ABSENT,Not reported
+S_OKEY,Okey et al. 2020,EXP09,PASS,None affecting selected endpoint.
+S_OKEY,Okey et al. 2020,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable
+S_ODEW,Odewole et al. 2021,EXP01,PASS,Mild steel
+S_ODEW,Odewole et al. 2021,EXP02,PASS,0.1 M HCl
+S_ODEW,Odewole et al. 2021,EXP03,PASS,303 K
+S_ODEW,Odewole et al. 2021,EXP04,PASS,0.0010 M
+S_ODEW,Odewole et al. 2021,EXP05,PASS,4 h immersion
+S_ODEW,Odewole et al. 2021,EXP06,PASS,Gravimetric inhibition efficiency; Table 1
+S_ODEW,Odewole et al. 2021,EXP07,PASS,Triplicate analyses; mean recorded
+S_ODEW,Odewole et al. 2021,EXP08,ABSENT,SD/SE/CI not reported
+S_ODEW,Odewole et al. 2021,EXP09,PASS,NPPABT IE 64.93% is not exactly reproducible from the rounded CR values (63.46%); likely based on unrounded weights.
+S_ODEW,Odewole et al. 2021,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable
+S_GOPI,Gopi et al. 2010,EXP01,PASS,Mild steel
+S_GOPI,Gopi et al. 2010,EXP02,PASS,1 M HCl
+S_GOPI,Gopi et al. 2010,EXP03,PASS,28 ± 2 °C (approximately 301 ± 2 K)
+S_GOPI,Gopi et al. 2010,EXP04,PASS,0.30 mM
+S_GOPI,Gopi et al. 2010,EXP05,PARTIAL,OCP condition; duration not stated
+S_GOPI,Gopi et al. 2010,EXP06,PASS,Potentiodynamic-polarization inhibition efficiency from icorr; Table 1
+S_GOPI,Gopi et al. 2010,EXP07,ABSENT,Not reported for PDP; weight-loss experiments were triplicate
+S_GOPI,Gopi et al. 2010,EXP08,ABSENT,Not reported for PDP
+S_GOPI,Gopi et al. 2010,EXP09,PASS,"Table 1 labels concentration as M, whereas text and Fig. 2 identify the range as mM; 0.30 mM is adopted."
+S_GOPI,Gopi et al. 2010,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable
+S_INDAZOLE,Xu et al. 2019,EXP01,PASS,Q235 carbon steel
+S_INDAZOLE,Xu et al. 2019,EXP02,PASS,1 M HCl
+S_INDAZOLE,Xu et al. 2019,EXP03,PASS,298 K
+S_INDAZOLE,Xu et al. 2019,EXP04,PASS,2.00 mM
+S_INDAZOLE,Xu et al. 2019,EXP05,PASS,1 h OCP stabilization
+S_INDAZOLE,Xu et al. 2019,EXP06,PASS,Potentiodynamic-polarization inhibition efficiency from icorr; Table 2
+S_INDAZOLE,Xu et al. 2019,EXP07,ABSENT,Not reported
+S_INDAZOLE,Xu et al. 2019,EXP08,ABSENT,Not reported
+S_INDAZOLE,Xu et al. 2019,EXP09,PASS,None affecting selected endpoint.
+S_INDAZOLE,Xu et al. 2019,EXP10,NOT_ASSESSABLE,selected-endpoint uncertainty unavailable

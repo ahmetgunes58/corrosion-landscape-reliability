@@ -1,0 +1,21 @@
+compound_id,state,plane_normal_to_surface_normal_angle_deg,heavy_atom_planarity_ratio,molecule_z_span_A,centroid_Eint_eV,interpretation
+DUT_2NPBI,neutral,37.14501554255621,0.03104418634075401,4.27966108,-6.14257051,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+DUT_2NPBI,protonated_lowest,24.873589943700125,0.02163818526754817,3.67680473,-7.25232282,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+DUT_4NPBI,neutral,2.9483408303219125,2.2486436027918254e-06,0.4098006299999999,-8.56521845,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+DUT_4NPBI,protonated_lowest,40.06645822126019,4.781010671811659e-07,3.5584583899999997,-7.35278938,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+DUT_PBI,neutral,9.090789340159265,1.1045424020585241e-07,0.79292381,-6.20744449,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+DUT_PBI,protonated_lowest,41.50786675619627,8.525980138308159e-08,3.38031145,-5.82867764,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L1,neutral,8.500730042418747,0.00968768725770809,3.29357856,-4.61534597,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L1,protonated_lowest,44.721629955976056,0.010289005419783536,5.554484240000001,-5.81334955,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L2,neutral,32.63192860971596,0.006925584544572662,4.63769115,-4.44313774,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L2,protonated_lowest,48.092674822357544,0.0078120141765937335,5.98349859,-5.64343436,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L3,neutral,22.14287113535497,0.008191656320479399,4.05376135,-4.53450646,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L3,protonated_lowest,71.01238027559566,0.008331106870751425,7.2005400900000005,-5.65193861,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L6,neutral,12.420774827271615,0.0066555466587173056,3.37366898,-6.94450453,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L6,protonated_lowest,54.416734361779675,0.006810688010964089,6.152140899999999,-8.09153998,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L7,neutral,25.415612812747632,0.006278402580734291,4.4825256499999995,-4.23074696,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+L7,protonated_lowest,34.40486761530496,0.0066508897739060765,5.23324326,-5.28120303,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+PRA_DMATD,neutral,21.662710487428395,0.021370882955556555,4.830208580000001,-5.24104101,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+PRA_DMATD,protonated_lowest,11.156361699213287,0.02303189192496087,4.6350606800000005,-5.74549022,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+PRA_MATD,neutral,19.23408506324671,0.008394824886949297,3.10979657,-5.7088992,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.
+PRA_MATD,protonated_lowest,8.186494159398016,0.0121747028960293,3.13120121,-6.39834933,0° means approximately surface-parallel; 90° means approximately surface-perpendicular.

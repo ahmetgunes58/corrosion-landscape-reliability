@@ -1,0 +1,351 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "immutable_v4_2_hash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "immutable_rc2_hash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "title_exact",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "full_manuscript_word_count",
+      "status": "PASS",
+      "detail": "words=6415"
+    },
+    {
+      "name": "manuscript_structure",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "results_order",
+      "status": "PASS",
+      "detail": "[17714, 18583, 21101, 22321, 23302, 25086, 27198]"
+    },
+    {
+      "name": "main_assets",
+      "status": "PASS",
+      "detail": "tables=5 images=5"
+    },
+    {
+      "name": "si_assets",
+      "status": "PASS",
+      "detail": "tables=28 images=5"
+    },
+    {
+      "name": "si_sections_S1_to_S18",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "si_new_material",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no_internal_skeleton_notes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "required_Fe_transparency",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "r2scan_scope_guardrail",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no_unacceptable_p_language",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "p_language_present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "calls_not_independent",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "checklist_subset_guardrail",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "canonical90_provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "old_figure_names_removed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "numeric_series_count",
+      "status": "PASS",
+      "detail": "source=7.0 reported=7"
+    },
+    {
+      "name": "numeric_compound_count",
+      "status": "PASS",
+      "detail": "source=27.0 reported=27"
+    },
+    {
+      "name": "numeric_eligible_pairs",
+      "status": "PASS",
+      "detail": "source=45.0 reported=45"
+    },
+    {
+      "name": "numeric_pair_state_units",
+      "status": "PASS",
+      "detail": "source=90.0 reported=90"
+    },
+    {
+      "name": "numeric_descriptor_calls",
+      "status": "PASS",
+      "detail": "source=810.0 reported=810"
+    },
+    {
+      "name": "numeric_raw9_A0",
+      "status": "PASS",
+      "detail": "source=0.625321239606954 reported=0.6253"
+    },
+    {
+      "name": "numeric_family_A0",
+      "status": "PASS",
+      "detail": "source=0.5867913832199546 reported=0.5868"
+    },
+    {
+      "name": "numeric_primitive_A0",
+      "status": "PASS",
+      "detail": "source=0.5693877551020408 reported=0.5694"
+    },
+    {
+      "name": "numeric_raw9_minus_primitive",
+      "status": "PASS",
+      "detail": "source=0.0559334845049132 reported=0.0559"
+    },
+    {
+      "name": "numeric_pooled_raw9",
+      "status": "PASS",
+      "detail": "source=0.565432098765432 reported=0.5654"
+    },
+    {
+      "name": "numeric_A0_shuffle_observed",
+      "status": "PASS",
+      "detail": "source=0.5693877551020409 reported=0.5694"
+    },
+    {
+      "name": "numeric_A0_shuffle_p",
+      "status": "PASS",
+      "detail": "source=0.0813446709836278 reported=0.0813"
+    },
+    {
+      "name": "numeric_A0_shuffle_low",
+      "status": "PASS",
+      "detail": "source=0.4056689342403628 reported=0.4057"
+    },
+    {
+      "name": "numeric_A0_shuffle_high",
+      "status": "PASS",
+      "detail": "source=0.5943310657596372 reported=0.5943"
+    },
+    {
+      "name": "numeric_A10_shuffle_observed",
+      "status": "PASS",
+      "detail": "source=0.5640589569160998 reported=0.5641"
+    },
+    {
+      "name": "numeric_A10_shuffle_p",
+      "status": "PASS",
+      "detail": "source=0.0637649212521178 reported=0.0638"
+    },
+    {
+      "name": "numeric_A10_shuffle_low",
+      "status": "PASS",
+      "detail": "source=0.4216553287981859 reported=0.4217"
+    },
+    {
+      "name": "numeric_A10_shuffle_high",
+      "status": "PASS",
+      "detail": "source=0.5783446712018141 reported=0.5783"
+    },
+    {
+      "name": "numeric_identity_homo_lumo_gap_eV_hardness_eta_eV",
+      "status": "PASS",
+      "detail": "source=1.0 reported=1.0"
+    },
+    {
+      "name": "numeric_identity_homo_lumo_gap_eV_softness_S_eV_inv",
+      "status": "PASS",
+      "detail": "source=1.0 reported=1.0"
+    },
+    {
+      "name": "numeric_identity_E_HOMO_eV_electronegativity_chi_eV",
+      "status": "PASS",
+      "detail": "source=0.9222222222222224 reported=0.9222222222"
+    },
+    {
+      "name": "numeric_identity_E_LUMO_eV_electrophilicity_omega_eV",
+      "status": "PASS",
+      "detail": "source=0.8222222222222222 reported=0.8222222222"
+    },
+    {
+      "name": "numeric_series_min_indazole",
+      "status": "PASS",
+      "detail": "source=0.3333333333333333 reported=0.3333"
+    },
+    {
+      "name": "numeric_series_max_prajila",
+      "status": "PASS",
+      "detail": "source=0.7777777777777777 reported=0.7778"
+    },
+    {
+      "name": "numeric_series_upad",
+      "status": "PASS",
+      "detail": "source=0.5079365079365079 reported=0.5079"
+    },
+    {
+      "name": "numeric_A1_ties",
+      "status": "PASS",
+      "detail": "source=59.0 reported=59"
+    },
+    {
+      "name": "numeric_A5_ties",
+      "status": "PASS",
+      "detail": "source=154.0 reported=154"
+    },
+    {
+      "name": "numeric_A10_ties",
+      "status": "PASS",
+      "detail": "source=274.0 reported=274"
+    },
+    {
+      "name": "numeric_checklist_EXP01",
+      "status": "PASS",
+      "detail": "source=7 reported=7"
+    },
+    {
+      "name": "numeric_checklist_EXP06",
+      "status": "PASS",
+      "detail": "source=7 reported=7"
+    },
+    {
+      "name": "numeric_checklist_EXP07",
+      "status": "PASS",
+      "detail": "source=2 reported=2"
+    },
+    {
+      "name": "numeric_checklist_EXP08",
+      "status": "PASS",
+      "detail": "source=1 reported=1"
+    },
+    {
+      "name": "numeric_checklist_EXP10",
+      "status": "PASS",
+      "detail": "source=1 reported=1"
+    },
+    {
+      "name": "claim_token_0.6253",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.5868",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.5694",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_+0.0559",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.0813",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.0638",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.3333",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.7778",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_0.5079",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "claim_token_13.951",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "highlights_five",
+      "status": "PASS",
+      "detail": "n=5"
+    },
+    {
+      "name": "highlights_char_limit",
+      "status": "PASS",
+      "detail": "max=79"
+    },
+    {
+      "name": "render_page_counts",
+      "status": "PASS",
+      "detail": "main=14 si=31 highlights=1"
+    },
+    {
+      "name": "a11y_Gunes_CLR_Manuscript_v4_3_CS",
+      "status": "PASS",
+      "detail": "{'high': 0, 'medium': 0, 'low': 0}"
+    },
+    {
+      "name": "a11y_Gunes_CLR_Supplementary_Information_v4_3_CS",
+      "status": "PASS",
+      "detail": "{'high': 0, 'medium': 0, 'low': 0}"
+    },
+    {
+      "name": "a11y_Gunes_CLR_Highlights_v4_3_CS",
+      "status": "PASS",
+      "detail": "{'high': 0, 'medium': 0, 'low': 0}"
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "detail": "n=27"
+    }
+  ],
+  "failed": []
+}

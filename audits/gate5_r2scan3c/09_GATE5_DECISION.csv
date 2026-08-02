@@ -1,0 +1,10 @@
+﻿gate_component,decision,basis
+Archive integrity,PASS,Uploaded SHA-256 matches the supplied checksum.
+Execution integrity,PASS,8/8 identical-protocol jobs converged and terminated normally.
+Geometry provenance,PASS,ORCA coordinates exactly reproduce the archived neutral xTB optimized geometries.
+Orbital parsing,PASS,"HOMO, LUMO, gap and final energy reproduce the frozen registry."
+Neutral fixed-geometry model sensitivity,PASS,MC02 HOMO/LUMO/gap directions persist from xTB to r2SCAN-3c at the selected geometries.
+Conformer/protomer robustness,NOT_TESTED,One neutral geometry per compound; no alternative conformers or protonated states.
+Independent validation,FAIL_AS_CLAIM,The sentinel panel was selected after the upstream experimental/xTB audit.
+Full DFT benchmark,FAIL_AS_CLAIM,Selected fixed-geometry single points only; no corpus-wide optimization or method ensemble.
+Gate 5 overall,PASS_WITH_STRICT_LIMITATION,Retain only as a pre-specified neutral fixed-xTB-geometry r2SCAN-3c molecular method-sensitivity sentinel.

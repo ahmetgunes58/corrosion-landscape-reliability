@@ -1,0 +1,5 @@
+step,title,body
+1,Condition-matched corpus,7 source series; 27 compounds; 45 eligible pairs; no cross-source IE pooling.
+2,Experimental target,Higher source-reported IE at the selected condition; evidence tiers and uncertainty guardrails retained.
+3,Descriptor audit,"Neutral primary, protonated exploratory; primitive and family-balanced summaries; series is the cluster unit."
+4,Reliability outputs,"Equal-series summaries, tie robustness, label-shuffle reference, checklist coverage, bounded MC02 sensitivity."

@@ -1,0 +1,6 @@
+series_id,primary_method,secondary_method,n_compounds,all_pair_directions_concordant,eligible_pair_directions_concordant,rank_order_concordance,guardrail
+S_DUTTA,EIS,PDP,5,10/10,10/10,Complete,Descriptive method concordance; does not substitute for replicate-level uncertainty.
+S_OKEY,PDP,EIS,4,6/6,6/6,Complete,Descriptive method concordance; does not substitute for replicate-level uncertainty.
+S_PRAJILA,EIS,PDP,3,3/3,3/3,Complete,Descriptive method concordance; does not substitute for replicate-level uncertainty.
+S_GOPI,PDP,EIS (recomputed from Rp),4,6/6,3/3,Complete,Descriptive method concordance; does not substitute for replicate-level uncertainty.
+S_INDAZOLE,PDP,EIS,2,1/1,1/1,Complete,Descriptive method concordance; does not substitute for replicate-level uncertainty.
