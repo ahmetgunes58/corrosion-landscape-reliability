@@ -6,8 +6,7 @@ repository_name: corrosion-landscape-reliability
 release_tag: v2.0.0
 github_url: https://github.com/ahmetgunes58/corrosion-landscape-reliability
 zenodo_doi: 10.5281/zenodo.21755325
-zenodo_doi_status: reserved DOI embedded; publish the matching Zenodo draft after
-  final file/metadata review
+zenodo_doi_status: published and registered
 zenodo_concept_doi: 10.5281/zenodo.21309690
 previous_version_doi: 10.5281/zenodo.21314253
 manuscript_target: Corrosion Science
